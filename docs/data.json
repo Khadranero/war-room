@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:20:31.333968Z",
+ "updated": "2026-11-30T05:30:38.337988Z",
  "week": 6,
  "cats": [
   "PTS",
@@ -3802,7 +3802,7 @@
     "injury": "OUT",
     "team": "CHA",
     "avg": {
-     "PTS": 0.0,
+     "PTS": 3.0,
      "REB": 0.0,
      "AST": 0.0,
      "STL": 0.0,
@@ -3810,12 +3810,12 @@
      "3PM": 0.0,
      "FG%": 0.0,
      "FT%": 1.0,
-     "TO": 0.0,
+     "TO": 2.0,
      "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "FGA": 1.0,
+     "FTM": 3.0,
+     "FTA": 3.0,
+     "_src": "2027_last_30"
     },
     "proj": {
      "PTS": 19.756410256410255,
@@ -6741,20 +6741,20 @@
     "injury": "OUT",
     "team": "IND",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.47058824,
-     "FT%": 0.66666667,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 21.75,
+     "REB": 4.5,
+     "AST": 9.5,
+     "STL": 1.25,
+     "BLK": 0.75,
+     "3PM": 2.5,
+     "FG%": 0.51612903,
+     "FT%": 0.86666667,
+     "TO": 2.25,
+     "FGM": 8.0,
+     "FGA": 15.5,
+     "FTM": 3.25,
+     "FTA": 3.75,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 19.15625,
@@ -9926,20 +9926,20 @@
     "injury": "OUT",
     "team": "CHI",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.71428571,
-     "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 17.0,
+     "REB": 5.4,
+     "AST": 1.6,
+     "STL": 1.8,
+     "BLK": 0.4,
+     "3PM": 3.0,
+     "FG%": 0.42857143,
+     "FT%": 0.71428571,
+     "TO": 2.2,
+     "FGM": 6.0,
+     "FGA": 14.0,
+     "FTM": 2.0,
+     "FTA": 2.8,
+     "_src": "2027_last_30"
     },
     "proj": {
      "PTS": 17.91549295774648,
@@ -10220,20 +10220,20 @@
     "injury": "OUT",
     "team": "OKC",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.3,
+     "PTS": 12.0,
+     "REB": 9.333333333333334,
+     "AST": 1.3333333333333333,
+     "STL": 0.6666666666666666,
+     "BLK": 3.0,
+     "3PM": 0.6666666666666666,
+     "FG%": 0.40740741,
      "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "TO": 1.6666666666666667,
+     "FGM": 3.6666666666666665,
+     "FGA": 9.0,
+     "FTM": 4.0,
+     "FTA": 4.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 16.50769230769231,
@@ -11648,20 +11648,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
-    "STL": 0.0,
-    "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 0.375,
-    "FT%": 1.0,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
+    "PTS": 13.666666666666666,
+    "REB": 4.666666666666667,
+    "AST": 3.3333333333333335,
+    "STL": 1.0,
+    "BLK": 0.6666666666666666,
+    "3PM": 1.0,
+    "FG%": 0.38461538,
+    "FT%": 0.8,
+    "TO": 1.3333333333333333,
+    "FGM": 5.0,
+    "FGA": 13.0,
+    "FTM": 2.6666666666666665,
+    "FTA": 3.3333333333333335,
+    "_src": "2027_total"
    },
    "proj": {
     "PTS": 20.6,
@@ -13030,6 +13030,64 @@
    }
   },
   {
+   "name": "Isaiah Joe",
+   "pos": "SG",
+   "elig": [
+    "SG"
+   ],
+   "team": "DET",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 17.5,
+    "REB": 2.0,
+    "AST": 2.0,
+    "STL": 1.1666666666666667,
+    "BLK": 0.0,
+    "3PM": 3.5,
+    "FG%": 0.48571429,
+    "FT%": 0.88888889,
+    "TO": 0.6666666666666666,
+    "FGM": 5.666666666666667,
+    "FGA": 11.666666666666666,
+    "FTM": 2.6666666666666665,
+    "FTA": 3.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 10.75,
+    "REB": 2.5,
+    "AST": 1.4027777777777777,
+    "STL": 0.6944444444444444,
+    "BLK": 0.19444444444444445,
+    "3PM": 2.5277777777777777,
+    "FG%": 0.453,
+    "FT%": 0.888,
+    "TO": 0.5972222222222222,
+    "FGM": 3.4444444444444446,
+    "FGA": 7.597222222222222,
+    "FTM": 1.3333333333333333,
+    "FTA": 1.5,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 14.11111111111111,
+    "REB": 1.8888888888888888,
+    "AST": 1.6666666666666667,
+    "STL": 0.8888888888888888,
+    "BLK": 0.1111111111111111,
+    "3PM": 2.6666666666666665,
+    "FG%": 0.46067416,
+    "FT%": 0.80769231,
+    "TO": 0.6666666666666666,
+    "FGM": 4.555555555555555,
+    "FGA": 9.88888888888889,
+    "FTM": 2.3333333333333335,
+    "FTA": 2.888888888888889,
+    "GP": 9.0
+   }
+  },
+  {
    "name": "Ja'Kobe Walter",
    "pos": "SG",
    "elig": [
@@ -13144,64 +13202,6 @@
     "FTM": 1.5555555555555556,
     "FTA": 1.7222222222222223,
     "GP": 18.0
-   }
-  },
-  {
-   "name": "Isaiah Joe",
-   "pos": "SG",
-   "elig": [
-    "SG"
-   ],
-   "team": "DET",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 17.5,
-    "REB": 2.0,
-    "AST": 2.0,
-    "STL": 1.1666666666666667,
-    "BLK": 0.0,
-    "3PM": 3.5,
-    "FG%": 0.48571429,
-    "FT%": 0.88888889,
-    "TO": 0.6666666666666666,
-    "FGM": 5.666666666666667,
-    "FGA": 11.666666666666666,
-    "FTM": 2.6666666666666665,
-    "FTA": 3.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 10.75,
-    "REB": 2.5,
-    "AST": 1.4027777777777777,
-    "STL": 0.6944444444444444,
-    "BLK": 0.19444444444444445,
-    "3PM": 2.5277777777777777,
-    "FG%": 0.453,
-    "FT%": 0.888,
-    "TO": 0.5972222222222222,
-    "FGM": 3.4444444444444446,
-    "FGA": 7.597222222222222,
-    "FTM": 1.3333333333333333,
-    "FTA": 1.5,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 14.11111111111111,
-    "REB": 1.8888888888888888,
-    "AST": 1.6666666666666667,
-    "STL": 0.8888888888888888,
-    "BLK": 0.1111111111111111,
-    "3PM": 2.6666666666666665,
-    "FG%": 0.46067416,
-    "FT%": 0.80769231,
-    "TO": 0.6666666666666666,
-    "FGM": 4.555555555555555,
-    "FGA": 9.88888888888889,
-    "FTM": 2.3333333333333335,
-    "FTA": 2.888888888888889,
-    "GP": 9.0
    }
   },
   {
@@ -13818,6 +13818,64 @@
    }
   },
   {
+   "name": "Zaccharie Risacher",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "DAL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 10.571428571428571,
+    "REB": 5.285714285714286,
+    "AST": 0.7142857142857143,
+    "STL": 0.5714285714285714,
+    "BLK": 0.7142857142857143,
+    "3PM": 0.8571428571428571,
+    "FG%": 0.52542373,
+    "FT%": 0.54545455,
+    "TO": 0.7142857142857143,
+    "FGM": 4.428571428571429,
+    "FGA": 8.428571428571429,
+    "FTM": 0.8571428571428571,
+    "FTA": 1.5714285714285714,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 10.102941176470589,
+    "REB": 3.7941176470588234,
+    "AST": 1.2058823529411764,
+    "STL": 0.8970588235294118,
+    "BLK": 0.5,
+    "3PM": 1.4705882352941178,
+    "FG%": 0.456,
+    "FT%": 0.66,
+    "TO": 0.8970588235294118,
+    "FGM": 3.823529411764706,
+    "FGA": 8.397058823529411,
+    "FTM": 0.9852941176470589,
+    "FTA": 1.5,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 9.157894736842104,
+    "REB": 5.105263157894737,
+    "AST": 1.2105263157894737,
+    "STL": 1.0526315789473684,
+    "BLK": 0.9473684210526315,
+    "3PM": 1.0,
+    "FG%": 0.46405229,
+    "FT%": 0.56521739,
+    "TO": 0.9473684210526315,
+    "FGM": 3.736842105263158,
+    "FGA": 8.052631578947368,
+    "FTM": 0.6842105263157895,
+    "FTA": 1.2105263157894737,
+    "GP": 19.0
+   }
+  },
+  {
    "name": "Jaylen Wells",
    "pos": "SF",
    "elig": [
@@ -13874,64 +13932,6 @@
     "FTM": 1.4285714285714286,
     "FTA": 1.7142857142857142,
     "GP": 21.0
-   }
-  },
-  {
-   "name": "Zaccharie Risacher",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "DAL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 10.571428571428571,
-    "REB": 5.285714285714286,
-    "AST": 0.7142857142857143,
-    "STL": 0.5714285714285714,
-    "BLK": 0.7142857142857143,
-    "3PM": 0.8571428571428571,
-    "FG%": 0.52542373,
-    "FT%": 0.54545455,
-    "TO": 0.7142857142857143,
-    "FGM": 4.428571428571429,
-    "FGA": 8.428571428571429,
-    "FTM": 0.8571428571428571,
-    "FTA": 1.5714285714285714,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 10.102941176470589,
-    "REB": 3.7941176470588234,
-    "AST": 1.2058823529411764,
-    "STL": 0.8970588235294118,
-    "BLK": 0.5,
-    "3PM": 1.4705882352941178,
-    "FG%": 0.456,
-    "FT%": 0.66,
-    "TO": 0.8970588235294118,
-    "FGM": 3.823529411764706,
-    "FGA": 8.397058823529411,
-    "FTM": 0.9852941176470589,
-    "FTA": 1.5,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 9.157894736842104,
-    "REB": 5.105263157894737,
-    "AST": 1.2105263157894737,
-    "STL": 1.0526315789473684,
-    "BLK": 0.9473684210526315,
-    "3PM": 1.0,
-    "FG%": 0.46405229,
-    "FT%": 0.56521739,
-    "TO": 0.9473684210526315,
-    "FGM": 3.736842105263158,
-    "FGA": 8.052631578947368,
-    "FTM": 0.6842105263157895,
-    "FTA": 1.2105263157894737,
-    "GP": 19.0
    }
   },
   {
@@ -14154,64 +14154,6 @@
    }
   },
   {
-   "name": "Kenrich Williams",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "OKC",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 11.285714285714286,
-    "REB": 4.285714285714286,
-    "AST": 1.8571428571428572,
-    "STL": 1.7142857142857142,
-    "BLK": 0.5714285714285714,
-    "3PM": 2.0,
-    "FG%": 0.54385965,
-    "FT%": 0.6,
-    "TO": 0.42857142857142855,
-    "FGM": 4.428571428571429,
-    "FGA": 8.142857142857142,
-    "FTM": 0.42857142857142855,
-    "FTA": 0.7142857142857143,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 6.323076923076923,
-    "REB": 3.3076923076923075,
-    "AST": 1.4,
-    "STL": 0.6,
-    "BLK": 0.1076923076923077,
-    "3PM": 0.8923076923076924,
-    "FG%": 0.474,
-    "FT%": 0.643,
-    "TO": 0.7076923076923077,
-    "FGM": 2.4615384615384617,
-    "FGA": 5.2,
-    "FTM": 0.5076923076923077,
-    "FTA": 0.8,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 8.45,
-    "REB": 4.0,
-    "AST": 1.55,
-    "STL": 0.8,
-    "BLK": 0.3,
-    "3PM": 1.55,
-    "FG%": 0.47727273,
-    "FT%": 0.70588235,
-    "TO": 0.35,
-    "FGM": 3.15,
-    "FGA": 6.6,
-    "FTM": 0.6,
-    "FTA": 0.85,
-    "GP": 20.0
-   }
-  },
-  {
    "name": "Jake LaRavia",
    "pos": "PF",
    "elig": [
@@ -14268,6 +14210,64 @@
     "FTM": 0.7368421052631579,
     "FTA": 1.2105263157894737,
     "GP": 19.0
+   }
+  },
+  {
+   "name": "Kenrich Williams",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "OKC",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 11.285714285714286,
+    "REB": 4.285714285714286,
+    "AST": 1.8571428571428572,
+    "STL": 1.7142857142857142,
+    "BLK": 0.5714285714285714,
+    "3PM": 2.0,
+    "FG%": 0.54385965,
+    "FT%": 0.6,
+    "TO": 0.42857142857142855,
+    "FGM": 4.428571428571429,
+    "FGA": 8.142857142857142,
+    "FTM": 0.42857142857142855,
+    "FTA": 0.7142857142857143,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 6.323076923076923,
+    "REB": 3.3076923076923075,
+    "AST": 1.4,
+    "STL": 0.6,
+    "BLK": 0.1076923076923077,
+    "3PM": 0.8923076923076924,
+    "FG%": 0.474,
+    "FT%": 0.643,
+    "TO": 0.7076923076923077,
+    "FGM": 2.4615384615384617,
+    "FGA": 5.2,
+    "FTM": 0.5076923076923077,
+    "FTA": 0.8,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 8.45,
+    "REB": 4.0,
+    "AST": 1.55,
+    "STL": 0.8,
+    "BLK": 0.3,
+    "3PM": 1.55,
+    "FG%": 0.47727273,
+    "FT%": 0.70588235,
+    "TO": 0.35,
+    "FGM": 3.15,
+    "FGA": 6.6,
+    "FTM": 0.6,
+    "FTA": 0.85,
+    "GP": 20.0
    }
   },
   {
@@ -14456,20 +14456,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
-    "STL": 0.0,
+    "PTS": 6.333333333333333,
+    "REB": 2.3333333333333335,
+    "AST": 1.3333333333333333,
+    "STL": 2.3333333333333335,
     "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 0.5,
+    "3PM": 1.0,
+    "FG%": 0.4,
     "FT%": 0.0,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
+    "TO": 1.0,
+    "FGM": 2.6666666666666665,
+    "FGA": 6.666666666666667,
     "FTM": 0.0,
     "FTA": 0.0,
-    "_src": "2027_last_15"
+    "_src": "2027_total"
    },
    "proj": {
     "PTS": 8.384615384615385,
@@ -15779,20 +15779,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
-    "STL": 0.0,
+    "PTS": 5.5,
+    "REB": 3.0,
+    "AST": 5.0,
+    "STL": 1.5,
     "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 0.2,
-    "FT%": 1.0,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
+    "3PM": 0.5,
+    "FG%": 0.22222222,
+    "FT%": 0.72727273,
+    "TO": 3.25,
+    "FGM": 1.5,
+    "FGA": 6.75,
+    "FTM": 2.0,
+    "FTA": 2.75,
+    "_src": "2027_last_30"
    },
    "proj": {
     "PTS": 11.166666666666666,
@@ -16004,50 +16004,6 @@
    }
   },
   {
-   "name": "Dominick Barlow",
-   "pos": "PF",
-   "elig": [
-    "PF",
-    "C"
-   ],
-   "team": "PHL",
-   "injury": "DAY_TO_DAY",
-   "pct": null,
-   "avg": {
-    "PTS": 9.75,
-    "REB": 5.5,
-    "AST": 0.5,
-    "STL": 0.75,
-    "BLK": 1.25,
-    "3PM": 0.25,
-    "FG%": 0.66666667,
-    "FT%": 0.66666667,
-    "TO": 0.25,
-    "FGM": 4.5,
-    "FGA": 6.75,
-    "FTM": 0.5,
-    "FTA": 0.75,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 9.75,
-    "REB": 5.5,
-    "AST": 0.5,
-    "STL": 0.75,
-    "BLK": 1.25,
-    "3PM": 0.25,
-    "FG%": 0.66666667,
-    "FT%": 0.66666667,
-    "TO": 0.25,
-    "FGM": 4.5,
-    "FGA": 6.75,
-    "FTM": 0.5,
-    "FTA": 0.75,
-    "GP": 4.0
-   }
-  },
-  {
    "name": "Sam Hauser",
    "pos": "SF",
    "elig": [
@@ -16104,6 +16060,50 @@
     "FTM": 0.15,
     "FTA": 0.2,
     "GP": 20.0
+   }
+  },
+  {
+   "name": "Dominick Barlow",
+   "pos": "PF",
+   "elig": [
+    "PF",
+    "C"
+   ],
+   "team": "PHL",
+   "injury": "DAY_TO_DAY",
+   "pct": null,
+   "avg": {
+    "PTS": 9.75,
+    "REB": 5.5,
+    "AST": 0.5,
+    "STL": 0.75,
+    "BLK": 1.25,
+    "3PM": 0.25,
+    "FG%": 0.66666667,
+    "FT%": 0.66666667,
+    "TO": 0.25,
+    "FGM": 4.5,
+    "FGA": 6.75,
+    "FTM": 0.5,
+    "FTA": 0.75,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 9.75,
+    "REB": 5.5,
+    "AST": 0.5,
+    "STL": 0.75,
+    "BLK": 1.25,
+    "3PM": 0.25,
+    "FG%": 0.66666667,
+    "FT%": 0.66666667,
+    "TO": 0.25,
+    "FGM": 4.5,
+    "FGA": 6.75,
+    "FTM": 0.5,
+    "FTA": 0.75,
+    "GP": 4.0
    }
   },
   {
@@ -16820,49 +16820,6 @@
    "season": {}
   },
   {
-   "name": "Allen Graves",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "TOR",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 8.142857142857142,
-    "REB": 5.0,
-    "AST": 1.0,
-    "STL": 1.1428571428571428,
-    "BLK": 0.2857142857142857,
-    "3PM": 1.4285714285714286,
-    "FG%": 0.46341463,
-    "FT%": 0.81818182,
-    "TO": 0.42857142857142855,
-    "FGM": 2.7142857142857144,
-    "FGA": 5.857142857142857,
-    "FTM": 1.2857142857142858,
-    "FTA": 1.5714285714285714,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 5.894736842105263,
-    "REB": 3.473684210526316,
-    "AST": 0.7894736842105263,
-    "STL": 0.6842105263157895,
-    "BLK": 0.3684210526315789,
-    "3PM": 0.8947368421052632,
-    "FG%": 0.44318182,
-    "FT%": 0.73913043,
-    "TO": 0.2631578947368421,
-    "FGM": 2.0526315789473686,
-    "FGA": 4.631578947368421,
-    "FTM": 0.8947368421052632,
-    "FTA": 1.2105263157894737,
-    "GP": 19.0
-   }
-  },
-  {
    "name": "Herbert Jones",
    "pos": "SF",
    "elig": [
@@ -16919,6 +16876,49 @@
     "FTM": 0.5714285714285714,
     "FTA": 0.9047619047619048,
     "GP": 21.0
+   }
+  },
+  {
+   "name": "Allen Graves",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "TOR",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 8.142857142857142,
+    "REB": 5.0,
+    "AST": 1.0,
+    "STL": 1.1428571428571428,
+    "BLK": 0.2857142857142857,
+    "3PM": 1.4285714285714286,
+    "FG%": 0.46341463,
+    "FT%": 0.81818182,
+    "TO": 0.42857142857142855,
+    "FGM": 2.7142857142857144,
+    "FGA": 5.857142857142857,
+    "FTM": 1.2857142857142858,
+    "FTA": 1.5714285714285714,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 5.894736842105263,
+    "REB": 3.473684210526316,
+    "AST": 0.7894736842105263,
+    "STL": 0.6842105263157895,
+    "BLK": 0.3684210526315789,
+    "3PM": 0.8947368421052632,
+    "FG%": 0.44318182,
+    "FT%": 0.73913043,
+    "TO": 0.2631578947368421,
+    "FGM": 2.0526315789473686,
+    "FGA": 4.631578947368421,
+    "FTM": 0.8947368421052632,
+    "FTA": 1.2105263157894737,
+    "GP": 19.0
    }
   },
   {
@@ -17082,49 +17082,6 @@
    }
   },
   {
-   "name": "Mario Hezonja",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "CLE",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 9.142857142857142,
-    "REB": 5.428571428571429,
-    "AST": 2.142857142857143,
-    "STL": 0.2857142857142857,
-    "BLK": 0.0,
-    "3PM": 1.1428571428571428,
-    "FG%": 0.55102041,
-    "FT%": 1.0,
-    "TO": 1.0,
-    "FGM": 3.857142857142857,
-    "FGA": 7.0,
-    "FTM": 0.2857142857142857,
-    "FTA": 0.2857142857142857,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 8.1,
-    "REB": 5.35,
-    "AST": 1.65,
-    "STL": 0.5,
-    "BLK": 0.15,
-    "3PM": 1.1,
-    "FG%": 0.4751773,
-    "FT%": 0.6,
-    "TO": 0.95,
-    "FGM": 3.35,
-    "FGA": 7.05,
-    "FTM": 0.3,
-    "FTA": 0.5,
-    "GP": 20.0
-   }
-  },
-  {
    "name": "Bennett Stirtz",
    "pos": "PG",
    "elig": [
@@ -17195,6 +17152,49 @@
     "_src": "2027_projected"
    },
    "season": {}
+  },
+  {
+   "name": "Mario Hezonja",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "CLE",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 9.142857142857142,
+    "REB": 5.428571428571429,
+    "AST": 2.142857142857143,
+    "STL": 0.2857142857142857,
+    "BLK": 0.0,
+    "3PM": 1.1428571428571428,
+    "FG%": 0.55102041,
+    "FT%": 1.0,
+    "TO": 1.0,
+    "FGM": 3.857142857142857,
+    "FGA": 7.0,
+    "FTM": 0.2857142857142857,
+    "FTA": 0.2857142857142857,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 8.1,
+    "REB": 5.35,
+    "AST": 1.65,
+    "STL": 0.5,
+    "BLK": 0.15,
+    "3PM": 1.1,
+    "FG%": 0.4751773,
+    "FT%": 0.6,
+    "TO": 0.95,
+    "FGM": 3.35,
+    "FGA": 7.05,
+    "FTM": 0.3,
+    "FTA": 0.5,
+    "GP": 20.0
+   }
   },
   {
    "name": "Isaac Okoro",
@@ -18231,49 +18231,6 @@
    }
   },
   {
-   "name": "Svi Mykhailiuk",
-   "pos": "SG",
-   "elig": [
-    "SG"
-   ],
-   "team": "UTA",
-   "injury": "OUT",
-   "pct": null,
-   "avg": {
-    "PTS": 14.428571428571429,
-    "REB": 4.142857142857143,
-    "AST": 2.857142857142857,
-    "STL": 0.42857142857142855,
-    "BLK": 0.0,
-    "3PM": 3.5714285714285716,
-    "FG%": 0.48529412,
-    "FT%": 0.90909091,
-    "TO": 2.2857142857142856,
-    "FGM": 4.714285714285714,
-    "FGA": 9.714285714285714,
-    "FTM": 1.4285714285714286,
-    "FTA": 1.5714285714285714,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 7.2,
-    "REB": 2.45,
-    "AST": 1.65,
-    "STL": 0.55,
-    "BLK": 0.0,
-    "3PM": 1.65,
-    "FG%": 0.39370079,
-    "FT%": 0.84615385,
-    "TO": 1.05,
-    "FGM": 2.5,
-    "FGA": 6.35,
-    "FTM": 0.55,
-    "FTA": 0.65,
-    "GP": 20.0
-   }
-  },
-  {
    "name": "Luke Kennard",
    "pos": "SG",
    "elig": [
@@ -18329,6 +18286,49 @@
     "FTM": 0.4444444444444444,
     "FTA": 0.6111111111111112,
     "GP": 18.0
+   }
+  },
+  {
+   "name": "Svi Mykhailiuk",
+   "pos": "SG",
+   "elig": [
+    "SG"
+   ],
+   "team": "UTA",
+   "injury": "OUT",
+   "pct": null,
+   "avg": {
+    "PTS": 14.428571428571429,
+    "REB": 4.142857142857143,
+    "AST": 2.857142857142857,
+    "STL": 0.42857142857142855,
+    "BLK": 0.0,
+    "3PM": 3.5714285714285716,
+    "FG%": 0.48529412,
+    "FT%": 0.90909091,
+    "TO": 2.2857142857142856,
+    "FGM": 4.714285714285714,
+    "FGA": 9.714285714285714,
+    "FTM": 1.4285714285714286,
+    "FTA": 1.5714285714285714,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 7.2,
+    "REB": 2.45,
+    "AST": 1.65,
+    "STL": 0.55,
+    "BLK": 0.0,
+    "3PM": 1.65,
+    "FG%": 0.39370079,
+    "FT%": 0.84615385,
+    "TO": 1.05,
+    "FGM": 2.5,
+    "FGA": 6.35,
+    "FTM": 0.55,
+    "FTA": 0.65,
+    "GP": 20.0
    }
   },
   {
@@ -18534,6 +18534,64 @@
    }
   },
   {
+   "name": "Kris Murray",
+   "pos": "PF",
+   "elig": [
+    "PF"
+   ],
+   "team": "MEM",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 5.888888888888889,
+    "REB": 2.0,
+    "AST": 1.3333333333333333,
+    "STL": 1.6666666666666667,
+    "BLK": 0.4444444444444444,
+    "3PM": 0.5555555555555556,
+    "FG%": 0.52272727,
+    "FT%": 0.5,
+    "TO": 0.3333333333333333,
+    "FGM": 2.5555555555555554,
+    "FGA": 4.888888888888889,
+    "FTM": 0.2222222222222222,
+    "FTA": 0.4444444444444444,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 5.602941176470588,
+    "REB": 3.3970588235294117,
+    "AST": 1.2941176470588236,
+    "STL": 0.7941176470588235,
+    "BLK": 0.39705882352941174,
+    "3PM": 0.5735294117647058,
+    "FG%": 0.456,
+    "FT%": 0.649,
+    "TO": 0.7941176470588235,
+    "FGM": 2.1911764705882355,
+    "FGA": 4.794117647058823,
+    "FTM": 0.6470588235294118,
+    "FTA": 1.0,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 3.6470588235294117,
+    "REB": 1.8235294117647058,
+    "AST": 1.0,
+    "STL": 1.0,
+    "BLK": 0.5294117647058824,
+    "3PM": 0.35294117647058826,
+    "FG%": 0.44067797,
+    "FT%": 0.66666667,
+    "TO": 0.23529411764705882,
+    "FGM": 1.5294117647058822,
+    "FGA": 3.4705882352941178,
+    "FTM": 0.23529411764705882,
+    "FTA": 0.35294117647058826,
+    "GP": 17.0
+   }
+  },
+  {
    "name": "Baylor Scheierman",
    "pos": "SG",
    "elig": [
@@ -18636,7 +18694,7 @@
    }
   },
   {
-   "name": "Kris Murray",
+   "name": "Taylor Hendricks",
    "pos": "PF",
    "elig": [
     "PF"
@@ -18645,52 +18703,37 @@
    "injury": "ACTIVE",
    "pct": null,
    "avg": {
-    "PTS": 5.888888888888889,
-    "REB": 2.0,
-    "AST": 1.3333333333333333,
-    "STL": 1.6666666666666667,
+    "PTS": 10.444444444444445,
+    "REB": 3.5555555555555554,
+    "AST": 1.2222222222222223,
+    "STL": 0.5555555555555556,
     "BLK": 0.4444444444444444,
-    "3PM": 0.5555555555555556,
-    "FG%": 0.52272727,
-    "FT%": 0.5,
-    "TO": 0.3333333333333333,
-    "FGM": 2.5555555555555554,
-    "FGA": 4.888888888888889,
-    "FTM": 0.2222222222222222,
-    "FTA": 0.4444444444444444,
+    "3PM": 0.7777777777777778,
+    "FG%": 0.52173913,
+    "FT%": 0.68181818,
+    "TO": 1.1111111111111112,
+    "FGM": 4.0,
+    "FGA": 7.666666666666667,
+    "FTM": 1.6666666666666667,
+    "FTA": 2.4444444444444446,
     "_src": "2027_last_15"
    },
-   "proj": {
-    "PTS": 5.602941176470588,
-    "REB": 3.3970588235294117,
-    "AST": 1.2941176470588236,
-    "STL": 0.7941176470588235,
-    "BLK": 0.39705882352941174,
-    "3PM": 0.5735294117647058,
-    "FG%": 0.456,
-    "FT%": 0.649,
-    "TO": 0.7941176470588235,
-    "FGM": 2.1911764705882355,
-    "FGA": 4.794117647058823,
-    "FTM": 0.6470588235294118,
-    "FTA": 1.0,
-    "_src": "2027_projected"
-   },
+   "proj": {},
    "season": {
-    "PTS": 3.6470588235294117,
-    "REB": 1.8235294117647058,
-    "AST": 1.0,
-    "STL": 1.0,
-    "BLK": 0.5294117647058824,
-    "3PM": 0.35294117647058826,
-    "FG%": 0.44067797,
-    "FT%": 0.66666667,
-    "TO": 0.23529411764705882,
-    "FGM": 1.5294117647058822,
-    "FGA": 3.4705882352941178,
-    "FTM": 0.23529411764705882,
-    "FTA": 0.35294117647058826,
-    "GP": 17.0
+    "PTS": 8.125,
+    "REB": 3.375,
+    "AST": 0.875,
+    "STL": 0.4375,
+    "BLK": 0.3125,
+    "3PM": 0.875,
+    "FG%": 0.54022989,
+    "FT%": 0.70967742,
+    "TO": 0.8125,
+    "FGM": 2.9375,
+    "FGA": 5.4375,
+    "FTM": 1.375,
+    "FTA": 1.9375,
+    "GP": 16.0
    }
   },
   {
@@ -18737,49 +18780,6 @@
    }
   },
   {
-   "name": "Taylor Hendricks",
-   "pos": "PF",
-   "elig": [
-    "PF"
-   ],
-   "team": "MEM",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 10.444444444444445,
-    "REB": 3.5555555555555554,
-    "AST": 1.2222222222222223,
-    "STL": 0.5555555555555556,
-    "BLK": 0.4444444444444444,
-    "3PM": 0.7777777777777778,
-    "FG%": 0.52173913,
-    "FT%": 0.68181818,
-    "TO": 1.1111111111111112,
-    "FGM": 4.0,
-    "FGA": 7.666666666666667,
-    "FTM": 1.6666666666666667,
-    "FTA": 2.4444444444444446,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 8.125,
-    "REB": 3.375,
-    "AST": 0.875,
-    "STL": 0.4375,
-    "BLK": 0.3125,
-    "3PM": 0.875,
-    "FG%": 0.54022989,
-    "FT%": 0.70967742,
-    "TO": 0.8125,
-    "FGM": 2.9375,
-    "FGA": 5.4375,
-    "FTM": 1.375,
-    "FTA": 1.9375,
-    "GP": 16.0
-   }
-  },
-  {
    "name": "Ben Simmons",
    "pos": "PG",
    "elig": [
@@ -18816,20 +18816,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
-    "STL": 0.0,
-    "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 1.0,
-    "FT%": 0.0,
+    "PTS": 7.25,
+    "REB": 7.5,
+    "AST": 1.25,
+    "STL": 0.5,
+    "BLK": 0.5,
+    "3PM": 0.5,
+    "FG%": 0.6,
+    "FT%": 1.0,
     "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
+    "FGM": 3.0,
+    "FGA": 5.0,
+    "FTM": 0.75,
+    "FTA": 0.75,
+    "_src": "2027_total"
    },
    "proj": {},
    "season": {
@@ -19637,6 +19637,49 @@
    }
   },
   {
+   "name": "Ousmane Dieng",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "MIL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 13.0,
+    "REB": 9.0,
+    "AST": 9.0,
+    "STL": 1.0,
+    "BLK": 2.0,
+    "3PM": 3.0,
+    "FG%": 0.71428571,
+    "FT%": 0.0,
+    "TO": 1.0,
+    "FGM": 5.0,
+    "FGA": 7.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 4.7272727272727275,
+    "REB": 1.9090909090909092,
+    "AST": 1.7272727272727273,
+    "STL": 0.2727272727272727,
+    "BLK": 0.18181818181818182,
+    "3PM": 0.9090909090909091,
+    "FG%": 0.46341463,
+    "FT%": 0.66666667,
+    "TO": 0.2727272727272727,
+    "FGM": 1.7272727272727273,
+    "FGA": 3.727272727272727,
+    "FTM": 0.36363636363636365,
+    "FTA": 0.5454545454545454,
+    "GP": 11.0
+   }
+  },
+  {
    "name": "Hugo Gonzalez",
    "pos": "SF",
    "elig": [
@@ -19837,49 +19880,6 @@
     "FTM": 1.2352941176470589,
     "FTA": 1.411764705882353,
     "GP": 17.0
-   }
-  },
-  {
-   "name": "Ousmane Dieng",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "MIL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 13.0,
-    "REB": 9.0,
-    "AST": 9.0,
-    "STL": 1.0,
-    "BLK": 2.0,
-    "3PM": 3.0,
-    "FG%": 0.71428571,
-    "FT%": 0.0,
-    "TO": 1.0,
-    "FGM": 5.0,
-    "FGA": 7.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 4.7272727272727275,
-    "REB": 1.9090909090909092,
-    "AST": 1.7272727272727273,
-    "STL": 0.2727272727272727,
-    "BLK": 0.18181818181818182,
-    "3PM": 0.9090909090909091,
-    "FG%": 0.46341463,
-    "FT%": 0.66666667,
-    "TO": 0.2727272727272727,
-    "FGM": 1.7272727272727273,
-    "FGA": 3.727272727272727,
-    "FTM": 0.36363636363636365,
-    "FTA": 0.5454545454545454,
-    "GP": 11.0
    }
   },
   {
@@ -20532,20 +20532,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
+    "PTS": 5.25,
+    "REB": 2.0,
+    "AST": 1.25,
     "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 0.0,
+    "3PM": 0.75,
+    "FG%": 0.5,
     "FT%": 0.0,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
+    "TO": 1.0,
+    "FGM": 2.25,
+    "FGA": 4.5,
     "FTM": 0.0,
     "FTA": 0.0,
-    "_src": "2027_last_15"
+    "_src": "2027_total"
    },
    "proj": {},
    "season": {
@@ -21351,6 +21351,90 @@
    "link": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
    "published": "Sun, 29 Nov 2026 6:20:00 PM PST",
    "summary": "Barnes totaled 41 points (16-29 FG, 2-5 3Pt, 7-8 FT), 10 rebounds, four assists and a block in 37 minutes during Sunday's 118-105 win over the Nuggets.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "ESPN",
+   "title": "Warriors' Curry targeting Dec. 7 return, wants oblique feeling 'bulletproof'",
+   "link": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
+   "published": "Mon, 30 Nov 2026 00:14:33 EST",
+   "summary": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver."
+  },
+  {
+   "source": "ESPN",
+   "title": "Wemby misses some of his 'crazy stuff' but values consistent 40-point games",
+   "link": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game",
+   "published": "Mon, 30 Nov 2026 00:14:33 EST",
+   "summary": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks."
+  },
+  {
+   "source": "ESPN",
+   "title": "Giannis comes off bench in win, says he needed extra warm-up time",
+   "link": "https://www.espn.com/nba/story/_/id/50641548/giannis-comes-bench-win-needed-extra-warm",
+   "published": "Mon, 30 Nov 2026 00:14:33 EST",
+   "summary": "Giannis Antetokounmpo started Sunday's game off the bench, explaining after the win that he needed more time to loosen up his body before checking in."
+  },
+  {
+   "source": "ESPN",
+   "title": "Morant returns with 24 points, 10 assists to key Blazers' rally",
+   "link": "https://www.espn.com/nba/story/_/id/50640607/ja-returns-24-points-10-assists-key-blazers-rally",
+   "published": "Mon, 30 Nov 2026 00:14:33 EST",
+   "summary": "Ja Morant had 24 points and 10 assists, including two key ones in the clutch, to lead the Blazers to a comeback win in his first action in nearly a month."
+  },
+  {
+   "source": "ESPN",
+   "title": "Sources: Jazz signing free agent guard Thomas to 2-year deal",
+   "link": "https://www.espn.com/nba/story/_/id/50640024/sources-jazz-signing-free-agent-guard-thomas-2-year-deal",
+   "published": "Mon, 30 Nov 2026 00:14:33 EST",
+   "summary": "Free agent guard Cam Thomas is signing a two-year deal with the Utah Jazz, sources told ESPN's Shams Charania on Sunday."
+  },
+  {
+   "source": "ESPN",
+   "title": "Wizards prez cites lack of effort, accountability as reason for coaching change",
+   "link": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change",
+   "published": "Mon, 30 Nov 2026 00:14:33 EST",
+   "summary": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe."
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83c\udf7c 'Baby Hali': Tyrese, Jade Haliburton announce they are expecting their first child",
+   "link": "https://www.espn.com/nba/story/_/id/50586828/tyrese-jade-haliburton-expecting-first-child",
+   "published": "Mon, 30 Nov 2026 00:14:33 EST",
+   "summary": "The couple wed in August after seven years of dating and announced the news that they're expecting on Instagram."
+  },
+  {
+   "source": "ESPN",
+   "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
+   "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+   "published": "Sun, 29 Nov 2026 22:50:36 EST",
+   "summary": "Victor Wembanyama's Spurs got the better of Luka Doncic's Lakers in an NBA Cup game with playoff-like intensity."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA Cup: Quarterfinal preview, updates and more",
+   "link": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+   "published": "Sun, 29 Nov 2026 11:01:49 EST",
+   "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA buzz: Latest news, including the Wizards firing head coach Brian Keefe",
+   "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "published": "Sun, 29 Nov 2026 00:11:33 EST",
+   "summary": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA Power Rankings: One player, coach or exec for whom each team is most thankful",
+   "link": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving",
+   "published": "Sat, 28 Nov 2026 01:02:32 EST",
+   "summary": "Here's where all 30 teams rank this week -- and the one person each franchise should be thanking most."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA Rookie Rankings: Which stars are rising early in season?",
+   "link": "https://www.espn.com/nba/story/_/id/50544296/nba-rookie-rankings-early-stats",
+   "published": "Sat, 28 Nov 2026 01:02:32 EST",
+   "summary": "Our first edition of rookie rankings features 10 players standing out early from a strong 2026 draft class."
   }
  ],
  "games": {
@@ -25094,6 +25178,6 @@
   "picked_total": 8696.0,
   "direct_total": 8696.0,
   "direct_teams": 10,
-  "run_seconds": 5.9
+  "run_seconds": 3.9
  }
 }
