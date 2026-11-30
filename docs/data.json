@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:50:23.816681Z",
+ "updated": "2026-11-30T05:00:36.350508Z",
  "week": 6,
  "cats": [
   "PTS",
@@ -3802,7 +3802,7 @@
     "injury": "OUT",
     "team": "CHA",
     "avg": {
-     "PTS": 3.0,
+     "PTS": 0.0,
      "REB": 0.0,
      "AST": 0.0,
      "STL": 0.0,
@@ -3810,12 +3810,12 @@
      "3PM": 0.0,
      "FG%": 0.0,
      "FT%": 1.0,
-     "TO": 2.0,
+     "TO": 0.0,
      "FGM": 0.0,
-     "FGA": 1.0,
-     "FTM": 3.0,
-     "FTA": 3.0,
-     "_src": "2027_last_30"
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.756410256410255,
@@ -6741,20 +6741,20 @@
     "injury": "OUT",
     "team": "IND",
     "avg": {
-     "PTS": 21.75,
-     "REB": 4.5,
-     "AST": 9.5,
-     "STL": 1.25,
-     "BLK": 0.75,
-     "3PM": 2.5,
-     "FG%": 0.51612903,
-     "FT%": 0.86666667,
-     "TO": 2.25,
-     "FGM": 8.0,
-     "FGA": 15.5,
-     "FTM": 3.25,
-     "FTA": 3.75,
-     "_src": "2027_total"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.47058824,
+     "FT%": 0.66666667,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.15625,
@@ -9926,20 +9926,20 @@
     "injury": "OUT",
     "team": "CHI",
     "avg": {
-     "PTS": 17.0,
-     "REB": 5.4,
-     "AST": 1.6,
-     "STL": 1.8,
-     "BLK": 0.4,
-     "3PM": 3.0,
-     "FG%": 0.42857143,
-     "FT%": 0.71428571,
-     "TO": 2.2,
-     "FGM": 6.0,
-     "FGA": 14.0,
-     "FTM": 2.0,
-     "FTA": 2.8,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.71428571,
+     "FT%": 1.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 17.91549295774648,
@@ -10220,20 +10220,20 @@
     "injury": "OUT",
     "team": "OKC",
     "avg": {
-     "PTS": 12.0,
-     "REB": 9.333333333333334,
-     "AST": 1.3333333333333333,
-     "STL": 0.6666666666666666,
-     "BLK": 3.0,
-     "3PM": 0.6666666666666666,
-     "FG%": 0.40740741,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.3,
      "FT%": 1.0,
-     "TO": 1.6666666666666667,
-     "FGM": 3.6666666666666665,
-     "FGA": 9.0,
-     "FTM": 4.0,
-     "FTA": 4.0,
-     "_src": "2027_total"
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 16.50769230769231,
@@ -21354,171 +21354,181 @@
   }
  ],
  "games": {
-  "today": "2026-11-29",
-  "days_left": 1,
+  "today": "2026-11-30",
+  "days_left": 7,
   "by_team": {
    "CHA": {
-    "rest": 0,
-    "next": 2
+    "rest": 2,
+    "next": 3
    },
    "WSH": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "DET": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 1
    },
    "DEN": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "BKN": {
-    "rest": 0,
-    "next": 2
+    "rest": 2,
+    "next": 3
    },
    "OKC": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "HOU": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "LAL": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 1
    },
    "DAL": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 0
    },
    "BOS": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 1
    },
    "MIL": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "SA": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 1
    },
    "SAC": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "NO": {
-    "rest": 0,
-    "next": 2
+    "rest": 2,
+    "next": 3
    },
    "CLE": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "IND": {
-    "rest": 0,
-    "next": 2
+    "rest": 2,
+    "next": 3
    },
    "PHI": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 1
    },
    "MEM": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 1
    },
    "MIA": {
-    "rest": 0,
-    "next": 2
+    "rest": 2,
+    "next": 3
    },
    "ATL": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 1
    },
    "CHI": {
-    "rest": 0,
-    "next": 2
+    "rest": 2,
+    "next": 3
    },
    "NY": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "TOR": {
-    "rest": 0,
-    "next": 2
+    "rest": 2,
+    "next": 3
    },
    "PHX": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "LAC": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "GS": {
-    "rest": 0,
-    "next": 1
+    "rest": 1,
+    "next": 3
    },
    "UTAH": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "POR": {
-    "rest": 0,
-    "next": 3
-   },
-   "MIN": {
-    "rest": 0,
-    "next": 3
-   },
-   "ORL": {
-    "rest": 0,
-    "next": 2
-   },
-   "GSW": {
-    "rest": 0,
+    "rest": 3,
     "next": 1
    },
-   "NYK": {
-    "rest": 0,
-    "next": 3
-   },
-   "NOP": {
-    "rest": 0,
+   "MIN": {
+    "rest": 3,
     "next": 2
    },
-   "SAS": {
+   "ORL": {
+    "rest": 2,
+    "next": 2
+   },
+   "TBD": {
     "rest": 0,
+    "next": 6
+   },
+   "GSW": {
+    "rest": 1,
     "next": 3
+   },
+   "NYK": {
+    "rest": 3,
+    "next": 2
+   },
+   "NOP": {
+    "rest": 2,
+    "next": 3
+   },
+   "SAS": {
+    "rest": 3,
+    "next": 1
    },
    "UTA": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "PHL": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 1
    },
    "WAS": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    },
    "PHO": {
-    "rest": 0,
-    "next": 3
+    "rest": 3,
+    "next": 2
    }
   },
   "days": [
-   "2026-11-29",
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
    "2026-12-04",
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13"
   ],
   "by_day": {
    "2026-11-30": [
@@ -21635,6 +21645,98 @@
     "LAL",
     "DEN",
     "SAC"
+   ],
+   "2026-12-07": [
+    "IND",
+    "MIA",
+    "TOR",
+    "CHA",
+    "CHI",
+    "BKN",
+    "NO",
+    "NOP",
+    "GS",
+    "GSW"
+   ],
+   "2026-12-08": [
+    "TBD",
+    "TBD",
+    "TBD",
+    "TBD"
+   ],
+   "2026-12-10": [
+    "CHA",
+    "NY",
+    "NYK",
+    "ORL",
+    "CHI",
+    "WSH",
+    "WAS",
+    "IND",
+    "BKN",
+    "NO",
+    "NOP",
+    "MIA",
+    "CLE",
+    "MIL",
+    "TOR",
+    "PHX",
+    "PHO",
+    "OKC",
+    "GS",
+    "GSW",
+    "DEN",
+    "LAL",
+    "UTAH",
+    "UTA",
+    "SAC",
+    "MIN",
+    "LAC",
+    "HOU"
+   ],
+   "2026-12-11": [
+    "TBD",
+    "TBD"
+   ],
+   "2026-12-12": [
+    "MEM",
+    "MIL",
+    "WSH",
+    "WAS",
+    "CHA",
+    "PHI",
+    "PHL",
+    "ORL",
+    "CLE",
+    "GS",
+    "GSW",
+    "MIA",
+    "NY",
+    "NYK",
+    "PHX",
+    "PHO",
+    "MIN",
+    "UTAH",
+    "UTA",
+    "DEN",
+    "POR",
+    "ATL"
+   ],
+   "2026-12-13": [
+    "BKN",
+    "BOS",
+    "OKC",
+    "TOR",
+    "IND",
+    "DET",
+    "CHI",
+    "HOU",
+    "SA",
+    "SAS",
+    "LAC",
+    "SAC",
+    "NO",
+    "NOP"
    ]
   }
  },
@@ -24992,6 +25094,6 @@
   "picked_total": 8696.0,
   "direct_total": 8696.0,
   "direct_teams": 10,
-  "run_seconds": 2.6
+  "run_seconds": 4.1
  }
 }
