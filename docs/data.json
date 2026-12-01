@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:00:35.590951Z",
+ "updated": "2026-12-01T23:10:28.769333Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -4726,7 +4726,7 @@
      "C"
     ],
     "slot": "IR",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
      "PTS": 36.0,
@@ -5724,7 +5724,7 @@
      "SG"
     ],
     "slot": "PG",
-    "injury": "DAY_TO_DAY",
+    "injury": "OUT",
     "team": "CLE",
     "avg": {
      "PTS": 23.833333333333332,
@@ -7020,7 +7020,7 @@
      "SG"
     ],
     "slot": "UT",
-    "injury": "OUT",
+    "injury": "ACTIVE",
     "team": "IND",
     "avg": {
      "PTS": 21.75,
@@ -8518,7 +8518,7 @@
      "SG"
     ],
     "slot": "PG",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "ATL",
     "avg": {
      "PTS": 20.4,
@@ -16639,7 +16639,7 @@
     "C"
    ],
    "team": "PHL",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 9.75,
@@ -17394,7 +17394,7 @@
     "PG"
    ],
    "team": "MIL",
-   "injury": "OUT",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 8.8,
@@ -21641,6 +21641,27 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Tyrese Haliburton: Officially available",
+   "link": "https://www.rotowire.com//basketball/player/tyrese-haliburton-5114",
+   "published": "Tue, 01 Dec 2026 3:09:00 PM PST",
+   "summary": "Haliburton (hamstring) will play in Tuesday's game against the Cavaliers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Victor Wembanyama: Off injury report for Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+   "published": "Tue, 01 Dec 2026 3:09:00 PM PST",
+   "summary": "Wembanyama (back) is not listed on the injury report for Wednesday's game against Toronto.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Nickeil Alexander-Walker: Good to go Tuesday",
+   "link": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
+   "published": "Tue, 01 Dec 2026 3:05:00 PM PST",
+   "summary": "Alexander-Walker (illness) is listed as available for Tuesday's game in Miami.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Pelle Larsson: Upgraded to available",
    "link": "https://www.rotowire.com//basketball/player/pelle-larsson-6013",
    "published": "Tue, 01 Dec 2026 2:49:00 PM PST",
@@ -21652,27 +21673,6 @@
    "link": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
    "published": "Tue, 01 Dec 2026 2:49:00 PM PST",
    "summary": "Antetokounmpo (leg) is available for Tuesday's game against the Hawks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Trey Murphy: Probable for Wednesday",
-   "link": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
-   "published": "Tue, 01 Dec 2026 2:36:00 PM PST",
-   "summary": "Murphy (knees) is probable for Wednesday's game against the Lakers.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Paul George: Cleared from injury report",
-   "link": "https://www.rotowire.com//basketball/player/paul-george-3114",
-   "published": "Tue, 01 Dec 2026 2:25:00 PM PST",
-   "summary": "George (rest) is available for Wednesday's game against the Hornets.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Paul Reed: Iffy for Wednesday",
-   "link": "https://www.rotowire.com//basketball/player/paul-reed-5124",
-   "published": "Tue, 01 Dec 2026 2:23:00 PM PST",
-   "summary": "Reed (wrist) is questionable for Wednesday's game against the Grizzlies.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -25474,6 +25474,6 @@
   "picked_total": 1494.0,
   "direct_total": 1494.0,
   "direct_teams": 10,
-  "run_seconds": 4.2
+  "run_seconds": 4.6
  }
 }
