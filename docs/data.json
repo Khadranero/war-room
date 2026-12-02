@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:00:46.111047Z",
+ "updated": "2026-12-02T18:10:28.698659Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -2437,7 +2437,7 @@
      "PF"
     ],
     "slot": "IR",
-    "injury": "ACTIVE",
+    "injury": "DAY_TO_DAY",
     "team": "PHL",
     "avg": {
      "PTS": 22.0,
@@ -8460,7 +8460,7 @@
      "C"
     ],
     "slot": "UT",
-    "injury": "ACTIVE",
+    "injury": "OUT",
     "team": "PHL",
     "avg": {
      "PTS": 20.0,
@@ -21561,6 +21561,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "LeBron James: Doubtful for Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+   "published": "Wed, 02 Dec 2026 10:05:00 AM PST",
+   "summary": "James (back) is doubtful for Wednesday's game against Denver.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Cade Cunningham: Ruled out Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/cade-cunningham-5336",
+   "published": "Wed, 02 Dec 2026 10:05:00 AM PST",
+   "summary": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Ty Jerome: Shooting woes continue Tuesday",
    "link": "https://www.rotowire.com//basketball/player/ty-jerome-4774",
    "published": "Wed, 02 Dec 2026 8:37:00 AM PST",
@@ -21579,20 +21593,6 @@
    "link": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
    "published": "Wed, 02 Dec 2026 8:14:00 AM PST",
    "summary": "Maxey contributed 29 points (10-22 FG, 2-9 3Pt, 7-7 FT), two rebounds, four assists and two steals in 38 minutes during Tuesday's 103-97 victory over the Grizzlies.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "LaMelo Ball: Won't play Wednesday",
-   "link": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
-   "published": "Wed, 02 Dec 2026 7:51:00 AM PST",
-   "summary": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Yaxel Lendeborg: Nets 22 points with full line",
-   "link": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
-   "published": "Tue, 01 Dec 2026 10:01:00 PM PST",
-   "summary": "Lendeborg totaled 22 points (7-15 FG, 4-9 3Pt, 4-7 FT), eight rebounds, three assists, two steals and six turnovers across 34 minutes in Tuesday's 114-110 loss to the Jazz.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -25394,6 +25394,6 @@
   "picked_total": 3283.0,
   "direct_total": 3283.0,
   "direct_teams": 10,
-  "run_seconds": 3.4
+  "run_seconds": 3.9
  }
 }
