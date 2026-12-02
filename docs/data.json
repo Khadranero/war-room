@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:00:41.900903Z",
+ "updated": "2026-12-02T19:10:40.867738Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -9163,7 +9163,7 @@
      "SG",
      "SF"
     ],
-    "slot": "F",
+    "slot": "BE",
     "injury": "DAY_TO_DAY",
     "team": "MIL",
     "avg": {
@@ -9453,8 +9453,8 @@
     "elig": [
      "SF"
     ],
-    "slot": "BE",
-    "injury": "DAY_TO_DAY",
+    "slot": "F",
+    "injury": "ACTIVE",
     "team": "LAL",
     "avg": {
      "PTS": 7.714285714285714,
@@ -17452,7 +17452,7 @@
     "PG"
    ],
    "team": "MIL",
-   "injury": "ACTIVE",
+   "injury": "OUT",
    "pct": null,
    "avg": {
     "PTS": 8.8,
@@ -21585,6 +21585,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Matisse Thybulle: Available Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/matisse-thybulle-4802",
+   "published": "Wed, 02 Dec 2026 11:05:00 AM PST",
+   "summary": "Thybulle (back) is available for Wednesday's game against New Orleans, Ryan Ward of SI.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Josh Hart: Iffy to face Milwaukee",
    "link": "https://www.rotowire.com//basketball/player/josh-hart-4136",
    "published": "Wed, 02 Dec 2026 10:56:00 AM PST",
@@ -21610,13 +21617,6 @@
    "link": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
    "published": "Wed, 02 Dec 2026 10:16:00 AM PST",
    "summary": "Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Zach Edey: Cleared from injury report",
-   "link": "https://www.rotowire.com//basketball/player/zach-edey-6263",
-   "published": "Wed, 02 Dec 2026 10:15:00 AM PST",
-   "summary": "Edey (ankle) is not listed on the injury report for Wednesday's game against the Pistons, Drew Hill of The Daily Memphian reports.\n\n        Visit RotoWire.com for more analysis on this update."
   },
   {
    "source": "ESPN",
@@ -25540,6 +25540,6 @@
   "picked_total": 3283.0,
   "direct_total": 3283.0,
   "direct_teams": 10,
-  "run_seconds": 3.0
+  "run_seconds": 3.4
  }
 }
