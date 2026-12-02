@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:50:28.803063Z",
+ "updated": "2026-12-02T23:00:37.035785Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -3199,7 +3199,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "IR",
     "injury": "OUT",
     "team": "TOR",
     "avg": {
@@ -3776,6 +3776,65 @@
      "FTM": 2.5555555555555554,
      "FTA": 3.5,
      "GP": 18.0
+    }
+   },
+   {
+    "name": "Toumani Camara",
+    "pos": "PF",
+    "elig": [
+     "SF",
+     "PF"
+    ],
+    "slot": "BE",
+    "injury": "ACTIVE",
+    "team": "POR",
+    "avg": {
+     "PTS": 12.375,
+     "REB": 5.625,
+     "AST": 1.625,
+     "STL": 0.875,
+     "BLK": 0.75,
+     "3PM": 2.375,
+     "FG%": 0.39325843,
+     "FT%": 0.90909091,
+     "TO": 1.375,
+     "FGM": 4.375,
+     "FGA": 11.125,
+     "FTM": 1.25,
+     "FTA": 1.375,
+     "_src": "2027_last_15"
+    },
+    "proj": {
+     "PTS": 10.666666666666666,
+     "REB": 5.0,
+     "AST": 2.0,
+     "STL": 1.1066666666666667,
+     "BLK": 0.5066666666666667,
+     "3PM": 1.8,
+     "FG%": 0.447,
+     "FT%": 0.724,
+     "TO": 1.4,
+     "FGM": 3.8933333333333335,
+     "FGA": 8.706666666666667,
+     "FTM": 1.08,
+     "FTA": 1.5066666666666666,
+     "_src": "2027_projected"
+    },
+    "season": {
+     "PTS": 12.380952380952381,
+     "REB": 4.0476190476190474,
+     "AST": 1.4285714285714286,
+     "STL": 0.8571428571428571,
+     "BLK": 0.5714285714285714,
+     "3PM": 2.5238095238095237,
+     "FG%": 0.44174757,
+     "FT%": 0.83333333,
+     "TO": 1.1904761904761905,
+     "FGM": 4.333333333333333,
+     "FGA": 9.80952380952381,
+     "FTM": 1.1904761904761905,
+     "FTA": 1.4285714285714286,
+     "GP": 21.0
     }
    }
   ],
@@ -10658,6 +10717,12 @@
  },
  "activity": [
   {
+   "date": "2026-12-02T22:55:56.319000",
+   "team": "Momo in Six",
+   "action": "FA ADDED",
+   "player": "Toumani Camara"
+  },
+  {
    "date": "2026-12-02T22:22:07.102000",
    "team": "Real Men Eat Ass(ouad)",
    "action": "FA ADDED",
@@ -12244,65 +12309,6 @@
     "FTM": 0.45,
     "FTA": 0.7,
     "GP": 20.0
-   }
-  },
-  {
-   "name": "Toumani Camara",
-   "pos": "PF",
-   "elig": [
-    "SF",
-    "PF"
-   ],
-   "team": "POR",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 12.375,
-    "REB": 5.625,
-    "AST": 1.625,
-    "STL": 0.875,
-    "BLK": 0.75,
-    "3PM": 2.375,
-    "FG%": 0.39325843,
-    "FT%": 0.90909091,
-    "TO": 1.375,
-    "FGM": 4.375,
-    "FGA": 11.125,
-    "FTM": 1.25,
-    "FTA": 1.375,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 10.666666666666666,
-    "REB": 5.0,
-    "AST": 2.0,
-    "STL": 1.1066666666666667,
-    "BLK": 0.5066666666666667,
-    "3PM": 1.8,
-    "FG%": 0.447,
-    "FT%": 0.724,
-    "TO": 1.4,
-    "FGM": 3.8933333333333335,
-    "FGA": 8.706666666666667,
-    "FTM": 1.08,
-    "FTA": 1.5066666666666666,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 12.380952380952381,
-    "REB": 4.0476190476190474,
-    "AST": 1.4285714285714286,
-    "STL": 0.8571428571428571,
-    "BLK": 0.5714285714285714,
-    "3PM": 2.5238095238095237,
-    "FG%": 0.44174757,
-    "FT%": 0.83333333,
-    "TO": 1.1904761904761905,
-    "FGM": 4.333333333333333,
-    "FGA": 9.80952380952381,
-    "FTM": 1.1904761904761905,
-    "FTA": 1.4285714285714286,
-    "GP": 21.0
    }
   },
   {
@@ -21562,6 +21568,64 @@
     "FTA": 0.35294117647058826,
     "GP": 17.0
    }
+  },
+  {
+   "name": "Jordan Hawkins",
+   "pos": "SG",
+   "elig": [
+    "SG"
+   ],
+   "team": "CHI",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 12.6,
+    "REB": 2.4,
+    "AST": 1.6,
+    "STL": 0.4,
+    "BLK": 0.2,
+    "3PM": 3.0,
+    "FG%": 0.45652174,
+    "FT%": 1.0,
+    "TO": 0.8,
+    "FGM": 4.2,
+    "FGA": 9.2,
+    "FTM": 1.2,
+    "FTA": 1.2,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 6.184615384615385,
+    "REB": 1.9076923076923078,
+    "AST": 0.9076923076923077,
+    "STL": 0.3076923076923077,
+    "BLK": 0.2,
+    "3PM": 1.1384615384615384,
+    "FG%": 0.369,
+    "FT%": 0.837,
+    "TO": 0.7076923076923077,
+    "FGM": 2.1846153846153844,
+    "FGA": 5.907692307692308,
+    "FTM": 0.676923076923077,
+    "FTA": 0.8,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 7.25,
+    "REB": 1.5,
+    "AST": 1.0,
+    "STL": 0.3333333333333333,
+    "BLK": 0.25,
+    "3PM": 1.4166666666666667,
+    "FG%": 0.43055556,
+    "FT%": 0.88888889,
+    "TO": 0.4166666666666667,
+    "FGM": 2.5833333333333335,
+    "FGA": 6.0,
+    "FTM": 0.6666666666666666,
+    "FTA": 0.75,
+    "GP": 12.0
+   }
   }
  ],
  "news": [
@@ -21571,6 +21635,13 @@
    "link": "https://www.rotowire.com//basketball/player/zach-lavine-3597",
    "published": "Wed, 02 Dec 2026 2:47:00 PM PST",
    "summary": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Christian Braun: Expected to play Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/christian-braun-5710",
+   "published": "Wed, 02 Dec 2026 2:47:00 PM PST",
+   "summary": "Braun (illness) is expected to play in Wednesday's game against Philadelphia, Vic Lombardi of Altitude Sports reports.\n\n        Visit RotoWire.com for more analysis on this update."
   },
   {
    "source": "RotoWire",
@@ -21592,13 +21663,6 @@
    "link": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
    "published": "Wed, 02 Dec 2026 1:19:00 PM PST",
    "summary": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Rudy Gobert: Listed as questionable",
-   "link": "https://www.rotowire.com//basketball/player/rudy-gobert-3440",
-   "published": "Wed, 02 Dec 2026 1:04:00 PM PST",
-   "summary": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -21945,6 +22009,12 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-02T22:55:56.319000",
+   "team": "Momo in Six",
+   "action": "FA ADDED",
+   "player": "Toumani Camara"
+  },
   {
    "date": "2026-12-02T22:22:07.102000",
    "team": "Real Men Eat Ass(ouad)",
@@ -25436,6 +25506,6 @@
   "picked_total": 3283.0,
   "direct_total": 3283.0,
   "direct_teams": 10,
-  "run_seconds": 5.1
+  "run_seconds": 4.1
  }
 }
