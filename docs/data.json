@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:00:35.798059Z",
+ "updated": "2026-12-03T22:10:26.100864Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -2323,20 +2323,20 @@
     "injury": "OUT",
     "team": "GSW",
     "avg": {
-     "PTS": 24.5,
-     "REB": 3.0,
-     "AST": 3.0,
-     "STL": 0.25,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
      "BLK": 0.0,
-     "3PM": 4.0,
-     "FG%": 0.56862745,
-     "FT%": 1.0,
-     "TO": 1.25,
-     "FGM": 7.25,
-     "FGA": 12.75,
-     "FTM": 6.0,
-     "FTA": 6.0,
-     "_src": "2027_last_30"
+     "3PM": 0.0,
+     "FG%": 0.33333333,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 25.78787878787879,
@@ -2437,7 +2437,7 @@
      "PF"
     ],
     "slot": "IR",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "PHL",
     "avg": {
      "PTS": 22.0,
@@ -2611,7 +2611,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "BOS",
     "avg": {
@@ -3012,6 +3012,63 @@
      "FTM": 3.5,
      "FTA": 4.0,
      "GP": 20.0
+    }
+   },
+   {
+    "name": "Jakob Poeltl",
+    "pos": "C",
+    "elig": [
+     "C"
+    ],
+    "slot": "BE",
+    "injury": "ACTIVE",
+    "team": "TOR",
+    "avg": {
+     "PTS": 11.857142857142858,
+     "REB": 8.857142857142858,
+     "AST": 3.2857142857142856,
+     "STL": 1.2857142857142858,
+     "BLK": 1.1428571428571428,
+     "3PM": 0.0,
+     "FG%": 0.55,
+     "FT%": 0.80952381,
+     "TO": 2.142857142857143,
+     "FGM": 4.714285714285714,
+     "FGA": 8.571428571428571,
+     "FTM": 2.4285714285714284,
+     "FTA": 3.0,
+     "_src": "2027_last_15"
+    },
+    "proj": {
+     "PTS": 12.045454545454545,
+     "REB": 8.393939393939394,
+     "AST": 2.393939393939394,
+     "STL": 0.8939393939393939,
+     "BLK": 1.106060606060606,
+     "FG%": 0.657,
+     "FT%": 0.615,
+     "TO": 1.606060606060606,
+     "FGM": 5.318181818181818,
+     "FGA": 8.106060606060606,
+     "FTM": 1.4090909090909092,
+     "FTA": 2.303030303030303,
+     "_src": "2027_projected"
+    },
+    "season": {
+     "PTS": 9.473684210526315,
+     "REB": 7.315789473684211,
+     "AST": 2.0526315789473686,
+     "STL": 1.0,
+     "BLK": 0.8421052631578947,
+     "3PM": 0.0,
+     "FG%": 0.58461538,
+     "FT%": 0.7,
+     "TO": 1.368421052631579,
+     "FGM": 4.0,
+     "FGA": 6.842105263157895,
+     "FTM": 1.4736842105263157,
+     "FTA": 2.1052631578947367,
+     "GP": 19.0
     }
    }
   ],
@@ -3968,20 +4025,20 @@
     "injury": "OUT",
     "team": "TOR",
     "avg": {
-     "PTS": 19.5,
-     "REB": 7.5,
-     "AST": 1.5,
-     "STL": 3.5,
-     "BLK": 0.5,
-     "3PM": 2.0,
-     "FG%": 0.32432432,
-     "FT%": 1.0,
-     "TO": 2.0,
-     "FGM": 6.0,
-     "FGA": 18.5,
-     "FTM": 5.5,
-     "FTA": 5.5,
-     "_src": "2027_total"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.35,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 25.071428571428573,
@@ -4027,7 +4084,7 @@
     "injury": "OUT",
     "team": "CHA",
     "avg": {
-     "PTS": 3.0,
+     "PTS": 0.0,
      "REB": 0.0,
      "AST": 0.0,
      "STL": 0.0,
@@ -4035,12 +4092,12 @@
      "3PM": 0.0,
      "FG%": 0.0,
      "FT%": 1.0,
-     "TO": 2.0,
+     "TO": 0.0,
      "FGM": 0.0,
-     "FGA": 1.0,
-     "FTM": 3.0,
-     "FTA": 3.0,
-     "_src": "2027_last_30"
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.756410256410255,
@@ -4907,20 +4964,20 @@
     "injury": "OUT",
     "team": "UTA",
     "avg": {
-     "PTS": 22.5,
-     "REB": 9.0,
-     "AST": 2.5,
-     "STL": 0.5,
-     "BLK": 1.0,
-     "3PM": 6.5,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
      "FG%": 0.4,
-     "FT%": 0.66666667,
-     "TO": 2.5,
-     "FGM": 7.0,
-     "FGA": 17.5,
-     "FTM": 2.0,
-     "FTA": 3.0,
-     "_src": "2027_last_30"
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 23.838709677419356,
@@ -5788,20 +5845,20 @@
     "injury": "OUT",
     "team": "ORL",
     "avg": {
-     "PTS": 24.5,
-     "REB": 6.5,
-     "AST": 7.5,
-     "STL": 1.0,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
      "BLK": 0.0,
-     "3PM": 1.5,
-     "FG%": 0.69565217,
-     "FT%": 0.7,
-     "TO": 4.0,
-     "FGM": 8.0,
-     "FGA": 11.5,
-     "FTM": 7.0,
-     "FTA": 10.0,
-     "_src": "2027_total"
+     "3PM": 0.0,
+     "FG%": 0.54545455,
+     "FT%": 0.5,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 23.4,
@@ -6024,20 +6081,20 @@
     "injury": "OUT",
     "team": "ATL",
     "avg": {
-     "PTS": 14.833333333333334,
-     "REB": 3.5,
-     "AST": 3.8333333333333335,
-     "STL": 1.3333333333333333,
-     "BLK": 0.8333333333333334,
-     "3PM": 1.5,
-     "FG%": 0.40506329,
-     "FT%": 0.94117647,
-     "TO": 1.6666666666666667,
-     "FGM": 5.333333333333333,
-     "FGA": 13.166666666666666,
-     "FTM": 2.6666666666666665,
-     "FTA": 2.8333333333333335,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.5,
+     "FT%": 1.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.10958904109589,
@@ -6612,20 +6669,20 @@
     "injury": "OUT",
     "team": "UTA",
     "avg": {
-     "PTS": 16.25,
-     "REB": 5.0,
-     "AST": 2.0,
-     "STL": 0.25,
-     "BLK": 1.25,
-     "3PM": 1.25,
-     "FG%": 0.5,
-     "FT%": 0.76190476,
-     "TO": 3.0,
-     "FGM": 5.5,
-     "FGA": 11.0,
-     "FTM": 4.0,
-     "FTA": 5.25,
-     "_src": "2027_total"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.4,
+     "FT%": 0.66666667,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 21.88095238095238,
@@ -6907,20 +6964,20 @@
     "injury": "OUT",
     "team": "TOR",
     "avg": {
-     "PTS": 21.0,
-     "REB": 6.714285714285714,
-     "AST": 4.571428571428571,
-     "STL": 0.2857142857142857,
-     "BLK": 0.42857142857142855,
-     "3PM": 1.4285714285714286,
-     "FG%": 0.45528455,
-     "FT%": 0.625,
-     "TO": 2.142857142857143,
-     "FGM": 8.0,
-     "FGA": 17.571428571428573,
-     "FTM": 3.5714285714285716,
-     "FTA": 5.714285714285714,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.52941176,
+     "FT%": 0.33333333,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.742424242424242,
@@ -7611,20 +7668,20 @@
     "injury": "OUT",
     "team": "DET",
     "avg": {
-     "PTS": 13.0,
-     "REB": 7.5,
-     "AST": 2.0,
-     "STL": 1.0,
-     "BLK": 1.0,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
      "3PM": 0.0,
-     "FG%": 0.58823529,
-     "FT%": 0.85714286,
-     "TO": 1.0,
-     "FGM": 5.0,
-     "FGA": 8.5,
-     "FTM": 3.0,
-     "FTA": 3.5,
-     "_src": "2027_total"
+     "FG%": 0.5,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 20.26086956521739,
@@ -8243,20 +8300,20 @@
     "injury": "OUT",
     "team": "MIN",
     "avg": {
-     "PTS": 33.25,
-     "REB": 4.75,
-     "AST": 3.5,
-     "STL": 2.0,
-     "BLK": 0.75,
-     "3PM": 4.5,
-     "FG%": 0.48076923,
-     "FT%": 0.75,
-     "TO": 3.5,
-     "FGM": 12.5,
-     "FGA": 26.0,
-     "FTM": 3.75,
-     "FTA": 5.0,
-     "_src": "2027_total"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.55882353,
+     "FT%": 0.66666667,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 30.313725490196077,
@@ -8593,7 +8650,7 @@
      "C"
     ],
     "slot": "UT",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "PHL",
     "avg": {
      "PTS": 20.0,
@@ -9067,20 +9124,20 @@
     "injury": "OUT",
     "team": "CLE",
     "avg": {
-     "PTS": 13.8,
-     "REB": 6.4,
-     "AST": 3.6,
-     "STL": 0.6,
-     "BLK": 1.0,
-     "3PM": 1.4,
-     "FG%": 0.51923077,
-     "FT%": 0.57142857,
-     "TO": 1.8,
-     "FGM": 5.4,
-     "FGA": 10.4,
-     "FTM": 1.6,
-     "FTA": 2.8,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.5,
+     "FT%": 0.5,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 18.924242424242426,
@@ -9708,20 +9765,20 @@
     "injury": "OUT",
     "team": "PHO",
     "avg": {
-     "PTS": 10.0,
-     "REB": 3.6,
-     "AST": 3.2,
-     "STL": 1.2,
-     "BLK": 0.2,
-     "3PM": 1.0,
-     "FG%": 0.375,
-     "FT%": 0.9375,
-     "TO": 2.0,
-     "FGM": 3.0,
-     "FGA": 8.0,
-     "FTM": 3.0,
-     "FTA": 3.2,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.33333333,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.529411764705884,
@@ -10240,20 +10297,20 @@
     "injury": "OUT",
     "team": "CHI",
     "avg": {
-     "PTS": 12.666666666666666,
-     "REB": 5.0,
+     "PTS": 0.0,
+     "REB": 0.0,
      "AST": 0.0,
-     "STL": 1.3333333333333333,
+     "STL": 0.0,
      "BLK": 0.0,
-     "3PM": 1.6666666666666667,
-     "FG%": 0.37837838,
+     "3PM": 0.0,
+     "FG%": 0.71428571,
      "FT%": 1.0,
-     "TO": 2.6666666666666665,
-     "FGM": 4.666666666666667,
-     "FGA": 12.333333333333334,
-     "FTM": 1.6666666666666667,
-     "FTA": 1.6666666666666667,
-     "_src": "2027_last_30"
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 17.91549295774648,
@@ -10534,20 +10591,20 @@
     "injury": "OUT",
     "team": "OKC",
     "avg": {
-     "PTS": 12.0,
-     "REB": 9.333333333333334,
-     "AST": 1.3333333333333333,
-     "STL": 0.6666666666666666,
-     "BLK": 3.0,
-     "3PM": 0.6666666666666666,
-     "FG%": 0.40740741,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.3,
      "FT%": 1.0,
-     "TO": 1.6666666666666667,
-     "FGM": 3.6666666666666665,
-     "FGA": 9.0,
-     "FTM": 4.0,
-     "FTA": 4.0,
-     "_src": "2027_total"
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 16.50769230769231,
@@ -10790,6 +10847,12 @@
   ]
  },
  "activity": [
+  {
+   "date": "2026-12-03T22:08:10.292000",
+   "team": "Rubio Bzeit ",
+   "action": "FA ADDED",
+   "player": "Jakob Poeltl"
+  },
   {
    "date": "2026-12-03T16:00:46.666000",
    "team": "Crackheads",
@@ -11564,63 +11627,6 @@
     "FTM": 1.3,
     "FTA": 1.5,
     "GP": 20.0
-   }
-  },
-  {
-   "name": "Jakob Poeltl",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "TOR",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 11.857142857142858,
-    "REB": 8.857142857142858,
-    "AST": 3.2857142857142856,
-    "STL": 1.2857142857142858,
-    "BLK": 1.1428571428571428,
-    "3PM": 0.0,
-    "FG%": 0.55,
-    "FT%": 0.80952381,
-    "TO": 2.142857142857143,
-    "FGM": 4.714285714285714,
-    "FGA": 8.571428571428571,
-    "FTM": 2.4285714285714284,
-    "FTA": 3.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 12.045454545454545,
-    "REB": 8.393939393939394,
-    "AST": 2.393939393939394,
-    "STL": 0.8939393939393939,
-    "BLK": 1.106060606060606,
-    "FG%": 0.657,
-    "FT%": 0.615,
-    "TO": 1.606060606060606,
-    "FGM": 5.318181818181818,
-    "FGA": 8.106060606060606,
-    "FTM": 1.4090909090909092,
-    "FTA": 2.303030303030303,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 9.473684210526315,
-    "REB": 7.315789473684211,
-    "AST": 2.0526315789473686,
-    "STL": 1.0,
-    "BLK": 0.8421052631578947,
-    "3PM": 0.0,
-    "FG%": 0.58461538,
-    "FT%": 0.7,
-    "TO": 1.368421052631579,
-    "FGM": 4.0,
-    "FGA": 6.842105263157895,
-    "FTM": 1.4736842105263157,
-    "FTA": 2.1052631578947367,
-    "GP": 19.0
    }
   },
   {
@@ -15252,7 +15258,7 @@
     "C"
    ],
    "team": "PHL",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 11.0,
@@ -21704,9 +21710,88 @@
     "FTA": 0.11764705882352941,
     "GP": 17.0
    }
+  },
+  {
+   "name": "Tyus Jones",
+   "pos": "PG",
+   "elig": [
+    "PG"
+   ],
+   "team": "DEN",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 1.8,
+    "REB": 1.0,
+    "AST": 1.8,
+    "STL": 0.2,
+    "BLK": 0.2,
+    "3PM": 0.2,
+    "FG%": 0.28571429,
+    "FT%": 0.0,
+    "TO": 1.4,
+    "FGM": 0.8,
+    "FGA": 2.8,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 4.695652173913044,
+    "REB": 1.4057971014492754,
+    "AST": 3.101449275362319,
+    "STL": 0.5942028985507246,
+    "BLK": 0.10144927536231885,
+    "3PM": 0.8840579710144928,
+    "FG%": 0.397,
+    "FT%": 0.837,
+    "TO": 0.5072463768115942,
+    "FGM": 1.7826086956521738,
+    "FGA": 4.507246376811594,
+    "FTM": 0.2463768115942029,
+    "FTA": 0.30434782608695654,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 2.1176470588235294,
+    "REB": 0.7058823529411765,
+    "AST": 2.0,
+    "STL": 0.4117647058823529,
+    "BLK": 0.17647058823529413,
+    "3PM": 0.23529411764705882,
+    "FG%": 0.325,
+    "FT%": 1.0,
+    "TO": 0.6470588235294118,
+    "FGM": 0.7647058823529411,
+    "FGA": 2.3529411764705883,
+    "FTM": 0.35294117647058826,
+    "FTA": 0.35294117647058826,
+    "GP": 17.0
+   }
   }
  ],
  "news": [
+  {
+   "source": "RotoWire",
+   "title": "LeBron James: Omitted from injury report",
+   "link": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+   "published": "Thu, 03 Dec 2026 2:06:00 PM PST",
+   "summary": "James (back) isn't listed on the injury report for Friday's game against Altlanta.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Joel Embiid: Removed from injury report",
+   "link": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
+   "published": "Thu, 03 Dec 2026 2:06:00 PM PST",
+   "summary": "Embiid (foot) is off the injury report for Friday's game against the Hawks, Adam Aaronson of PhillyVoice.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Jaylen Brown: Listed out for Friday",
+   "link": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+   "published": "Thu, 03 Dec 2026 2:05:00 PM PST",
+   "summary": "Brown (hamstring) is out for Friday's game against Atlanta.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
   {
    "source": "RotoWire",
    "title": "Onyeka Okongwu: Modest production in defeat",
@@ -21720,27 +21805,6 @@
    "link": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
    "published": "Thu, 03 Dec 2026 7:34:00 AM PST",
    "summary": "Siakam ended with 24 points (10-18 FG, 3-6 3Pt, 1-2 FT), eight rebounds, two assists and one block over 33 minutes during Wednesday's 127-119 win over the Hawks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Tyler Herro: Scores 19 points vs. New York",
-   "link": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
-   "published": "Thu, 03 Dec 2026 7:31:00 AM PST",
-   "summary": "Herro posted 19 points (7-18 FG, 3-8 3Pt, 2-3 FT), five rebounds and seven assists in 35 minutes during Wednesday's 114-103 win over the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Kel'el Ware: Posts dominant double-double",
-   "link": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
-   "published": "Thu, 03 Dec 2026 7:29:00 AM PST",
-   "summary": "Ware produced 18 points (7-9 FG, 0-1 3Pt, 4-4 FT), 13 rebounds, two assists, two blocks and three steals over 30 minutes during Wednesday's 114-103 win over the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Kyle Kuzma: Leads Milwaukee with 23 points",
-   "link": "https://www.rotowire.com//basketball/player/kyle-kuzma-4167",
-   "published": "Thu, 03 Dec 2026 7:28:00 AM PST",
-   "summary": "Kuzma racked up 23 points (9-15 FG, 3-8 3Pt, 2-3 FT), eight rebounds, four assists and two blocks over 30 minutes during Wednesday's 114-103 victory over the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22057,6 +22121,12 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-03T22:08:10.292000",
+   "team": "Rubio Bzeit ",
+   "action": "FA ADDED",
+   "player": "Jakob Poeltl"
+  },
   {
    "date": "2026-12-03T16:00:46.666000",
    "team": "Crackheads",
@@ -25608,6 +25678,6 @@
   "picked_total": 5511.0,
   "direct_total": 5511.0,
   "direct_teams": 10,
-  "run_seconds": 3.3
+  "run_seconds": 3.5
  }
 }
