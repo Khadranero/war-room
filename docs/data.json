@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:00:39.744230Z",
+ "updated": "2026-12-03T00:10:27.602490Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -9222,7 +9222,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "SG",
     "injury": "DAY_TO_DAY",
     "team": "MIL",
     "avg": {
@@ -9397,8 +9397,8 @@
      "SG",
      "SF"
     ],
-    "slot": "SG",
-    "injury": "DAY_TO_DAY",
+    "slot": "BE",
+    "injury": "OUT",
     "team": "TOR",
     "avg": {
      "PTS": 32.333333333333336,
@@ -9689,7 +9689,7 @@
      "SF",
      "PF"
     ],
-    "slot": "SF",
+    "slot": "BE",
     "injury": "DAY_TO_DAY",
     "team": "LAC",
     "avg": {
@@ -9748,8 +9748,8 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
-    "injury": "DAY_TO_DAY",
+    "slot": "SF",
+    "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
      "PTS": 15.5,
@@ -10948,18 +10948,6 @@
    "date": "2026-11-28T22:02:34.281000",
    "team": "Momo in Six",
    "action": "DROPPED",
-   "player": "Kenrich Williams"
-  },
-  {
-   "date": "2026-11-28T21:59:14.267000",
-   "team": "Momo in Six",
-   "action": "DROPPED",
-   "player": "Daniss Jenkins"
-  },
-  {
-   "date": "2026-11-28T21:59:14.267000",
-   "team": "Momo in Six",
-   "action": "FA ADDED",
    "player": "Kenrich Williams"
   }
  ],
@@ -21631,6 +21619,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Scottie Barnes: Ruled out Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
+   "published": "Wed, 02 Dec 2026 4:03:00 PM PST",
+   "summary": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Karl-Anthony Towns: Ruled out Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
+   "published": "Wed, 02 Dec 2026 4:00:00 PM PST",
+   "summary": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Kentavious Caldwell-Pope: Entering starting lineup Wednesday",
    "link": "https://www.rotowire.com//basketball/player/kentavious-caldwell-pope-3450",
    "published": "Wed, 02 Dec 2026 3:43:00 PM PST",
@@ -21649,20 +21651,6 @@
    "link": "https://www.rotowire.com//basketball/player/adem-bona-6287",
    "published": "Wed, 02 Dec 2026 3:40:00 PM PST",
    "summary": "Bona will start Wednesday's game against the Nuggets.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Christian Braun: Confirmed available",
-   "link": "https://www.rotowire.com//basketball/player/christian-braun-5710",
-   "published": "Wed, 02 Dec 2026 3:09:00 PM PST",
-   "summary": "Braun (illness) will play in Wednesday's game against the 76ers.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "James Harden: Questionable for Thursday",
-   "link": "https://www.rotowire.com//basketball/player/james-harden-3018",
-   "published": "Wed, 02 Dec 2026 3:04:00 PM PST",
-   "summary": "Harden (illness) is questionable for Thursday's game against Chicago.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -25506,6 +25494,6 @@
   "picked_total": 3283.0,
   "direct_total": 3283.0,
   "direct_teams": 10,
-  "run_seconds": 4.5
+  "run_seconds": 4.9
  }
 }
