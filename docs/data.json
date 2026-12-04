@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:20:24.214509Z",
+ "updated": "2026-12-04T22:30:29.810845Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -7180,7 +7180,7 @@
      "SG",
      "SF"
     ],
-    "slot": "SF",
+    "slot": "BE",
     "injury": "OUT",
     "team": "PHL",
     "avg": {
@@ -7291,65 +7291,6 @@
     }
    },
    {
-    "name": "Kevin Porter Jr.",
-    "pos": "SG",
-    "elig": [
-     "PG",
-     "SG"
-    ],
-    "slot": "BE",
-    "injury": "ACTIVE",
-    "team": "ORL",
-    "avg": {
-     "PTS": 0.0,
-     "REB": 5.0,
-     "AST": 3.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.0,
-     "FT%": 0.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 5.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
-    },
-    "proj": {
-     "PTS": 14.096774193548388,
-     "REB": 4.290322580645161,
-     "AST": 5.709677419354839,
-     "STL": 1.7096774193548387,
-     "BLK": 0.3870967741935484,
-     "3PM": 1.0,
-     "FG%": 0.462,
-     "FT%": 0.861,
-     "TO": 2.3870967741935485,
-     "FGM": 5.129032258064516,
-     "FGA": 11.096774193548388,
-     "FTM": 2.838709677419355,
-     "FTA": 3.2903225806451615,
-     "_src": "2027_projected"
-    },
-    "season": {
-     "PTS": 0.0,
-     "REB": 5.0,
-     "AST": 3.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.0,
-     "FT%": 0.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 5.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "GP": 1.0
-    }
-   },
-   {
     "name": "Kel'el Ware",
     "pos": "C",
     "elig": [
@@ -7405,6 +7346,65 @@
      "FTM": 1.565217391304348,
      "FTA": 2.0434782608695654,
      "GP": 23.0
+    }
+   },
+   {
+    "name": "Aaron Wiggins",
+    "pos": "SG",
+    "elig": [
+     "SG",
+     "SF"
+    ],
+    "slot": "SF",
+    "injury": "ACTIVE",
+    "team": "ATL",
+    "avg": {
+     "PTS": 13.5,
+     "REB": 2.6666666666666665,
+     "AST": 2.0,
+     "STL": 0.8333333333333334,
+     "BLK": 0.16666666666666666,
+     "3PM": 2.6666666666666665,
+     "FG%": 0.484375,
+     "FT%": 0.75,
+     "TO": 1.5,
+     "FGM": 5.166666666666667,
+     "FGA": 10.666666666666666,
+     "FTM": 0.5,
+     "FTA": 0.6666666666666666,
+     "_src": "2027_last_15"
+    },
+    "proj": {
+     "PTS": 10.13888888888889,
+     "REB": 3.3055555555555554,
+     "AST": 1.5,
+     "STL": 0.6944444444444444,
+     "BLK": 0.19444444444444445,
+     "3PM": 1.4305555555555556,
+     "FG%": 0.487,
+     "FT%": 0.814,
+     "TO": 0.9027777777777778,
+     "FGM": 3.9444444444444446,
+     "FGA": 8.097222222222221,
+     "FTM": 0.8194444444444444,
+     "FTA": 1.0,
+     "_src": "2027_projected"
+    },
+    "season": {
+     "PTS": 13.80952380952381,
+     "REB": 3.3333333333333335,
+     "AST": 2.2857142857142856,
+     "STL": 0.8571428571428571,
+     "BLK": 0.23809523809523808,
+     "3PM": 2.761904761904762,
+     "FG%": 0.46058091,
+     "FT%": 0.66666667,
+     "TO": 1.4761904761904763,
+     "FGM": 5.285714285714286,
+     "FGA": 11.476190476190476,
+     "FTM": 0.47619047619047616,
+     "FTA": 0.7142857142857143,
+     "GP": 21.0
     }
    }
   ],
@@ -10848,6 +10848,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-04T22:22:51.148000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Aaron Wiggins"
+  },
+  {
+   "date": "2026-12-04T22:22:51.148000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Kevin Porter Jr."
+  },
+  {
    "date": "2026-12-04T16:13:33.149000",
    "team": "Real Men Eat Ass(ouad)",
    "action": "FA ADDED",
@@ -11092,12 +11104,6 @@
    "team": "Crackheads",
    "action": "FA ADDED",
    "player": "Neemias Queta"
-  },
-  {
-   "date": "2026-11-30T01:55:47.758000",
-   "team": "Crackheads",
-   "action": "DROPPED",
-   "player": "Toumani Camara"
   }
  ],
  "schedule": {
@@ -11852,6 +11858,65 @@
    }
   },
   {
+   "name": "Kevin Porter Jr.",
+   "pos": "SG",
+   "elig": [
+    "PG",
+    "SG"
+   ],
+   "team": "ORL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 0.0,
+    "REB": 5.0,
+    "AST": 3.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 0.0,
+    "FT%": 0.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 5.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 14.096774193548388,
+    "REB": 4.290322580645161,
+    "AST": 5.709677419354839,
+    "STL": 1.7096774193548387,
+    "BLK": 0.3870967741935484,
+    "3PM": 1.0,
+    "FG%": 0.462,
+    "FT%": 0.861,
+    "TO": 2.3870967741935485,
+    "FGM": 5.129032258064516,
+    "FGA": 11.096774193548388,
+    "FTM": 2.838709677419355,
+    "FTA": 3.2903225806451615,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 0.0,
+    "REB": 5.0,
+    "AST": 3.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 0.0,
+    "FT%": 0.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 5.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "GP": 1.0
+   }
+  },
+  {
    "name": "Paul Reed",
    "pos": "C",
    "elig": [
@@ -12200,65 +12265,6 @@
     "FTM": 1.1428571428571428,
     "FTA": 1.5714285714285714,
     "GP": 14.0
-   }
-  },
-  {
-   "name": "Aaron Wiggins",
-   "pos": "SG",
-   "elig": [
-    "SG",
-    "SF"
-   ],
-   "team": "ATL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 13.5,
-    "REB": 2.6666666666666665,
-    "AST": 2.0,
-    "STL": 0.8333333333333334,
-    "BLK": 0.16666666666666666,
-    "3PM": 2.6666666666666665,
-    "FG%": 0.484375,
-    "FT%": 0.75,
-    "TO": 1.5,
-    "FGM": 5.166666666666667,
-    "FGA": 10.666666666666666,
-    "FTM": 0.5,
-    "FTA": 0.6666666666666666,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 10.13888888888889,
-    "REB": 3.3055555555555554,
-    "AST": 1.5,
-    "STL": 0.6944444444444444,
-    "BLK": 0.19444444444444445,
-    "3PM": 1.4305555555555556,
-    "FG%": 0.487,
-    "FT%": 0.814,
-    "TO": 0.9027777777777778,
-    "FGM": 3.9444444444444446,
-    "FGA": 8.097222222222221,
-    "FTM": 0.8194444444444444,
-    "FTA": 1.0,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 13.80952380952381,
-    "REB": 3.3333333333333335,
-    "AST": 2.2857142857142856,
-    "STL": 0.8571428571428571,
-    "BLK": 0.23809523809523808,
-    "3PM": 2.761904761904762,
-    "FG%": 0.46058091,
-    "FT%": 0.66666667,
-    "TO": 1.4761904761904763,
-    "FGM": 5.285714285714286,
-    "FGA": 11.476190476190476,
-    "FTM": 0.47619047619047616,
-    "FTA": 0.7142857142857143,
-    "GP": 21.0
    }
   },
   {
@@ -21790,6 +21796,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Cade Cunningham: Ruled out for Saturday",
+   "link": "https://www.rotowire.com//basketball/player/cade-cunningham-5336",
+   "published": "Fri, 04 Dec 2026 2:19:00 PM PST",
+   "summary": "Cunningham (knee) won't play Saturday against the Celtics.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Fred VanVleet: Good to go for Sunday",
    "link": "https://www.rotowire.com//basketball/player/fred-vanvleet-3935",
    "published": "Fri, 04 Dec 2026 12:57:00 PM PST",
@@ -21815,13 +21828,6 @@
    "link": "https://www.rotowire.com//basketball/player/ace-bailey-6551",
    "published": "Fri, 04 Dec 2026 8:58:00 AM PST",
    "summary": "Bailey amassed 13 points (5-12 FG, 1-4 3Pt, 2-2 FT), eight rebounds, four assists, one block and three steals in 38 minutes during Thursday's 118-109 loss to the Trail Blazers.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Klay Thompson: Scores 18, makes history Thursday",
-   "link": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
-   "published": "Fri, 04 Dec 2026 7:47:00 AM PST",
-   "summary": "Thompson contributed 18 points (5-13 FG, 3-11 3Pt, 5-7 FT), four rebounds and one assist in 29 minutes during Thursday's 125-121 victory over the Wizards.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22127,6 +22133,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-04T22:22:51.148000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Aaron Wiggins"
+  },
+  {
+   "date": "2026-12-04T22:22:51.148000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Kevin Porter Jr."
+  },
   {
    "date": "2026-12-04T16:13:33.149000",
    "team": "Real Men Eat Ass(ouad)",
@@ -25720,6 +25738,6 @@
   "picked_total": 6434.0,
   "direct_total": 6434.0,
   "direct_teams": 10,
-  "run_seconds": 2.7
+  "run_seconds": 3.4
  }
 }
