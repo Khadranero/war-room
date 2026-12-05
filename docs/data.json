@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:10:26.005332Z",
+ "updated": "2026-12-05T21:20:26.107857Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -3256,7 +3256,7 @@
      "PG",
      "SG"
     ],
-    "slot": "IR",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "TOR",
     "avg": {
@@ -3724,7 +3724,7 @@
      "PG",
      "SG"
     ],
-    "slot": "SG",
+    "slot": "IR",
     "injury": "OUT",
     "team": "POR",
     "avg": {
@@ -11120,18 +11120,6 @@
    "team": "Wembelieve I can fly",
    "action": "FA ADDED",
    "player": "Luke Kornet"
-  },
-  {
-   "date": "2026-11-30T12:59:59.351000",
-   "team": "Akumpo",
-   "action": "DROPPED",
-   "player": "Buddy Hield"
-  },
-  {
-   "date": "2026-11-30T12:59:59.351000",
-   "team": "Akumpo",
-   "action": "FA ADDED",
-   "player": "Isaiah Joe"
   }
  ],
  "schedule": {
@@ -25811,6 +25799,6 @@
   "picked_total": 7091.0,
   "direct_total": 7091.0,
   "direct_teams": 10,
-  "run_seconds": 3.9
+  "run_seconds": 4.0
  }
 }
