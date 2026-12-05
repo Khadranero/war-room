@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:00:34.693390Z",
+ "updated": "2026-12-05T08:10:24.606024Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -9998,7 +9998,7 @@
      "PF",
      "C"
     ],
-    "slot": "C",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "MIA",
     "avg": {
@@ -10116,7 +10116,7 @@
      "PG",
      "SG"
     ],
-    "slot": "G",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
@@ -10410,7 +10410,7 @@
      "PF",
      "C"
     ],
-    "slot": "BE",
+    "slot": "C",
     "injury": "ACTIVE",
     "team": "DET",
     "avg": {
@@ -10704,7 +10704,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "MEM",
     "avg": {
@@ -11109,18 +11109,6 @@
    "team": "Akumpo",
    "action": "FA ADDED",
    "player": "Isaiah Joe"
-  },
-  {
-   "date": "2026-11-30T08:08:01.257000",
-   "team": "Pasta Warriors",
-   "action": "FA ADDED",
-   "player": "Julian Champagnie"
-  },
-  {
-   "date": "2026-11-30T08:08:01.257000",
-   "team": "Pasta Warriors",
-   "action": "DROPPED",
-   "player": "Quenton Jackson"
   }
  ],
  "schedule": {
@@ -25767,6 +25755,6 @@
   "picked_total": 7091.0,
   "direct_total": 7091.0,
   "direct_teams": 10,
-  "run_seconds": 3.1
+  "run_seconds": 3.3
  }
 }
