@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:20:32.848748Z",
+ "updated": "2026-12-05T03:30:28.293168Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -2271,11 +2271,11 @@
      "STL": 2.142857142857143,
      "BLK": 1.2857142857142858,
      "3PM": 1.7142857142857142,
-     "FG%": 0.45378151,
+     "FG%": 0.45,
      "FT%": 0.80701754,
      "TO": 2.7142857142857144,
      "FGM": 7.714285714285714,
-     "FGA": 17.0,
+     "FGA": 17.142857142857142,
      "FTM": 6.571428571428571,
      "FTA": 8.142857142857142,
      "_src": "2027_last_15"
@@ -2303,11 +2303,11 @@
      "STL": 2.0952380952380953,
      "BLK": 0.9047619047619048,
      "3PM": 1.5238095238095237,
-     "FG%": 0.475,
+     "FG%": 0.47368421,
      "FT%": 0.86184211,
      "TO": 2.9523809523809526,
      "FGM": 8.142857142857142,
-     "FGA": 17.142857142857142,
+     "FGA": 17.19047619047619,
      "FTM": 6.238095238095238,
      "FTA": 7.238095238095238,
      "GP": 21.0
@@ -3675,11 +3675,11 @@
      "STL": 1.6666666666666667,
      "BLK": 0.8888888888888888,
      "3PM": 2.3333333333333335,
-     "FG%": 0.42045455,
+     "FG%": 0.41111111,
      "FT%": 0.875,
      "TO": 0.5555555555555556,
      "FGM": 4.111111111111111,
-     "FGA": 9.777777777777779,
+     "FGA": 10.0,
      "FTM": 1.5555555555555556,
      "FTA": 1.7777777777777777,
      "_src": "2027_last_15"
@@ -3707,11 +3707,11 @@
      "STL": 1.6363636363636365,
      "BLK": 0.5,
      "3PM": 1.7727272727272727,
-     "FG%": 0.40758294,
+     "FG%": 0.40375587,
      "FT%": 0.89361702,
      "TO": 0.7272727272727273,
      "FGM": 3.909090909090909,
-     "FGA": 9.590909090909092,
+     "FGA": 9.681818181818182,
      "FTM": 1.9090909090909092,
      "FTA": 2.1363636363636362,
      "GP": 22.0
@@ -4436,7 +4436,7 @@
     "team": "DAL",
     "avg": {
      "PTS": 8.428571428571429,
-     "REB": 5.571428571428571,
+     "REB": 5.714285714285714,
      "AST": 2.4285714285714284,
      "STL": 1.2857142857142858,
      "BLK": 0.7142857142857143,
@@ -4467,7 +4467,7 @@
     },
     "season": {
      "PTS": 8.5,
-     "REB": 5.2727272727272725,
+     "REB": 5.318181818181818,
      "AST": 2.0454545454545454,
      "STL": 0.7727272727272727,
      "BLK": 1.4545454545454546,
@@ -4787,19 +4787,19 @@
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
-     "PTS": 32.714285714285715,
-     "REB": 11.857142857142858,
+     "PTS": 33.42857142857143,
+     "REB": 12.142857142857142,
      "AST": 2.4285714285714284,
      "STL": 2.0,
      "BLK": 2.7142857142857144,
      "3PM": 2.2857142857142856,
-     "FG%": 0.55128205,
-     "FT%": 0.77358491,
+     "FG%": 0.55345912,
+     "FT%": 0.76363636,
      "TO": 2.142857142857143,
-     "FGM": 12.285714285714286,
-     "FGA": 22.285714285714285,
-     "FTM": 5.857142857142857,
-     "FTA": 7.571428571428571,
+     "FGM": 12.571428571428571,
+     "FGA": 22.714285714285715,
+     "FTM": 6.0,
+     "FTA": 7.857142857142857,
      "_src": "2027_last_15"
     },
     "proj": {
@@ -4819,19 +4819,19 @@
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 29.772727272727273,
-     "REB": 11.954545454545455,
+     "PTS": 30.0,
+     "REB": 12.045454545454545,
      "AST": 3.0454545454545454,
      "STL": 1.4090909090909092,
      "BLK": 3.590909090909091,
      "3PM": 2.0,
-     "FG%": 0.53744493,
-     "FT%": 0.77358491,
+     "FG%": 0.53829322,
+     "FT%": 0.77018634,
      "TO": 2.090909090909091,
-     "FGM": 11.090909090909092,
-     "FGA": 20.636363636363637,
-     "FTM": 5.590909090909091,
-     "FTA": 7.2272727272727275,
+     "FGM": 11.181818181818182,
+     "FGA": 20.772727272727273,
+     "FTM": 5.636363636363637,
+     "FTA": 7.318181818181818,
      "GP": 22.0
     }
    },
@@ -6536,17 +6536,17 @@
     "injury": "ACTIVE",
     "team": "DAL",
     "avg": {
-     "PTS": 14.5,
+     "PTS": 14.833333333333334,
      "REB": 3.5,
      "AST": 5.166666666666667,
      "STL": 0.6666666666666666,
      "BLK": 0.5,
      "3PM": 1.6666666666666667,
-     "FG%": 0.3452381,
+     "FG%": 0.34090909,
      "FT%": 0.9047619,
-     "TO": 1.0,
-     "FGM": 4.833333333333333,
-     "FGA": 14.0,
+     "TO": 1.1666666666666667,
+     "FGM": 5.0,
+     "FGA": 14.666666666666666,
      "FTM": 3.1666666666666665,
      "FTA": 3.5,
      "_src": "2027_last_15"
@@ -6568,17 +6568,17 @@
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 19.666666666666668,
+     "PTS": 19.77777777777778,
      "REB": 3.611111111111111,
      "AST": 4.666666666666667,
      "STL": 1.1111111111111112,
      "BLK": 0.4444444444444444,
      "3PM": 2.7777777777777777,
-     "FG%": 0.43598616,
+     "FG%": 0.4334471,
      "FT%": 0.88135593,
-     "TO": 1.4444444444444444,
-     "FGM": 7.0,
-     "FGA": 16.055555555555557,
+     "TO": 1.5,
+     "FGM": 7.055555555555555,
+     "FGA": 16.27777777777778,
      "FTM": 2.888888888888889,
      "FTA": 3.2777777777777777,
      "GP": 18.0
@@ -7889,16 +7889,16 @@
     "team": "SAS",
     "avg": {
      "PTS": 18.5,
-     "REB": 3.5,
-     "AST": 3.25,
+     "REB": 3.75,
+     "AST": 3.5,
      "STL": 0.25,
      "BLK": 0.0,
      "3PM": 0.75,
-     "FG%": 0.60784314,
+     "FG%": 0.59615385,
      "FT%": 0.81818182,
      "TO": 2.25,
      "FGM": 7.75,
-     "FGA": 12.75,
+     "FGA": 13.0,
      "FTM": 2.25,
      "FTA": 2.75,
      "_src": "2027_last_15"
@@ -7921,16 +7921,16 @@
     },
     "season": {
      "PTS": 18.42105263157895,
-     "REB": 5.0,
-     "AST": 4.2631578947368425,
+     "REB": 5.052631578947368,
+     "AST": 4.315789473684211,
      "STL": 0.7894736842105263,
      "BLK": 0.10526315789473684,
      "3PM": 1.0526315789473684,
-     "FG%": 0.52471483,
+     "FG%": 0.52272727,
      "FT%": 0.85714286,
      "TO": 1.5789473684210527,
      "FGM": 7.2631578947368425,
-     "FGA": 13.842105263157896,
+     "FGA": 13.894736842105264,
      "FTM": 2.8421052631578947,
      "FTA": 3.3157894736842106,
      "GP": 19.0
@@ -8889,7 +8889,7 @@
     "team": "DAL",
     "avg": {
      "PTS": 10.6,
-     "REB": 5.4,
+     "REB": 5.6,
      "AST": 0.6,
      "STL": 1.0,
      "BLK": 0.2,
@@ -8921,7 +8921,7 @@
     },
     "season": {
      "PTS": 13.15,
-     "REB": 6.3,
+     "REB": 6.35,
      "AST": 1.15,
      "STL": 0.7,
      "BLK": 0.85,
@@ -9943,7 +9943,7 @@
     "team": "DAL",
     "avg": {
      "PTS": 7.285714285714286,
-     "REB": 1.7142857142857142,
+     "REB": 1.8571428571428572,
      "AST": 2.0,
      "STL": 2.0,
      "BLK": 0.0,
@@ -9975,7 +9975,7 @@
     },
     "season": {
      "PTS": 10.0,
-     "REB": 2.473684210526316,
+     "REB": 2.526315789473684,
      "AST": 3.3157894736842106,
      "STL": 1.5789473684210527,
      "BLK": 0.10526315789473684,
@@ -10121,17 +10121,17 @@
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
-     "PTS": 20.125,
+     "PTS": 20.5,
      "REB": 5.75,
      "AST": 8.375,
      "STL": 0.875,
-     "BLK": 0.5,
-     "3PM": 3.125,
-     "FG%": 0.48275862,
+     "BLK": 0.625,
+     "3PM": 3.25,
+     "FG%": 0.48305085,
      "FT%": 0.88888889,
      "TO": 3.125,
-     "FGM": 7.0,
-     "FGA": 14.5,
+     "FGM": 7.125,
+     "FGA": 14.75,
      "FTM": 3.0,
      "FTA": 3.375,
      "_src": "2027_last_15"
@@ -10153,17 +10153,17 @@
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 17.0,
+     "PTS": 17.130434782608695,
      "REB": 5.391304347826087,
      "AST": 6.478260869565218,
      "STL": 0.9565217391304348,
-     "BLK": 0.34782608695652173,
-     "3PM": 2.391304347826087,
-     "FG%": 0.4423676,
+     "BLK": 0.391304347826087,
+     "3PM": 2.4347826086956523,
+     "FG%": 0.44272446,
      "FT%": 0.8125,
      "TO": 2.4347826086956523,
-     "FGM": 6.173913043478261,
-     "FGA": 13.956521739130435,
+     "FGM": 6.217391304347826,
+     "FGA": 14.043478260869565,
      "FTM": 2.260869565217391,
      "FTA": 2.782608695652174,
      "GP": 23.0
@@ -13684,9 +13684,9 @@
    "pct": null,
    "avg": {
     "PTS": 7.444444444444445,
-    "REB": 4.444444444444445,
+    "REB": 4.555555555555555,
     "AST": 2.111111111111111,
-    "STL": 0.5555555555555556,
+    "STL": 0.6666666666666666,
     "BLK": 0.0,
     "3PM": 0.6666666666666666,
     "FG%": 0.39622642,
@@ -13716,9 +13716,9 @@
    },
    "season": {
     "PTS": 8.166666666666666,
-    "REB": 5.166666666666667,
+    "REB": 5.208333333333333,
     "AST": 2.2083333333333335,
-    "STL": 0.6666666666666666,
+    "STL": 0.7083333333333334,
     "BLK": 0.0,
     "3PM": 0.4583333333333333,
     "FG%": 0.44585987,
@@ -16954,11 +16954,11 @@
     "STL": 0.5714285714285714,
     "BLK": 0.7142857142857143,
     "3PM": 1.7142857142857142,
-    "FG%": 0.59375,
+    "FG%": 0.57575758,
     "FT%": 1.0,
     "TO": 0.8571428571428571,
     "FGM": 2.7142857142857144,
-    "FGA": 4.571428571428571,
+    "FGA": 4.714285714285714,
     "FTM": 1.1428571428571428,
     "FTA": 1.1428571428571428,
     "_src": "2027_last_15"
@@ -16986,11 +16986,11 @@
     "STL": 0.47368421052631576,
     "BLK": 0.42105263157894735,
     "3PM": 1.3157894736842106,
-    "FG%": 0.42857143,
+    "FG%": 0.42424242,
     "FT%": 1.0,
     "TO": 1.0,
     "FGM": 2.210526315789474,
-    "FGA": 5.157894736842105,
+    "FGA": 5.2105263157894735,
     "FTM": 0.631578947368421,
     "FTA": 0.631578947368421,
     "GP": 19.0
@@ -21841,132 +21841,6 @@
    "link": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
    "published": "Fri, 04 Dec 2026 5:07:00 PM PST",
    "summary": "Lillard (calf) has been ruled out for Saturday's game against Memphis.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Tight ankle kept Kings G Monk from entering Christie's penultimate game as coach",
-   "link": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-monk-dnp-days-kings-fired-christie",
-   "published": "Fri, 4 Dec 2026 20:24:19 EST",
-   "summary": "In speaking with reporters Friday, Kings guard Malik Monk credited a tight ankle for his not entering Monday's game against the Pelicans when Doug Christie asked him to, a scene that occurred the same week the coach was fired."
-  },
-  {
-   "source": "ESPN",
-   "title": "Curry back at Warriors practice; nears return from oblique injury",
-   "link": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
-   "published": "Fri, 4 Dec 2026 20:24:19 EST",
-   "summary": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle."
-  },
-  {
-   "source": "ESPN",
-   "title": "Pistons' Cunningham out for NBA Cup game vs. Celtics",
-   "link": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics",
-   "published": "Fri, 4 Dec 2026 20:24:19 EST",
-   "summary": "Pistons guard Cade Cunningham will miss Saturday night's NBA Cup game against the Celtics because of right knee tendinopathy."
-  },
-  {
-   "source": "ESPN",
-   "title": "76ers' Embiid: Injury-plagued seasons tested his love for basketball",
-   "link": "https://www.espn.com/nba/story/_/id/50685355/76ers-embiid-injuries-tested-love-basketball",
-   "published": "Fri, 4 Dec 2026 20:24:19 EST",
-   "summary": "76ers center Joel Embiid admitted Friday that injury-plagued seasons have tested his love for basketball over \"the last couple years.\""
-  },
-  {
-   "source": "ESPN",
-   "title": "Pacers G Jackson out 10-12 weeks with foot fracture",
-   "link": "https://www.espn.com/nba/story/_/id/50686106/pacers-quenton-jackson-10-12-weeks-foot-fracture",
-   "published": "Fri, 4 Dec 2026 20:24:19 EST",
-   "summary": "Pacers guard Quenton Jackson is expected to miss 10-12 weeks after suffering a Jones fracture in his left foot."
-  },
-  {
-   "source": "ESPN",
-   "title": "Blazers president of business ops Hankins stepping down at year's end",
-   "link": "https://www.espn.com/nba/story/_/id/50688056/portland-trail-blazers-president-business-operations-dewayne-hankins-stepping-end-year",
-   "published": "Fri, 4 Dec 2026 20:24:19 EST",
-   "summary": "Portland Trail Blazers president of business operations Dewayne Hankins is leaving the team at the end of the year."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Suns trading Green to Pelicans for Murray",
-   "link": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
-   "published": "Fri, 4 Dec 2026 20:24:19 EST",
-   "summary": "The Suns are trading Jalen Green to the Pelicans for Dejounte Murray, a second-round pick and a second-round swap, sources told ESPN."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83c\udfc0 New 2027 mock draft: Predicting all 60 picks",
-   "link": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
-   "published": "Fri, 4 Dec 2026 20:24:19 EST",
-   "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?"
-  },
-  {
-   "source": "ESPN",
-   "title": "'This is his team': Why a team of champions and MVPs defers to Tyrese Maxey",
-   "link": "https://www.espn.com/nba/story/_/id/50666436/philadelphia-76ers-team-mvp-tyrese-maxey",
-   "published": "Fri, 4 Dec 2026 15:49:14 EST",
-   "summary": "LeBron James, Joel Embiid and Jaylen Brown, a pair of MVPs and a Finals MVP, know the Sixers are Maxey's team."
-  },
-  {
-   "source": "ESPN",
-   "title": "Inside the Sacramento Kings' mess of their own creation",
-   "link": "https://www.espn.com/nba/story/_/id/50679190/inside-kings-doug-christie-fired-vivek",
-   "published": "Fri, 4 Dec 2026 13:12:05 EST",
-   "summary": "The end of Doug Christie's tenure as coach of the Kings can be tied directly back to the circumstances surrounding its beginnings."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA coaching carousel: What's next for the Kings and Wizards?",
-   "link": "https://www.espn.com/nba/story/_/id/50677209/coaching-firings-hirings-next-steps",
-   "published": "Fri, 4 Dec 2026 13:12:05 EST",
-   "summary": "Sacramento (Christie) and Washington (Brian Keefe) have already made early season coaching changes."
-  },
-  {
-   "source": "ESPN",
-   "title": "Klay Thompson's impressive journey up the NBA's 3-point list",
-   "link": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
-   "published": "Fri, 4 Dec 2026 13:17:09 EST",
-   "summary": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA pays tribute to Hinkle Fieldhouse with 2026 Cup final court design",
-   "link": "https://www.espn.com/nba/story/_/id/50678928/nba-cup-final-2026-court",
-   "published": "Fri, 4 Dec 2026 12:10:27 EST",
-   "summary": "The 2026 NBA Cup final will be held at Butler University's Hinkle Fieldhouse, one of the country's oldest arenas."
-  },
-  {
-   "source": "ESPN",
-   "title": "How Jingle Ball could impact the NBA Cup semifinal schedule",
-   "link": "https://www.espn.com/nba/story/_/id/50679407/detroit-pistons-jingle-ball-nba-cup",
-   "published": "Fri, 4 Dec 2026 12:10:27 EST",
-   "summary": "If the Pistons advance to the NBA Cup semifinals, a scheduling conflict with Channel 95.5's annual holiday concert pushes their game to another day."
-  },
-  {
-   "source": "ESPN",
-   "title": "Five NBA blockbusters that shouldn't wait for February",
-   "link": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
-   "published": "Thu, 3 Dec 2026 21:18:32 EST",
-   "summary": "NBA trade season is fast approaching. Let's examine five major moves that shouldn't wait until February's deadline."
-  },
-  {
-   "source": "ESPN",
-   "title": "Grading the Murray-Green trade: Why the Pelicans get a C",
-   "link": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
-   "published": "Thu, 3 Dec 2026 21:18:32 EST",
-   "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Jalen Green to New Orleans and Dejounte Murray to Phoenix."
-  },
-  {
-   "source": "ESPN",
-   "title": "McDaniels, Dosunmu have been two of fantasy's best, but how long will it last?",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50679084/fantasy-basketball-timberwolves-mcdaniels-dosunmu-trade",
-   "published": "Fri, 4 Dec 2026 07:24:45 EST",
-   "summary": "Jaden McDaniels and Ayo Dosunmu are both having star seasons, but it won't last. Andre explains what to do."
-  },
-  {
-   "source": "ESPN",
-   "title": "Why Dejounte Murray benefits in the Pelicans-Suns trade",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50676068/fantasy-basketball-trade-jalen-green-dejounte-murray",
-   "published": "Fri, 4 Dec 2026 07:24:45 EST",
-   "summary": "Eric Moody thinks Dejounte Murray will benefit from having been traded, but the jury is out on Jalen Green."
   }
  ],
  "games": {
@@ -25877,6 +25751,6 @@
   "picked_total": 6434.0,
   "direct_total": 6434.0,
   "direct_teams": 10,
-  "run_seconds": 2.9
+  "run_seconds": 2.8
  }
 }
