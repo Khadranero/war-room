@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:40:24.977557Z",
+ "updated": "2026-12-05T05:50:23.200293Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -10848,6 +10848,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-05T05:48:44.708000",
+   "team": "Crackheads",
+   "action": "FA ADDED",
+   "player": "Paul Reed"
+  },
+  {
+   "date": "2026-12-05T05:48:32.488000",
+   "team": "Crackheads",
+   "action": "DROPPED",
+   "player": "Luguentz Dort"
+  },
+  {
    "date": "2026-12-05T00:54:48.972000",
    "team": "Khadracadabra",
    "action": "DROPPED",
@@ -11750,65 +11762,6 @@
     "FTM": 2.4210526315789473,
     "FTA": 3.210526315789474,
     "GP": 19.0
-   }
-  },
-  {
-   "name": "Paul Reed",
-   "pos": "C",
-   "elig": [
-    "PF",
-    "C"
-   ],
-   "team": "DET",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 12.0,
-    "REB": 6.0,
-    "AST": 1.8333333333333333,
-    "STL": 2.0,
-    "BLK": 1.0,
-    "3PM": 0.5,
-    "FG%": 0.54901961,
-    "FT%": 0.8125,
-    "TO": 1.1666666666666667,
-    "FGM": 4.666666666666667,
-    "FGA": 8.5,
-    "FTM": 2.1666666666666665,
-    "FTA": 2.6666666666666665,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 7.428571428571429,
-    "REB": 4.396825396825397,
-    "AST": 1.2063492063492063,
-    "STL": 0.9047619047619048,
-    "BLK": 0.9047619047619048,
-    "3PM": 0.19047619047619047,
-    "FG%": 0.603,
-    "FT%": 0.672,
-    "TO": 0.9047619047619048,
-    "FGM": 3.0793650793650795,
-    "FGA": 5.095238095238095,
-    "FTM": 1.0793650793650793,
-    "FTA": 1.6031746031746033,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 11.75,
-    "REB": 7.15,
-    "AST": 2.1,
-    "STL": 1.35,
-    "BLK": 0.9,
-    "3PM": 0.4,
-    "FG%": 0.56804734,
-    "FT%": 0.7,
-    "TO": 1.55,
-    "FGM": 4.8,
-    "FGA": 8.45,
-    "FTM": 1.75,
-    "FTA": 2.5,
-    "GP": 20.0
    }
   },
   {
@@ -14939,6 +14892,65 @@
     "FTM": 1.05,
     "FTA": 1.45,
     "GP": 20.0
+   }
+  },
+  {
+   "name": "Luguentz Dort",
+   "pos": "SG",
+   "elig": [
+    "SG",
+    "SF"
+   ],
+   "team": "ATL",
+   "injury": "OUT",
+   "pct": null,
+   "avg": {
+    "PTS": 10.714285714285714,
+    "REB": 2.857142857142857,
+    "AST": 0.7142857142857143,
+    "STL": 1.4285714285714286,
+    "BLK": 0.14285714285714285,
+    "3PM": 1.5714285714285714,
+    "FG%": 0.42857143,
+    "FT%": 0.88888889,
+    "TO": 1.4285714285714286,
+    "FGM": 3.4285714285714284,
+    "FGA": 8.0,
+    "FTM": 2.2857142857142856,
+    "FTA": 2.5714285714285716,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 9.583333333333334,
+    "REB": 3.8055555555555554,
+    "AST": 1.4027777777777777,
+    "STL": 1.0,
+    "BLK": 0.5,
+    "3PM": 2.111111111111111,
+    "FG%": 0.418,
+    "FT%": 0.777,
+    "TO": 0.8055555555555556,
+    "FGM": 3.3472222222222223,
+    "FGA": 8.0,
+    "FTM": 0.7777777777777778,
+    "FTA": 1.0,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 9.818181818181818,
+    "REB": 3.0454545454545454,
+    "AST": 1.2727272727272727,
+    "STL": 1.2272727272727273,
+    "BLK": 0.18181818181818182,
+    "3PM": 1.6363636363636365,
+    "FG%": 0.3956044,
+    "FT%": 0.7826087,
+    "TO": 0.9545454545454546,
+    "FGM": 3.272727272727273,
+    "FGA": 8.272727272727273,
+    "FTM": 1.6363636363636365,
+    "FTA": 2.090909090909091,
+    "GP": 22.0
    }
   },
   {
@@ -21809,6 +21821,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Cooper Flagg: Scores 38 in loss",
+   "link": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+   "published": "Fri, 04 Dec 2026 9:41:00 PM PST",
+   "summary": "Flagg logged 38 points (13-25 FG, 2-7 3Pt, 10-10 FT), seven rebounds, eight assists and a block in 41 minutes during Friday's 129-122 loss to the Spurs.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Victor Wembanyama: Drops 40 points with three stocks in win",
    "link": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
    "published": "Fri, 04 Dec 2026 9:25:00 PM PST",
@@ -21834,13 +21853,6 @@
    "link": "https://www.rotowire.com//basketball/player/luguentz-dort-4808",
    "published": "Fri, 04 Dec 2026 5:32:00 PM PST",
    "summary": "Dort (shoulder) won't return to Friday's game against the 76ers.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jrue Holiday: Questionable for Saturday",
-   "link": "https://www.rotowire.com//basketball/player/jrue-holiday-3029",
-   "published": "Fri, 04 Dec 2026 5:09:00 PM PST",
-   "summary": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22133,6 +22145,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-05T05:48:44.708000",
+   "team": "Crackheads",
+   "action": "FA ADDED",
+   "player": "Paul Reed"
+  },
+  {
+   "date": "2026-12-05T05:48:32.488000",
+   "team": "Crackheads",
+   "action": "DROPPED",
+   "player": "Luguentz Dort"
+  },
   {
    "date": "2026-12-05T00:54:48.972000",
    "team": "Khadracadabra",
@@ -25750,6 +25774,6 @@
   "picked_total": 6434.0,
   "direct_total": 6434.0,
   "direct_teams": 10,
-  "run_seconds": 3.3
+  "run_seconds": 3.1
  }
 }
