@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:40:26.150580Z",
+ "updated": "2026-12-06T05:50:28.463567Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -21968,13 +21968,17 @@
     "rest": 0,
     "next": 2
    },
-   "TBD": {
+   "DAL": {
     "rest": 0,
-    "next": 2
+    "next": 1
    },
    "POR": {
     "rest": 0,
-    "next": 1
+    "next": 2
+   },
+   "TBD": {
+    "rest": 0,
+    "next": 2
    },
    "GSW": {
     "rest": 0,
@@ -22078,6 +22082,8 @@
     "CLE",
     "MIL",
     "TOR",
+    "DAL",
+    "POR",
     "PHX",
     "PHO",
     "OKC",
@@ -25804,6 +25810,6 @@
   "picked_total": 7091.0,
   "direct_total": 7091.0,
   "direct_teams": 10,
-  "run_seconds": 4.3
+  "run_seconds": 4.4
  }
 }
