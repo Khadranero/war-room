@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:50:32.997063Z",
+ "updated": "2026-12-06T02:00:42.345432Z",
  "week": 7,
  "cats": [
   "PTS",
@@ -2617,7 +2617,7 @@
     "avg": {
      "PTS": 16.0,
      "REB": 4.0,
-     "AST": 4.166666666666667,
+     "AST": 4.333333333333333,
      "STL": 1.5,
      "BLK": 0.16666666666666666,
      "3PM": 2.3333333333333335,
@@ -2649,7 +2649,7 @@
     "season": {
      "PTS": 18.68421052631579,
      "REB": 5.0,
-     "AST": 3.8421052631578947,
+     "AST": 3.8947368421052633,
      "STL": 1.894736842105263,
      "BLK": 0.3157894736842105,
      "3PM": 3.0526315789473686,
@@ -3909,7 +3909,7 @@
     "avg": {
      "PTS": 23.142857142857142,
      "REB": 7.571428571428571,
-     "AST": 6.714285714285714,
+     "AST": 6.857142857142857,
      "STL": 1.2857142857142858,
      "BLK": 0.5714285714285714,
      "3PM": 2.2857142857142856,
@@ -3941,7 +3941,7 @@
     "season": {
      "PTS": 25.285714285714285,
      "REB": 6.9523809523809526,
-     "AST": 6.761904761904762,
+     "AST": 6.809523809523809,
      "STL": 0.9047619047619048,
      "BLK": 0.6666666666666666,
      "3PM": 2.5238095238095237,
@@ -8258,11 +8258,11 @@
      "STL": 1.125,
      "BLK": 0.0,
      "3PM": 1.5,
-     "FG%": 0.40425532,
+     "FG%": 0.4,
      "FT%": 0.94736842,
      "TO": 2.125,
      "FGM": 4.75,
-     "FGA": 11.75,
+     "FGA": 11.875,
      "FTM": 2.25,
      "FTA": 2.375,
      "_src": "2027_last_15"
@@ -8275,11 +8275,11 @@
      "STL": 1.0,
      "BLK": 0.045454545454545456,
      "3PM": 1.9545454545454546,
-     "FG%": 0.43373494,
+     "FG%": 0.432,
      "FT%": 0.92156863,
      "TO": 1.7727272727272727,
      "FGM": 4.909090909090909,
-     "FGA": 11.318181818181818,
+     "FGA": 11.363636363636363,
      "FTM": 2.1363636363636362,
      "FTA": 2.3181818181818183,
      "GP": 22.0
@@ -8476,7 +8476,7 @@
     "team": "BOS",
     "avg": {
      "PTS": 11.0,
-     "REB": 3.2857142857142856,
+     "REB": 3.4285714285714284,
      "AST": 4.571428571428571,
      "STL": 1.0,
      "BLK": 0.2857142857142857,
@@ -8508,7 +8508,7 @@
     },
     "season": {
      "PTS": 12.136363636363637,
-     "REB": 3.090909090909091,
+     "REB": 3.1363636363636362,
      "AST": 4.863636363636363,
      "STL": 1.0909090909090908,
      "BLK": 0.5454545454545454,
@@ -10846,6 +10846,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-06T01:54:09.982000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Isaiah Joe"
+  },
+  {
+   "date": "2026-12-06T01:54:09.982000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Jaxson Hayes"
+  },
+  {
    "date": "2026-12-05T14:49:17.405000",
    "team": "Real Men Eat Ass(ouad)",
    "action": "DROPPED",
@@ -12372,6 +12384,64 @@
    }
   },
   {
+   "name": "Isaiah Joe",
+   "pos": "SG",
+   "elig": [
+    "SG"
+   ],
+   "team": "DET",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 17.25,
+    "REB": 2.25,
+    "AST": 2.625,
+    "STL": 1.625,
+    "BLK": 0.25,
+    "3PM": 3.625,
+    "FG%": 0.46875,
+    "FT%": 0.95,
+    "TO": 1.125,
+    "FGM": 5.625,
+    "FGA": 12.0,
+    "FTM": 2.375,
+    "FTA": 2.5,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 10.75,
+    "REB": 2.5,
+    "AST": 1.4027777777777777,
+    "STL": 0.6944444444444444,
+    "BLK": 0.19444444444444445,
+    "3PM": 2.5277777777777777,
+    "FG%": 0.453,
+    "FT%": 0.888,
+    "TO": 0.5972222222222222,
+    "FGM": 3.4444444444444446,
+    "FGA": 7.597222222222222,
+    "FTM": 1.3333333333333333,
+    "FTA": 1.5,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 14.25,
+    "REB": 2.0833333333333335,
+    "AST": 2.1666666666666665,
+    "STL": 1.25,
+    "BLK": 0.25,
+    "3PM": 2.9166666666666665,
+    "FG%": 0.45454545,
+    "FT%": 0.83870968,
+    "TO": 0.9166666666666666,
+    "FGM": 4.583333333333333,
+    "FGA": 10.083333333333334,
+    "FTM": 2.1666666666666665,
+    "FTA": 2.5833333333333335,
+    "GP": 12.0
+   }
+  },
+  {
    "name": "Jimmy Butler III",
    "pos": "SF",
    "elig": [
@@ -13629,64 +13699,6 @@
     "FTM": 1.5555555555555556,
     "FTA": 1.7222222222222223,
     "GP": 18.0
-   }
-  },
-  {
-   "name": "Jaxson Hayes",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "UTA",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 10.166666666666666,
-    "REB": 8.0,
-    "AST": 1.6666666666666667,
-    "STL": 0.5,
-    "BLK": 0.3333333333333333,
-    "3PM": 0.0,
-    "FG%": 0.73333333,
-    "FT%": 0.65384615,
-    "TO": 1.1666666666666667,
-    "FGM": 3.6666666666666665,
-    "FGA": 5.0,
-    "FTM": 2.8333333333333335,
-    "FTA": 4.333333333333333,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 6.34375,
-    "REB": 3.90625,
-    "AST": 0.796875,
-    "STL": 0.5,
-    "BLK": 0.703125,
-    "3PM": 0.03125,
-    "FG%": 0.737,
-    "FT%": 0.639,
-    "TO": 0.59375,
-    "FGM": 2.578125,
-    "FGA": 3.5,
-    "FTM": 1.15625,
-    "FTA": 1.796875,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 9.105263157894736,
-    "REB": 6.684210526315789,
-    "AST": 1.631578947368421,
-    "STL": 0.8421052631578947,
-    "BLK": 1.0526315789473684,
-    "3PM": 0.0,
-    "FG%": 0.64356436,
-    "FT%": 0.72881356,
-    "TO": 1.263157894736842,
-    "FGM": 3.4210526315789473,
-    "FGA": 5.315789473684211,
-    "FTM": 2.263157894736842,
-    "FTA": 3.1052631578947367,
-    "GP": 19.0
    }
   },
   {
@@ -15700,7 +15712,7 @@
     "PTS": 6.75,
     "REB": 2.875,
     "AST": 1.125,
-    "STL": 0.75,
+    "STL": 0.625,
     "BLK": 0.25,
     "3PM": 1.875,
     "FG%": 0.35185185,
@@ -15732,7 +15744,7 @@
     "PTS": 7.826086956521739,
     "REB": 3.0,
     "AST": 1.1304347826086956,
-    "STL": 0.5652173913043478,
+    "STL": 0.5217391304347826,
     "BLK": 0.17391304347826086,
     "3PM": 2.217391304347826,
     "FG%": 0.4375,
@@ -18402,7 +18414,7 @@
     "SF"
    ],
    "team": "DET",
-   "injury": "ACTIVE",
+   "injury": "OUT",
    "pct": null,
    "avg": {
     "PTS": 7.125,
@@ -18413,7 +18425,7 @@
     "3PM": 1.375,
     "FG%": 0.41666667,
     "FT%": 0.85714286,
-    "TO": 0.625,
+    "TO": 0.5,
     "FGM": 2.5,
     "FGA": 6.0,
     "FTM": 0.75,
@@ -18430,7 +18442,7 @@
     "3PM": 1.1818181818181819,
     "FG%": 0.42016807,
     "FT%": 0.9,
-    "TO": 0.2727272727272727,
+    "TO": 0.22727272727272727,
     "FGM": 2.272727272727273,
     "FGA": 5.409090909090909,
     "FTM": 1.2272727272727273,
@@ -19230,17 +19242,17 @@
    "injury": "ACTIVE",
    "pct": null,
    "avg": {
-    "PTS": 5.5,
+    "PTS": 6.166666666666667,
     "REB": 2.5,
     "AST": 0.16666666666666666,
     "STL": 0.5,
-    "BLK": 0.0,
+    "BLK": 0.16666666666666666,
     "3PM": 0.8333333333333334,
-    "FG%": 0.65,
+    "FG%": 0.68181818,
     "FT%": 0.5,
     "TO": 0.0,
-    "FGM": 2.1666666666666665,
-    "FGA": 3.3333333333333335,
+    "FGM": 2.5,
+    "FGA": 3.6666666666666665,
     "FTM": 0.3333333333333333,
     "FTA": 0.6666666666666666,
     "_src": "2027_last_15"
@@ -19262,17 +19274,17 @@
     "_src": "2027_projected"
    },
    "season": {
-    "PTS": 4.9523809523809526,
+    "PTS": 5.142857142857143,
     "REB": 2.8095238095238093,
     "AST": 0.42857142857142855,
     "STL": 0.6666666666666666,
-    "BLK": 0.047619047619047616,
+    "BLK": 0.09523809523809523,
     "3PM": 0.8095238095238095,
-    "FG%": 0.45977011,
+    "FG%": 0.47191011,
     "FT%": 0.7,
     "TO": 0.38095238095238093,
-    "FGM": 1.9047619047619047,
-    "FGA": 4.142857142857143,
+    "FGM": 2.0,
+    "FGA": 4.238095238095238,
     "FTM": 0.3333333333333333,
     "FTA": 0.47619047619047616,
     "GP": 21.0
@@ -19508,7 +19520,7 @@
    "pct": null,
    "avg": {
     "PTS": 3.625,
-    "REB": 2.875,
+    "REB": 2.75,
     "AST": 1.125,
     "STL": 0.5,
     "BLK": 0.5,
@@ -19540,7 +19552,7 @@
    },
    "season": {
     "PTS": 3.8260869565217392,
-    "REB": 2.652173913043478,
+    "REB": 2.608695652173913,
     "AST": 0.782608695652174,
     "STL": 0.5217391304347826,
     "BLK": 0.34782608695652173,
@@ -21854,139 +21866,6 @@
    "link": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
    "published": "Sat, 05 Dec 2026 2:11:00 PM PST",
    "summary": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Warriors expect Curry back vs. Pels on Monday",
-   "link": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
-   "published": "Sat, 5 Dec 2026 16:46:54 EST",
-   "summary": "The Warriors expect Stephen Curry back from a nine-game absence on Monday night vs. the Pelicans in New Orleans, sources told ESPN's Shams Charania."
-  },
-  {
-   "source": "ESPN",
-   "title": "Wemby calls Spurs' starting five NBA's best after powering team to Cup semis",
-   "link": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
-   "published": "Sat, 5 Dec 2026 16:46:54 EST",
-   "summary": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals."
-  },
-  {
-   "source": "ESPN",
-   "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
-   "link": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
-   "published": "Sat, 5 Dec 2026 16:46:54 EST",
-   "summary": "The Hawks rode 18 fourth-quarter points from Aaron Wiggins to hand the Sixers their first loss of the season in a clutch game and advance to the NBA Cup semifinals."
-  },
-  {
-   "source": "ESPN",
-   "title": "Tight ankle kept Kings G Monk from entering Christie's penultimate game as coach",
-   "link": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-monk-dnp-days-kings-fired-christie",
-   "published": "Sat, 5 Dec 2026 16:46:54 EST",
-   "summary": "In speaking with reporters Friday, Kings guard Malik Monk credited a tight ankle for his not entering Monday's game against the Pelicans when Doug Christie asked him to, a scene that occurred the same week the coach was fired."
-  },
-  {
-   "source": "ESPN",
-   "title": "Dort injures shoulder in Hawks' NBA Cup quarterfinal win",
-   "link": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion",
-   "published": "Sat, 5 Dec 2026 16:46:54 EST",
-   "summary": "Hawks guard Lu Dort suffered a left shoulder contusion in the first quarter of Atlanta's win over Philadelphia in the NBA Cup quarterfinals."
-  },
-  {
-   "source": "ESPN",
-   "title": "Pistons' Cunningham out for NBA Cup game vs. Celtics",
-   "link": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics",
-   "published": "Sat, 5 Dec 2026 16:46:54 EST",
-   "summary": "Pistons guard Cade Cunningham will miss Saturday night's NBA Cup game against the Celtics because of right knee tendinopathy."
-  },
-  {
-   "source": "ESPN",
-   "title": "76ers' Embiid: Injury-plagued seasons tested his love for basketball",
-   "link": "https://www.espn.com/nba/story/_/id/50685355/76ers-embiid-injuries-tested-love-basketball",
-   "published": "Sat, 5 Dec 2026 16:46:54 EST",
-   "summary": "76ers center Joel Embiid admitted Friday that injury-plagued seasons have tested his love for basketball over \"the last couple years.\""
-  },
-  {
-   "source": "ESPN",
-   "title": "Pacers G Jackson out 10-12 weeks with foot fracture",
-   "link": "https://www.espn.com/nba/story/_/id/50686106/pacers-quenton-jackson-10-12-weeks-foot-fracture",
-   "published": "Sat, 5 Dec 2026 16:46:54 EST",
-   "summary": "Pacers guard Quenton Jackson is expected to miss 10-12 weeks after suffering a Jones fracture in his left foot."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83c\udfc0 New 2027 mock draft: Predicting all 60 picks",
-   "link": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
-   "published": "Sat, 5 Dec 2026 16:46:54 EST",
-   "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?"
-  },
-  {
-   "source": "ESPN",
-   "title": "'This is his team': Why a team of champions and MVPs defers to Tyrese Maxey",
-   "link": "https://www.espn.com/nba/story/_/id/50666436/philadelphia-76ers-team-mvp-tyrese-maxey",
-   "published": "Sat, 5 Dec 2026 09:45:36 EST",
-   "summary": "LeBron James, Joel Embiid and Jaylen Brown, a pair of MVPs and a Finals MVP, know the Sixers are Maxey's team."
-  },
-  {
-   "source": "ESPN",
-   "title": "Inside the Sacramento Kings' mess of their own creation",
-   "link": "https://www.espn.com/nba/story/_/id/50679190/inside-kings-doug-christie-fired-vivek",
-   "published": "Fri, 4 Dec 2026 13:12:05 EST",
-   "summary": "The end of Doug Christie's tenure as coach of the Kings can be tied directly back to the circumstances surrounding its beginnings."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA coaching carousel: What's next for the Kings and Wizards?",
-   "link": "https://www.espn.com/nba/story/_/id/50677209/coaching-firings-hirings-next-steps",
-   "published": "Fri, 4 Dec 2026 13:12:05 EST",
-   "summary": "Sacramento (Christie) and Washington (Brian Keefe) have already made early season coaching changes."
-  },
-  {
-   "source": "ESPN",
-   "title": "Klay Thompson's impressive journey up the NBA's 3-point list",
-   "link": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
-   "published": "Sat, 5 Dec 2026 00:51:32 EST",
-   "summary": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA pays tribute to Hinkle Fieldhouse with 2026 Cup final court design",
-   "link": "https://www.espn.com/nba/story/_/id/50678928/nba-cup-final-2026-court",
-   "published": "Fri, 4 Dec 2026 12:10:27 EST",
-   "summary": "The 2026 NBA Cup final will be held at Butler University's Hinkle Fieldhouse, one of the country's oldest arenas."
-  },
-  {
-   "source": "ESPN",
-   "title": "How Jingle Ball could impact the NBA Cup semifinal schedule",
-   "link": "https://www.espn.com/nba/story/_/id/50679407/detroit-pistons-jingle-ball-nba-cup",
-   "published": "Fri, 4 Dec 2026 12:10:27 EST",
-   "summary": "If the Pistons advance to the NBA Cup semifinals, a scheduling conflict with Channel 95.5's annual holiday concert pushes their game to another day."
-  },
-  {
-   "source": "ESPN",
-   "title": "Five NBA blockbusters that shouldn't wait for February",
-   "link": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
-   "published": "Thu, 3 Dec 2026 21:18:32 EST",
-   "summary": "NBA trade season is fast approaching. Let's examine five major moves that shouldn't wait until February's deadline."
-  },
-  {
-   "source": "ESPN",
-   "title": "Grading the Murray-Green trade: Why the Pelicans get a C",
-   "link": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
-   "published": "Thu, 3 Dec 2026 21:18:32 EST",
-   "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Jalen Green to New Orleans and Dejounte Murray to Phoenix."
-  },
-  {
-   "source": "ESPN",
-   "title": "McDaniels, Dosunmu have been two of fantasy's best, but how long will it last?",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50679084/fantasy-basketball-timberwolves-mcdaniels-dosunmu-trade",
-   "published": "Fri, 4 Dec 2026 07:24:45 EST",
-   "summary": "Jaden McDaniels and Ayo Dosunmu are both having star seasons, but it won't last. Andre explains what to do."
-  },
-  {
-   "source": "ESPN",
-   "title": "Why Dejounte Murray benefits in the Pelicans-Suns trade",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50676068/fantasy-basketball-trade-jalen-green-dejounte-murray",
-   "published": "Fri, 4 Dec 2026 07:24:45 EST",
-   "summary": "Eric Moody thinks Dejounte Murray will benefit from having been traded, but the jury is out on Jalen Green."
   }
  ],
  "games": {
@@ -22278,6 +22157,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-06T01:54:09.982000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Isaiah Joe"
+  },
+  {
+   "date": "2026-12-06T01:54:09.982000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Jaxson Hayes"
+  },
   {
    "date": "2026-12-05T14:49:17.405000",
    "team": "Real Men Eat Ass(ouad)",
@@ -25931,6 +25822,6 @@
   "picked_total": 7091.0,
   "direct_total": 7091.0,
   "direct_teams": 10,
-  "run_seconds": 4.0
+  "run_seconds": 3.1
  }
 }
