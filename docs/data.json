@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:10:38.396395Z",
+ "updated": "2026-12-08T09:20:24.875427Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -7933,7 +7933,7 @@
      "SF",
      "PF"
     ],
-    "slot": "PF",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "ORL",
     "avg": {
@@ -8398,61 +8398,61 @@
     }
    },
    {
-    "name": "Sam Merrill",
-    "pos": "SG",
+    "name": "Kris Murray",
+    "pos": "PF",
     "elig": [
-     "SG"
+     "PF"
     ],
-    "slot": "BE",
+    "slot": "PF",
     "injury": "ACTIVE",
-    "team": "CLE",
+    "team": "MEM",
     "avg": {
-     "PTS": 9.833333333333334,
-     "REB": 2.1666666666666665,
-     "AST": 2.3333333333333335,
-     "STL": 1.0,
-     "BLK": 0.5,
-     "3PM": 2.1666666666666665,
-     "FG%": 0.47619048,
-     "FT%": 1.0,
-     "TO": 0.5,
-     "FGM": 3.3333333333333335,
-     "FGA": 7.0,
-     "FTM": 1.0,
+     "PTS": 8.142857142857142,
+     "REB": 5.0,
+     "AST": 2.2857142857142856,
+     "STL": 2.0,
+     "BLK": 0.8571428571428571,
+     "3PM": 0.5714285714285714,
+     "FG%": 0.52083333,
+     "FT%": 0.42857143,
+     "TO": 0.8571428571428571,
+     "FGM": 3.5714285714285716,
+     "FGA": 6.857142857142857,
+     "FTM": 0.42857142857142855,
      "FTA": 1.0,
      "_src": "2027_last_15"
     },
     "proj": {
-     "PTS": 10.596774193548388,
-     "REB": 2.306451612903226,
-     "AST": 2.0,
-     "STL": 0.5967741935483871,
-     "BLK": 0.0967741935483871,
-     "3PM": 2.596774193548387,
-     "FG%": 0.451,
-     "FT%": 0.865,
-     "TO": 0.6935483870967742,
-     "FGM": 3.564516129032258,
-     "FGA": 7.903225806451613,
-     "FTM": 0.8709677419354839,
+     "PTS": 5.602941176470588,
+     "REB": 3.3970588235294117,
+     "AST": 1.2941176470588236,
+     "STL": 0.7941176470588235,
+     "BLK": 0.39705882352941174,
+     "3PM": 0.5735294117647058,
+     "FG%": 0.456,
+     "FT%": 0.649,
+     "TO": 0.7941176470588235,
+     "FGM": 2.1911764705882355,
+     "FGA": 4.794117647058823,
+     "FTM": 0.6470588235294118,
      "FTA": 1.0,
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 8.294117647058824,
-     "REB": 2.764705882352941,
-     "AST": 2.0588235294117645,
-     "STL": 1.0,
-     "BLK": 0.23529411764705882,
-     "3PM": 1.7647058823529411,
-     "FG%": 0.41071429,
-     "FT%": 0.86363636,
-     "TO": 0.35294117647058826,
-     "FGM": 2.7058823529411766,
-     "FGA": 6.588235294117647,
-     "FTM": 1.1176470588235294,
-     "FTA": 1.2941176470588236,
-     "GP": 17.0
+     "PTS": 4.05,
+     "REB": 2.6,
+     "AST": 1.2,
+     "STL": 1.1,
+     "BLK": 0.55,
+     "3PM": 0.4,
+     "FG%": 0.43589744,
+     "FT%": 0.55555556,
+     "TO": 0.35,
+     "FGM": 1.7,
+     "FGA": 3.9,
+     "FTM": 0.25,
+     "FTA": 0.45,
+     "GP": 20.0
     }
    }
   ],
@@ -11074,6 +11074,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-08T09:13:27.550000",
+   "team": "Real Men Eat Ass(ouad)",
+   "action": "FA ADDED",
+   "player": "Kris Murray"
+  },
+  {
+   "date": "2026-12-08T09:13:27.550000",
+   "team": "Real Men Eat Ass(ouad)",
+   "action": "DROPPED",
+   "player": "Sam Merrill"
+  },
+  {
    "date": "2026-12-08T03:02:30.680000",
    "team": "Khadracadabra",
    "action": "FA ADDED",
@@ -11372,12 +11384,6 @@
    "team": "Crackheads",
    "action": "FA ADDED",
    "player": "Luguentz Dort"
-  },
-  {
-   "date": "2026-12-03T22:08:10.292000",
-   "team": "Rubio Bzeit ",
-   "action": "FA ADDED",
-   "player": "Jakob Poeltl"
   }
  ],
  "schedule": {
@@ -15650,64 +15656,6 @@
    }
   },
   {
-   "name": "Kris Murray",
-   "pos": "PF",
-   "elig": [
-    "PF"
-   ],
-   "team": "MEM",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 8.142857142857142,
-    "REB": 5.0,
-    "AST": 2.2857142857142856,
-    "STL": 2.0,
-    "BLK": 0.8571428571428571,
-    "3PM": 0.5714285714285714,
-    "FG%": 0.52083333,
-    "FT%": 0.42857143,
-    "TO": 0.8571428571428571,
-    "FGM": 3.5714285714285716,
-    "FGA": 6.857142857142857,
-    "FTM": 0.42857142857142855,
-    "FTA": 1.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 5.602941176470588,
-    "REB": 3.3970588235294117,
-    "AST": 1.2941176470588236,
-    "STL": 0.7941176470588235,
-    "BLK": 0.39705882352941174,
-    "3PM": 0.5735294117647058,
-    "FG%": 0.456,
-    "FT%": 0.649,
-    "TO": 0.7941176470588235,
-    "FGM": 2.1911764705882355,
-    "FGA": 4.794117647058823,
-    "FTM": 0.6470588235294118,
-    "FTA": 1.0,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 4.05,
-    "REB": 2.6,
-    "AST": 1.2,
-    "STL": 1.1,
-    "BLK": 0.55,
-    "3PM": 0.4,
-    "FG%": 0.43589744,
-    "FT%": 0.55555556,
-    "TO": 0.35,
-    "FGM": 1.7,
-    "FGA": 3.9,
-    "FTM": 0.25,
-    "FTA": 0.45,
-    "GP": 20.0
-   }
-  },
-  {
    "name": "Santi Aldama",
    "pos": "PF",
    "elig": [
@@ -17936,6 +17884,64 @@
     "FTM": 0.631578947368421,
     "FTA": 0.631578947368421,
     "GP": 19.0
+   }
+  },
+  {
+   "name": "Sam Merrill",
+   "pos": "SG",
+   "elig": [
+    "SG"
+   ],
+   "team": "CLE",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 9.833333333333334,
+    "REB": 2.1666666666666665,
+    "AST": 2.3333333333333335,
+    "STL": 1.0,
+    "BLK": 0.5,
+    "3PM": 2.1666666666666665,
+    "FG%": 0.47619048,
+    "FT%": 1.0,
+    "TO": 0.5,
+    "FGM": 3.3333333333333335,
+    "FGA": 7.0,
+    "FTM": 1.0,
+    "FTA": 1.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 10.596774193548388,
+    "REB": 2.306451612903226,
+    "AST": 2.0,
+    "STL": 0.5967741935483871,
+    "BLK": 0.0967741935483871,
+    "3PM": 2.596774193548387,
+    "FG%": 0.451,
+    "FT%": 0.865,
+    "TO": 0.6935483870967742,
+    "FGM": 3.564516129032258,
+    "FGA": 7.903225806451613,
+    "FTM": 0.8709677419354839,
+    "FTA": 1.0,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 8.294117647058824,
+    "REB": 2.764705882352941,
+    "AST": 2.0588235294117645,
+    "STL": 1.0,
+    "BLK": 0.23529411764705882,
+    "3PM": 1.7647058823529411,
+    "FG%": 0.41071429,
+    "FT%": 0.86363636,
+    "TO": 0.35294117647058826,
+    "FGM": 2.7058823529411766,
+    "FGA": 6.588235294117647,
+    "FTM": 1.1176470588235294,
+    "FTA": 1.2941176470588236,
+    "GP": 17.0
    }
   },
   {
@@ -22071,111 +22077,6 @@
    "link": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
    "published": "Mon, 07 Dec 2026 7:18:00 PM PST",
    "summary": "Barnes collected 54 points (23-38 FG, 1-3 3Pt, 7-10 FT), seven rebounds, seven assists and one block in 39 minutes during Monday's 117-111 win over Charlotte.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Back from 9-game absence, Curry, 'a national treasure,' scores 47 in Warriors' win",
-   "link": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
-   "published": "Tue, 8 Dec 2026 01:34:35 EST",
-   "summary": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center."
-  },
-  {
-   "source": "ESPN",
-   "title": "Barnes carries Raptors with 54 in win, tying franchise mark",
-   "link": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win",
-   "published": "Tue, 8 Dec 2026 01:34:35 EST",
-   "summary": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Buss family set to sell remaining Lakers stake, with Kushner as governor",
-   "link": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger",
-   "published": "Tue, 8 Dec 2026 01:34:35 EST",
-   "summary": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN, with Kushner becoming the team's new governor and controlling owner after the NBA formalizes the transaction."
-  },
-  {
-   "source": "ESPN",
-   "title": "After postgame hug with Poole, Draymond admits 'I was the immature one'",
-   "link": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one",
-   "published": "Tue, 8 Dec 2026 01:34:35 EST",
-   "summary": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole during a 2022 practice."
-  },
-  {
-   "source": "ESPN",
-   "title": "Porter's claims league knew about gambling addiction 'not accurate,' league says",
-   "link": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling",
-   "published": "Tue, 8 Dec 2026 01:34:35 EST",
-   "summary": "The NBA disputes Jontay Porter's claims that it knew about his gambling addiction before he participated in a prop-fixing scheme, with a league spokesperson telling ESPN that Porter \"violated the NBA's most fundamental integrity rule.\""
-  },
-  {
-   "source": "ESPN",
-   "title": "Knicks' Dolan gives Trump championship ring; staffers still waiting",
-   "link": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
-   "published": "Tue, 8 Dec 2026 01:34:35 EST",
-   "summary": "Knicks owner James Dolan presented President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit."
-  },
-  {
-   "source": "ESPN",
-   "title": "Michael Jordan gifts $20 million to NBA Players Legacy Fund",
-   "link": "https://www.espn.com/nba/story/_/id/50713664/michael-jordan-gifts-20-million-nba-players-legacy-fund",
-   "published": "Tue, 8 Dec 2026 01:34:35 EST",
-   "summary": "Retired NBA legend Michael Jordan has gifted $20 million to the NBA Players Legacy Fund, the NBA and the National Basketball Players Association announced Monday."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83c\udfc0 New 2027 mock draft: Predicting all 60 picks",
-   "link": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
-   "published": "Tue, 8 Dec 2026 01:34:35 EST",
-   "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?"
-  },
-  {
-   "source": "ESPN",
-   "title": "What the Lakers need from their now-unquestioned No. 2: Austin Reaves",
-   "link": "https://www.espn.com/nba/story/_/id/50453060/los-angeles-lakers-austin-reaves-luka-doncic-nba",
-   "published": "Mon, 7 Dec 2026 09:23:52 EST",
-   "summary": "With Luka Doncic on a historic pace and LeBron James gone, the Lakers and Reaves both know Reaves' role must expand for the team to have a chance to contend."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA buzz: Latest news, updates and intel for the season",
-   "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-   "published": "Mon, 7 Dec 2026 11:05:51 EST",
-   "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA Cup: Quarterfinal takeaways, updates and more",
-   "link": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-   "published": "Sun, 6 Dec 2026 13:30:25 EST",
-   "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals."
-  },
-  {
-   "source": "ESPN",
-   "title": "Five NBA blockbusters that shouldn't wait for February",
-   "link": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
-   "published": "Mon, 7 Dec 2026 05:29:43 EST",
-   "summary": "NBA trade season is fast approaching. Let's examine five major moves that shouldn't wait until February's deadline."
-  },
-  {
-   "source": "ESPN",
-   "title": "Grading the Murray-Green trade: Why the Pelicans get a C",
-   "link": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
-   "published": "Mon, 7 Dec 2026 05:29:43 EST",
-   "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Jalen Green to New Orleans and Dejounte Murray to Phoenix."
-  },
-  {
-   "source": "ESPN",
-   "title": "Risers and fallers: Ride the Hyland, Sheppard wave; Move on from Giddey?",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50714893/fantasy-basketball-risers-fallers-keep-cut-add-today",
-   "published": "Mon, 7 Dec 2026 13:10:36 EST",
-   "summary": "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react."
-  },
-  {
-   "source": "ESPN",
-   "title": "Adds and bets to make: Get Hyland and da Silva into lineups",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today",
-   "published": "Mon, 7 Dec 2026 13:10:36 EST",
-   "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make."
   }
  ],
  "games": {
@@ -22597,6 +22498,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-08T09:13:27.550000",
+   "team": "Real Men Eat Ass(ouad)",
+   "action": "FA ADDED",
+   "player": "Kris Murray"
+  },
+  {
+   "date": "2026-12-08T09:13:27.550000",
+   "team": "Real Men Eat Ass(ouad)",
+   "action": "DROPPED",
+   "player": "Sam Merrill"
+  },
   {
    "date": "2026-12-08T03:02:30.680000",
    "team": "Khadracadabra",
@@ -26184,18 +26097,6 @@
    "team": "Crackheads",
    "action": "DROPPED",
    "player": "Jaylon Tyson"
-  },
-  {
-   "date": "2026-10-25T01:44:19.890000",
-   "team": "Crackheads",
-   "action": "FA ADDED",
-   "player": "Jaylen Wells"
-  },
-  {
-   "date": "2026-10-25T01:31:43.222000",
-   "team": "Crackheads",
-   "action": "DROPPED",
-   "player": "Devin Vassell"
   }
  ],
  "pct_hist": {},
