@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:40:27.687638Z",
+ "updated": "2026-12-09T05:50:31.355206Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -14766,7 +14766,7 @@
     "3PM": 2.0,
     "FG%": 0.44444444,
     "FT%": 1.0,
-    "TO": 2.0,
+    "TO": 1.0,
     "FGM": 4.0,
     "FGA": 9.0,
     "FTM": 1.0,
@@ -14798,7 +14798,7 @@
     "3PM": 0.6666666666666666,
     "FG%": 0.42857143,
     "FT%": 0.81818182,
-    "TO": 2.0,
+    "TO": 1.8333333333333333,
     "FGM": 2.5,
     "FGA": 5.833333333333333,
     "FTM": 1.5,
@@ -17933,7 +17933,7 @@
    "pct": null,
    "avg": {
     "PTS": 6.375,
-    "REB": 2.5,
+    "REB": 2.625,
     "AST": 2.375,
     "STL": 0.875,
     "BLK": 0.125,
@@ -17950,7 +17950,7 @@
    "proj": {},
    "season": {
     "PTS": 8.058823529411764,
-    "REB": 2.823529411764706,
+    "REB": 2.8823529411764706,
     "AST": 4.0588235294117645,
     "STL": 0.5294117647058824,
     "BLK": 0.11764705882352941,
@@ -22081,6 +22081,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Cedric Coward: Nears double-double in defeat",
+   "link": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
+   "published": "Tue, 08 Dec 2026 9:40:00 PM PST",
+   "summary": "Coward contributed 17 points (7-17 FG, 3-10 3Pt), eight rebounds, four assists, one steal and one block across 34 minutes in Tuesday's 109-91 loss to the Spurs.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Victor Wembanyama: Drops 35 points in win",
    "link": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
    "published": "Tue, 08 Dec 2026 9:30:00 PM PST",
@@ -22106,13 +22113,6 @@
    "link": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
    "published": "Tue, 08 Dec 2026 6:49:00 PM PST",
    "summary": "Okongwu contributed 19 points (7-15 FG, 5-12 3Pt), 14 rebounds and eight assists across 37 minutes in Tuesday's 111-97 loss to the Celtics.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jayson Tatum: Posts 33-point double-double in victory",
-   "link": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
-   "published": "Tue, 08 Dec 2026 6:39:00 PM PST",
-   "summary": "Tatum tallied 33 points (10-17 FG, 7-11 3Pt, 6-7 FT), 10 rebounds, three assists and two steals across 37 minutes in Tuesday's 111-97 win over the Hawks.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26260,6 +26260,6 @@
   "picked_total": 900.0,
   "direct_total": 900.0,
   "direct_teams": 10,
-  "run_seconds": 4.9
+  "run_seconds": 7.3
  }
 }
