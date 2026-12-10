@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:50:23.937398Z",
+ "updated": "2026-12-10T08:00:34.214464Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -2427,7 +2427,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "CLE",
     "avg": {
@@ -2486,7 +2486,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "DAL",
     "avg": {
@@ -2836,7 +2836,7 @@
      "SF",
      "PF"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "BOS",
     "avg": {
@@ -2894,7 +2894,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "BE",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "SAC",
     "avg": {
@@ -2953,7 +2953,7 @@
      "PG",
      "SG"
     ],
-    "slot": "SG",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "GSW",
     "avg": {
@@ -3071,7 +3071,7 @@
      "PG",
      "SG"
     ],
-    "slot": "G",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "IND",
     "avg": {
@@ -3248,7 +3248,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "LAL",
     "avg": {
@@ -3307,7 +3307,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "PF",
     "injury": "ACTIVE",
     "team": "BKN",
     "avg": {
@@ -3424,7 +3424,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "TOR",
     "avg": {
@@ -3483,7 +3483,7 @@
      "PF",
      "C"
     ],
-    "slot": "BE",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "CHA",
     "avg": {
@@ -3541,7 +3541,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "DET",
     "avg": {
@@ -3600,7 +3600,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "DEN",
     "avg": {
@@ -3658,7 +3658,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "BE",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "DEN",
     "avg": {
@@ -3716,7 +3716,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "ORL",
     "avg": {
@@ -3774,7 +3774,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "C",
     "injury": "ACTIVE",
     "team": "DEN",
     "avg": {
@@ -4010,7 +4010,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "POR",
     "avg": {
@@ -4130,7 +4130,7 @@
      "PF",
      "C"
     ],
-    "slot": "BE",
+    "slot": "C",
     "injury": "ACTIVE",
     "team": "SAC",
     "avg": {
@@ -4193,20 +4193,20 @@
     "injury": "OUT",
     "team": "TOR",
     "avg": {
-     "PTS": 19.5,
-     "REB": 7.5,
-     "AST": 1.5,
-     "STL": 3.5,
-     "BLK": 0.5,
-     "3PM": 2.0,
-     "FG%": 0.32432432,
-     "FT%": 1.0,
-     "TO": 2.0,
-     "FGM": 6.0,
-     "FGA": 18.5,
-     "FTM": 5.5,
-     "FTA": 5.5,
-     "_src": "2027_total"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.35,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 25.071428571428573,
@@ -4252,7 +4252,7 @@
     "injury": "OUT",
     "team": "CHA",
     "avg": {
-     "PTS": 3.0,
+     "PTS": 0.0,
      "REB": 0.0,
      "AST": 0.0,
      "STL": 0.0,
@@ -4260,12 +4260,12 @@
      "3PM": 0.0,
      "FG%": 0.0,
      "FT%": 1.0,
-     "TO": 2.0,
+     "TO": 0.0,
      "FGM": 0.0,
-     "FGA": 1.0,
-     "FTM": 3.0,
-     "FTA": 3.0,
-     "_src": "2027_total"
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.756410256410255,
@@ -4364,7 +4364,7 @@
     "elig": [
      "SG"
     ],
-    "slot": "BE",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "PHL",
     "avg": {
@@ -4423,7 +4423,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "DET",
     "avg": {
@@ -4482,7 +4482,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "UTA",
     "avg": {
@@ -4545,20 +4545,20 @@
     "injury": "OUT",
     "team": "SAC",
     "avg": {
-     "PTS": 18.5,
-     "REB": 4.5,
-     "AST": 2.6666666666666665,
-     "STL": 1.1666666666666667,
-     "BLK": 0.6666666666666666,
-     "3PM": 2.8333333333333335,
-     "FG%": 0.50617284,
-     "FT%": 0.8,
-     "TO": 2.0,
-     "FGM": 6.833333333333333,
-     "FGA": 13.5,
-     "FTM": 2.0,
-     "FTA": 2.5,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.47058824,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 20.508196721311474,
@@ -4599,7 +4599,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "DAL",
     "avg": {
@@ -4656,7 +4656,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "BKN",
     "avg": {
@@ -4714,7 +4714,7 @@
     "elig": [
      "PF"
     ],
-    "slot": "BE",
+    "slot": "PF",
     "injury": "ACTIVE",
     "team": "IND",
     "avg": {
@@ -4773,7 +4773,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "ORL",
     "avg": {
@@ -4832,7 +4832,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "NOP",
     "avg": {
@@ -4890,7 +4890,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "MIN",
     "avg": {
@@ -4950,7 +4950,7 @@
     "elig": [
      "C"
     ],
-    "slot": "C",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
@@ -5068,7 +5068,7 @@
      "PG",
      "SG"
     ],
-    "slot": "PG",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "ATL",
     "avg": {
@@ -5131,20 +5131,20 @@
     "injury": "OUT",
     "team": "UTA",
     "avg": {
-     "PTS": 18.0,
-     "REB": 6.75,
-     "AST": 2.0,
-     "STL": 0.625,
-     "BLK": 0.625,
-     "3PM": 3.625,
-     "FG%": 0.38938053,
-     "FT%": 0.84375,
-     "TO": 1.5,
-     "FGM": 5.5,
-     "FGA": 14.125,
-     "FTM": 3.375,
-     "FTA": 4.0,
-     "_src": "2027_total"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.4,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 23.838709677419356,
@@ -5185,7 +5185,7 @@
     "elig": [
      "C"
     ],
-    "slot": "UT",
+    "slot": "C",
     "injury": "ACTIVE",
     "team": "POR",
     "avg": {
@@ -5244,7 +5244,7 @@
      "SG",
      "SF"
     ],
-    "slot": "SF",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "NOP",
     "avg": {
@@ -5303,7 +5303,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "NOP",
     "avg": {
@@ -5362,7 +5362,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "CHA",
     "avg": {
@@ -5420,7 +5420,7 @@
     "elig": [
      "SF"
     ],
-    "slot": "F",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "WAS",
     "avg": {
@@ -5479,7 +5479,7 @@
      "SG",
      "SF"
     ],
-    "slot": "SG",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "MEM",
     "avg": {
@@ -5597,7 +5597,7 @@
      "PG",
      "SG"
     ],
-    "slot": "G",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "OKC",
     "avg": {
@@ -5655,7 +5655,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "UTA",
     "avg": {
@@ -5773,7 +5773,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "ORL",
     "avg": {
@@ -5833,7 +5833,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "PG",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "OKC",
     "avg": {
@@ -5950,7 +5950,7 @@
      "PG",
      "SG"
     ],
-    "slot": "SG",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "CLE",
     "avg": {
@@ -6013,20 +6013,20 @@
     "injury": "OUT",
     "team": "ORL",
     "avg": {
-     "PTS": 24.5,
-     "REB": 6.5,
-     "AST": 7.5,
-     "STL": 1.0,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
      "BLK": 0.0,
-     "3PM": 1.5,
-     "FG%": 0.69565217,
-     "FT%": 0.7,
-     "TO": 4.0,
-     "FGM": 8.0,
-     "FGA": 11.5,
-     "FTM": 7.0,
-     "FTA": 10.0,
-     "_src": "2027_total"
+     "3PM": 0.0,
+     "FG%": 0.54545455,
+     "FT%": 0.5,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 23.4,
@@ -6068,7 +6068,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
@@ -6127,7 +6127,7 @@
      "SF",
      "PF"
     ],
-    "slot": "UT",
+    "slot": "PF",
     "injury": "DAY_TO_DAY",
     "team": "NYK",
     "avg": {
@@ -6186,7 +6186,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "NYK",
     "avg": {
@@ -6249,20 +6249,20 @@
     "injury": "OUT",
     "team": "ATL",
     "avg": {
-     "PTS": 20.333333333333332,
-     "REB": 3.0,
-     "AST": 3.6666666666666665,
-     "STL": 1.3333333333333333,
-     "BLK": 0.6666666666666666,
-     "3PM": 2.0,
-     "FG%": 0.53658537,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.5,
      "FT%": 1.0,
-     "TO": 1.0,
-     "FGM": 7.333333333333333,
-     "FGA": 13.666666666666666,
-     "FTM": 3.6666666666666665,
-     "FTA": 3.6666666666666665,
-     "_src": "2027_last_30"
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.10958904109589,
@@ -6304,7 +6304,7 @@
      "PF",
      "C"
     ],
-    "slot": "PF",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "HOU",
     "avg": {
@@ -6363,7 +6363,7 @@
      "SF",
      "PF"
     ],
-    "slot": "F",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "UTA",
     "avg": {
@@ -6421,7 +6421,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "G",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "NYK",
     "avg": {
@@ -6538,7 +6538,7 @@
      "SG",
      "SF"
     ],
-    "slot": "SF",
+    "slot": "UT",
     "injury": "DAY_TO_DAY",
     "team": "MIA",
     "avg": {
@@ -6596,7 +6596,7 @@
     "elig": [
      "SG"
     ],
-    "slot": "BE",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "DET",
     "avg": {
@@ -6654,7 +6654,7 @@
     "elig": [
      "C"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "MEM",
     "avg": {
@@ -6714,7 +6714,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "DAL",
     "avg": {
@@ -6773,7 +6773,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "CHA",
     "avg": {
@@ -6836,20 +6836,20 @@
     "injury": "OUT",
     "team": "UTA",
     "avg": {
-     "PTS": 16.25,
-     "REB": 5.0,
-     "AST": 2.0,
-     "STL": 0.25,
-     "BLK": 1.25,
-     "3PM": 1.25,
-     "FG%": 0.5,
-     "FT%": 0.76190476,
-     "TO": 3.0,
-     "FGM": 5.5,
-     "FGA": 11.0,
-     "FTM": 4.0,
-     "FTA": 5.25,
-     "_src": "2027_total"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.4,
+     "FT%": 0.66666667,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 21.88095238095238,
@@ -6891,7 +6891,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "PF",
     "injury": "ACTIVE",
     "team": "LAC",
     "avg": {
@@ -6950,7 +6950,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "PHO",
     "avg": {
@@ -7009,7 +7009,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "UTA",
     "avg": {
@@ -7068,24 +7068,24 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "F",
     "injury": "OUT",
     "team": "TOR",
     "avg": {
-     "PTS": 19.6,
-     "REB": 7.0,
-     "AST": 5.0,
-     "STL": 0.4,
-     "BLK": 0.6,
-     "3PM": 1.4,
-     "FG%": 0.47058824,
-     "FT%": 0.52380952,
-     "TO": 2.2,
-     "FGM": 8.0,
-     "FGA": 17.0,
-     "FTM": 2.2,
-     "FTA": 4.2,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.52941176,
+     "FT%": 0.33333333,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.742424242424242,
@@ -7127,7 +7127,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "WAS",
     "avg": {
@@ -7186,7 +7186,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "IND",
     "avg": {
@@ -7244,7 +7244,7 @@
     "elig": [
      "PF"
     ],
-    "slot": "PF",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "ATL",
     "avg": {
@@ -7419,7 +7419,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "C",
     "injury": "ACTIVE",
     "team": "MIL",
     "avg": {
@@ -7478,7 +7478,7 @@
      "SG",
      "SF"
     ],
-    "slot": "SF",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "ATL",
     "avg": {
@@ -7537,7 +7537,7 @@
      "PG",
      "SG"
     ],
-    "slot": "PG",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "MIL",
     "avg": {
@@ -7597,7 +7597,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "G",
+    "slot": "UT",
     "injury": "OUT",
     "team": "LAL",
     "avg": {
@@ -7773,7 +7773,7 @@
      "SF",
      "PF"
     ],
-    "slot": "UT",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "POR",
     "avg": {
@@ -7835,20 +7835,20 @@
     "injury": "OUT",
     "team": "DET",
     "avg": {
-     "PTS": 13.0,
-     "REB": 7.5,
-     "AST": 2.0,
-     "STL": 1.0,
-     "BLK": 1.0,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
      "3PM": 0.0,
-     "FG%": 0.58823529,
-     "FT%": 0.85714286,
-     "TO": 1.0,
-     "FGM": 5.0,
-     "FGA": 8.5,
-     "FTM": 3.0,
-     "FTA": 3.5,
-     "_src": "2027_total"
+     "FG%": 0.5,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 20.26086956521739,
@@ -7948,7 +7948,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "PF",
     "injury": "ACTIVE",
     "team": "ORL",
     "avg": {
@@ -8011,20 +8011,20 @@
     "injury": "ACTIVE",
     "team": "CHI",
     "avg": {
-     "PTS": 23.4,
-     "REB": 3.4,
-     "AST": 3.6,
-     "STL": 1.0,
-     "BLK": 0.4,
-     "3PM": 2.6,
-     "FG%": 0.5,
-     "FT%": 0.66666667,
-     "TO": 2.4,
-     "FGM": 9.0,
-     "FGA": 18.0,
-     "FTM": 2.8,
-     "FTA": 4.2,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.38888889,
+     "FT%": 0.5,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 24.028985507246375,
@@ -8066,7 +8066,7 @@
      "PG",
      "SG"
     ],
-    "slot": "PG",
+    "slot": "BE",
     "injury": "DAY_TO_DAY",
     "team": "SAS",
     "avg": {
@@ -8125,7 +8125,7 @@
      "SF",
      "PF"
     ],
-    "slot": "SF",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "MIN",
     "avg": {
@@ -8183,7 +8183,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "UT",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "MIA",
     "avg": {
@@ -8360,7 +8360,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "OKC",
     "avg": {
@@ -8418,7 +8418,7 @@
     "elig": [
      "PF"
     ],
-    "slot": "PF",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "MEM",
     "avg": {
@@ -8483,20 +8483,20 @@
     "injury": "OUT",
     "team": "MIN",
     "avg": {
-     "PTS": 33.25,
-     "REB": 4.75,
-     "AST": 3.5,
-     "STL": 2.0,
-     "BLK": 0.75,
-     "3PM": 4.5,
-     "FG%": 0.48076923,
-     "FT%": 0.75,
-     "TO": 3.5,
-     "FGM": 12.5,
-     "FGA": 26.0,
-     "FTM": 3.75,
-     "FTA": 5.0,
-     "_src": "2027_total"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.55882353,
+     "FT%": 0.66666667,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 30.313725490196077,
@@ -8894,20 +8894,20 @@
     "injury": "OUT",
     "team": "MEM",
     "avg": {
-     "PTS": 17.857142857142858,
-     "REB": 8.142857142857142,
-     "AST": 5.428571428571429,
-     "STL": 1.4285714285714286,
-     "BLK": 0.8571428571428571,
-     "3PM": 1.5714285714285714,
-     "FG%": 0.52873563,
-     "FT%": 0.81481481,
-     "TO": 3.0,
-     "FGM": 6.571428571428571,
-     "FGA": 12.428571428571429,
-     "FTM": 3.142857142857143,
-     "FTA": 3.857142857142857,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 1.0,
+     "FT%": 1.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 18.51388888888889,
@@ -9366,20 +9366,20 @@
     "injury": "OUT",
     "team": "CLE",
     "avg": {
-     "PTS": 9.5,
-     "REB": 3.5,
-     "AST": 3.0,
-     "STL": 1.0,
-     "BLK": 1.0,
-     "3PM": 1.0,
-     "FG%": 0.53846154,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.5,
      "FT%": 0.5,
-     "TO": 2.0,
-     "FGM": 3.5,
-     "FGA": 6.5,
-     "FTM": 1.5,
-     "FTA": 3.0,
-     "_src": "2027_last_30"
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 18.924242424242426,
@@ -9420,7 +9420,7 @@
     "elig": [
      "C"
     ],
-    "slot": "C",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "LAL",
     "avg": {
@@ -9595,7 +9595,7 @@
      "SG",
      "SF"
     ],
-    "slot": "G",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "MIL",
     "avg": {
@@ -9712,7 +9712,7 @@
     "elig": [
      "C"
     ],
-    "slot": "UT",
+    "slot": "C",
     "injury": "ACTIVE",
     "team": "CLE",
     "avg": {
@@ -9770,7 +9770,7 @@
      "SG",
      "SF"
     ],
-    "slot": "SG",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "TOR",
     "avg": {
@@ -9828,7 +9828,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "MIN",
     "avg": {
@@ -9944,7 +9944,7 @@
      "PG",
      "SG"
     ],
-    "slot": "PG",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "MIN",
     "avg": {
@@ -10003,24 +10003,24 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "PHO",
     "avg": {
-     "PTS": 8.5,
-     "REB": 2.5,
-     "AST": 2.5,
-     "STL": 0.5,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
      "BLK": 0.0,
-     "3PM": 1.5,
-     "FG%": 0.4375,
+     "3PM": 0.0,
+     "FG%": 0.33333333,
      "FT%": 0.0,
-     "TO": 1.5,
-     "FGM": 3.5,
-     "FGA": 8.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
      "FTM": 0.0,
-     "FTA": 0.5,
-     "_src": "2027_last_30"
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.529411764705884,
@@ -10062,7 +10062,7 @@
      "SF",
      "PF"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "DAL",
     "avg": {
@@ -10182,7 +10182,7 @@
      "PF",
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "MIA",
     "avg": {
@@ -10241,7 +10241,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
@@ -10421,20 +10421,20 @@
     "injury": "OUT",
     "team": "CHI",
     "avg": {
-     "PTS": 15.0,
-     "REB": 5.0,
+     "PTS": 0.0,
+     "REB": 0.0,
      "AST": 0.0,
-     "STL": 1.0,
+     "STL": 0.0,
      "BLK": 0.0,
-     "3PM": 2.0,
+     "3PM": 0.0,
      "FG%": 0.71428571,
      "FT%": 1.0,
-     "TO": 2.0,
-     "FGM": 5.0,
-     "FGA": 7.0,
-     "FTM": 3.0,
-     "FTA": 3.0,
-     "_src": "2027_last_30"
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 17.91549295774648,
@@ -10597,20 +10597,20 @@
     "injury": "OUT",
     "team": "DET",
     "avg": {
-     "PTS": 26.166666666666668,
-     "REB": 4.5,
-     "AST": 9.333333333333334,
-     "STL": 0.8333333333333334,
-     "BLK": 0.6666666666666666,
-     "3PM": 1.6666666666666667,
-     "FG%": 0.47008547,
-     "FT%": 0.88095238,
-     "TO": 2.3333333333333335,
-     "FGM": 9.166666666666666,
-     "FGA": 19.5,
-     "FTM": 6.166666666666667,
-     "FTA": 7.0,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.22222222,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 24.6231884057971,
@@ -10715,20 +10715,20 @@
     "injury": "OUT",
     "team": "OKC",
     "avg": {
-     "PTS": 12.0,
-     "REB": 9.333333333333334,
-     "AST": 1.3333333333333333,
-     "STL": 0.6666666666666666,
-     "BLK": 3.0,
-     "3PM": 0.6666666666666666,
-     "FG%": 0.40740741,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.3,
      "FT%": 1.0,
-     "TO": 1.6666666666666667,
-     "FGM": 3.6666666666666665,
-     "FGA": 9.0,
-     "FTM": 4.0,
-     "FTA": 4.0,
-     "_src": "2027_total"
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 16.50769230769231,
@@ -10829,7 +10829,7 @@
      "PG",
      "SG"
     ],
-    "slot": "G",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "MEM",
     "avg": {
@@ -10872,7 +10872,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "OKC",
     "avg": {
@@ -10915,7 +10915,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "UT",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "TOR",
     "avg": {
@@ -11269,30 +11269,6 @@
    "team": "Khadracadabra",
    "action": "FA ADDED",
    "player": "Jaxson Hayes"
-  },
-  {
-   "date": "2026-12-05T14:49:17.405000",
-   "team": "Real Men Eat Ass(ouad)",
-   "action": "DROPPED",
-   "player": "Zaccharie Risacher"
-  },
-  {
-   "date": "2026-12-05T14:49:17.405000",
-   "team": "Real Men Eat Ass(ouad)",
-   "action": "FA ADDED",
-   "player": "Daniss Jenkins"
-  },
-  {
-   "date": "2026-12-05T12:52:04.090000",
-   "team": "Akumpo",
-   "action": "FA ADDED",
-   "player": "Zach Edey"
-  },
-  {
-   "date": "2026-12-05T12:52:04.090000",
-   "team": "Akumpo",
-   "action": "DROPPED",
-   "player": "Dominick Barlow"
   }
  ],
  "schedule": {
@@ -12057,20 +12033,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 13.666666666666666,
-    "REB": 4.666666666666667,
-    "AST": 3.3333333333333335,
-    "STL": 1.0,
-    "BLK": 0.6666666666666666,
-    "3PM": 1.0,
-    "FG%": 0.38461538,
-    "FT%": 0.8,
-    "TO": 1.3333333333333333,
-    "FGM": 5.0,
-    "FGA": 13.0,
-    "FTM": 2.6666666666666665,
-    "FTA": 3.3333333333333335,
-    "_src": "2027_total"
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 0.375,
+    "FT%": 1.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 20.6,
@@ -14835,20 +14811,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 12.0,
-    "REB": 1.1666666666666667,
-    "AST": 1.3333333333333333,
-    "STL": 0.6666666666666666,
-    "BLK": 0.6666666666666666,
-    "3PM": 2.0,
-    "FG%": 0.56818182,
-    "FT%": 0.90909091,
-    "TO": 0.8333333333333334,
-    "FGM": 4.166666666666667,
-    "FGA": 7.333333333333333,
-    "FTM": 1.6666666666666667,
-    "FTA": 1.8333333333333333,
-    "_src": "2027_last_30"
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 0.5,
+    "FT%": 0.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 17.61764705882353,
@@ -15171,20 +15147,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 6.333333333333333,
-    "REB": 2.3333333333333335,
-    "AST": 1.3333333333333333,
-    "STL": 2.3333333333333335,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 1.0,
-    "FG%": 0.4,
+    "3PM": 0.0,
+    "FG%": 0.5,
     "FT%": 0.0,
-    "TO": 1.0,
-    "FGM": 2.6666666666666665,
-    "FGA": 6.666666666666667,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
     "FTM": 0.0,
     "FTA": 0.0,
-    "_src": "2027_total"
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 8.384615384615385,
@@ -16611,20 +16587,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 12.75,
-    "REB": 0.75,
-    "AST": 3.0,
-    "STL": 0.5,
-    "BLK": 0.25,
-    "3PM": 0.75,
-    "FG%": 0.5,
-    "FT%": 0.72727273,
-    "TO": 1.0,
-    "FGM": 5.0,
-    "FGA": 10.0,
-    "FTM": 2.0,
-    "FTA": 2.75,
-    "_src": "2027_last_30"
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 0.33333333,
+    "FT%": 0.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 11.056338028169014,
@@ -16787,20 +16763,20 @@
    "injury": "ACTIVE",
    "pct": null,
    "avg": {
-    "PTS": 2.0,
+    "PTS": 0.0,
     "REB": 0.0,
     "AST": 0.0,
     "STL": 0.0,
     "BLK": 0.0,
     "3PM": 0.0,
     "FG%": 0.0,
-    "FT%": 1.0,
+    "FT%": 0.0,
     "TO": 0.0,
     "FGM": 0.0,
-    "FGA": 0.5,
-    "FTM": 2.0,
-    "FTA": 2.0,
-    "_src": "2027_last_30"
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 3.888888888888889,
@@ -18010,20 +17986,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 3.0,
-    "REB": 1.0,
-    "AST": 1.0,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
     "STL": 0.0,
-    "BLK": 0.5,
-    "3PM": 1.0,
-    "FG%": 0.28571429,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 0.25,
     "FT%": 0.0,
-    "TO": 1.0,
-    "FGM": 1.0,
-    "FGA": 3.5,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
     "FTM": 0.0,
-    "FTA": 1.0,
-    "_src": "2027_last_30"
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 6.91044776119403,
@@ -18592,20 +18568,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 5.25,
-    "REB": 2.0,
-    "AST": 1.0,
-    "STL": 0.75,
-    "BLK": 0.75,
-    "3PM": 1.0,
-    "FG%": 0.33333333,
-    "FT%": 0.71428571,
-    "TO": 0.25,
-    "FGM": 1.5,
-    "FGA": 4.5,
-    "FTM": 1.25,
-    "FTA": 1.75,
-    "_src": "2027_last_30"
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 1.0,
+    "FT%": 0.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 13.217391304347826,
@@ -19576,20 +19552,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 7.25,
-    "REB": 7.5,
-    "AST": 1.25,
-    "STL": 0.5,
-    "BLK": 0.5,
-    "3PM": 0.5,
-    "FG%": 0.6,
-    "FT%": 1.0,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 1.0,
+    "FT%": 0.0,
     "TO": 0.0,
-    "FGM": 3.0,
-    "FGA": 5.0,
-    "FTM": 0.75,
-    "FTA": 0.75,
-    "_src": "2027_total"
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {},
    "season": {
@@ -20787,20 +20763,20 @@
    "injury": "ACTIVE",
    "pct": null,
    "avg": {
-    "PTS": 4.2,
-    "REB": 1.2,
-    "AST": 0.2,
-    "STL": 0.2,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.6,
-    "FG%": 0.44444444,
+    "3PM": 0.0,
+    "FG%": 0.5,
     "FT%": 1.0,
-    "TO": 0.6,
-    "FGM": 1.6,
-    "FGA": 3.6,
-    "FTM": 0.4,
-    "FTA": 0.4,
-    "_src": "2027_last_30"
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {},
    "season": {
@@ -20930,20 +20906,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 2.7142857142857144,
-    "REB": 1.5714285714285714,
-    "AST": 1.1428571428571428,
-    "STL": 0.42857142857142855,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.42857142857142855,
-    "FG%": 0.3,
-    "FT%": 0.66666667,
-    "TO": 0.2857142857142857,
-    "FGM": 0.8571428571428571,
-    "FGA": 2.857142857142857,
-    "FTM": 0.5714285714285714,
-    "FTA": 0.8571428571428571,
-    "_src": "2027_total"
+    "3PM": 0.0,
+    "FG%": 0.4,
+    "FT%": 0.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 8.707692307692307,
@@ -20988,20 +20964,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 5.25,
-    "REB": 2.0,
-    "AST": 1.25,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
     "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.75,
-    "FG%": 0.5,
+    "3PM": 0.0,
+    "FG%": 0.0,
     "FT%": 0.0,
-    "TO": 1.0,
-    "FGM": 2.25,
-    "FGA": 4.5,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
     "FTM": 0.0,
     "FTA": 0.0,
-    "_src": "2027_total"
+    "_src": "2027_last_15"
    },
    "proj": {},
    "season": {
@@ -21075,20 +21051,20 @@
    "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
-    "PTS": 1.5,
+    "PTS": 0.0,
     "REB": 0.0,
     "AST": 0.0,
     "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.5,
-    "FG%": 0.33333333,
+    "3PM": 0.0,
+    "FG%": 0.0,
     "FT%": 0.0,
     "TO": 0.0,
-    "FGM": 0.5,
-    "FGA": 1.5,
+    "FGM": 0.0,
+    "FGA": 0.0,
     "FTM": 0.0,
     "FTA": 0.0,
-    "_src": "2027_last_30"
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 5.208333333333333,
@@ -26139,7 +26115,7 @@
  "history_missing": [],
  "debug": {
   "matchup_period": 8,
-  "scoring_period": 51,
+  "scoring_period": 52,
   "variants": {
    "default": 1453.0,
    "sp": 1453.0,
@@ -26149,6 +26125,6 @@
   "picked_total": 1453.0,
   "direct_total": 1453.0,
   "direct_teams": 10,
-  "run_seconds": 3.7
+  "run_seconds": 3.4
  }
 }
