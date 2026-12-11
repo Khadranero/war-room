@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:20:23.316262Z",
+ "updated": "2026-12-11T19:30:29.537846Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -17616,64 +17616,6 @@
    }
   },
   {
-   "name": "Jordan Walsh",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "BOS",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 9.5,
-    "REB": 3.25,
-    "AST": 0.0,
-    "STL": 0.75,
-    "BLK": 0.5,
-    "3PM": 1.25,
-    "FG%": 0.72727273,
-    "FT%": 0.5,
-    "TO": 0.0,
-    "FGM": 4.0,
-    "FGA": 5.5,
-    "FTM": 0.25,
-    "FTA": 0.5,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 6.352112676056338,
-    "REB": 4.802816901408451,
-    "AST": 1.0,
-    "STL": 0.9014084507042254,
-    "BLK": 0.6056338028169014,
-    "3PM": 0.8591549295774648,
-    "FG%": 0.502,
-    "FT%": 0.765,
-    "TO": 0.6056338028169014,
-    "FGM": 2.3661971830985915,
-    "FGA": 4.704225352112676,
-    "FTM": 0.7605633802816901,
-    "FTA": 1.0,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 5.090909090909091,
-    "REB": 2.8636363636363638,
-    "AST": 0.4090909090909091,
-    "STL": 0.6818181818181818,
-    "BLK": 0.13636363636363635,
-    "3PM": 0.7727272727272727,
-    "FG%": 0.46808511,
-    "FT%": 0.7,
-    "TO": 0.36363636363636365,
-    "FGM": 2.0,
-    "FGA": 4.2727272727272725,
-    "FTM": 0.3181818181818182,
-    "FTA": 0.45454545454545453,
-    "GP": 22.0
-   }
-  },
-  {
    "name": "Max Christie",
    "pos": "SG",
    "elig": [
@@ -17729,6 +17671,64 @@
     "FTM": 0.6,
     "FTA": 0.6,
     "GP": 20.0
+   }
+  },
+  {
+   "name": "Jordan Walsh",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "BOS",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 9.5,
+    "REB": 3.25,
+    "AST": 0.0,
+    "STL": 0.75,
+    "BLK": 0.5,
+    "3PM": 1.25,
+    "FG%": 0.72727273,
+    "FT%": 0.5,
+    "TO": 0.0,
+    "FGM": 4.0,
+    "FGA": 5.5,
+    "FTM": 0.25,
+    "FTA": 0.5,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 6.352112676056338,
+    "REB": 4.802816901408451,
+    "AST": 1.0,
+    "STL": 0.9014084507042254,
+    "BLK": 0.6056338028169014,
+    "3PM": 0.8591549295774648,
+    "FG%": 0.502,
+    "FT%": 0.765,
+    "TO": 0.6056338028169014,
+    "FGM": 2.3661971830985915,
+    "FGA": 4.704225352112676,
+    "FTM": 0.7605633802816901,
+    "FTA": 1.0,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 5.090909090909091,
+    "REB": 2.8636363636363638,
+    "AST": 0.4090909090909091,
+    "STL": 0.6818181818181818,
+    "BLK": 0.13636363636363635,
+    "3PM": 0.7727272727272727,
+    "FG%": 0.46808511,
+    "FT%": 0.7,
+    "TO": 0.36363636363636365,
+    "FGM": 2.0,
+    "FGA": 4.2727272727272725,
+    "FTM": 0.3181818181818182,
+    "FTA": 0.45454545454545453,
+    "GP": 22.0
    }
   },
   {
@@ -18213,64 +18213,6 @@
    }
   },
   {
-   "name": "Kasparas Jakucionis",
-   "pos": "PG",
-   "elig": [
-    "PG"
-   ],
-   "team": "MIL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 9.0,
-    "REB": 1.0,
-    "AST": 0.0,
-    "STL": 0.0,
-    "BLK": 0.0,
-    "3PM": 1.0,
-    "FG%": 0.25,
-    "FT%": 1.0,
-    "TO": 1.0,
-    "FGM": 1.0,
-    "FGA": 4.0,
-    "FTM": 6.0,
-    "FTA": 6.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 8.044117647058824,
-    "REB": 3.2941176470588234,
-    "AST": 3.2941176470588234,
-    "STL": 0.7941176470588235,
-    "BLK": 0.20588235294117646,
-    "3PM": 1.5147058823529411,
-    "FG%": 0.452,
-    "FT%": 0.868,
-    "TO": 1.2058823529411764,
-    "FGM": 2.573529411764706,
-    "FGA": 5.705882352941177,
-    "FTM": 1.3823529411764706,
-    "FTA": 1.6029411764705883,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 8.263157894736842,
-    "REB": 2.4210526315789473,
-    "AST": 3.1052631578947367,
-    "STL": 0.6842105263157895,
-    "BLK": 0.05263157894736842,
-    "3PM": 0.9473684210526315,
-    "FG%": 0.44144144,
-    "FT%": 0.85416667,
-    "TO": 1.5789473684210527,
-    "FGM": 2.5789473684210527,
-    "FGA": 5.842105263157895,
-    "FTM": 2.1578947368421053,
-    "FTA": 2.526315789473684,
-    "GP": 19.0
-   }
-  },
-  {
    "name": "Marcus Smart",
    "pos": "SG",
    "elig": [
@@ -18327,6 +18269,64 @@
     "FTM": 0.8888888888888888,
     "FTA": 1.1666666666666667,
     "GP": 18.0
+   }
+  },
+  {
+   "name": "Kasparas Jakucionis",
+   "pos": "PG",
+   "elig": [
+    "PG"
+   ],
+   "team": "MIL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 9.0,
+    "REB": 1.0,
+    "AST": 0.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 1.0,
+    "FG%": 0.25,
+    "FT%": 1.0,
+    "TO": 1.0,
+    "FGM": 1.0,
+    "FGA": 4.0,
+    "FTM": 6.0,
+    "FTA": 6.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 8.044117647058824,
+    "REB": 3.2941176470588234,
+    "AST": 3.2941176470588234,
+    "STL": 0.7941176470588235,
+    "BLK": 0.20588235294117646,
+    "3PM": 1.5147058823529411,
+    "FG%": 0.452,
+    "FT%": 0.868,
+    "TO": 1.2058823529411764,
+    "FGM": 2.573529411764706,
+    "FGA": 5.705882352941177,
+    "FTM": 1.3823529411764706,
+    "FTA": 1.6029411764705883,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 8.263157894736842,
+    "REB": 2.4210526315789473,
+    "AST": 3.1052631578947367,
+    "STL": 0.6842105263157895,
+    "BLK": 0.05263157894736842,
+    "3PM": 0.9473684210526315,
+    "FG%": 0.44144144,
+    "FT%": 0.85416667,
+    "TO": 1.5789473684210527,
+    "FGM": 2.5789473684210527,
+    "FGA": 5.842105263157895,
+    "FTM": 2.1578947368421053,
+    "FTA": 2.526315789473684,
+    "GP": 19.0
    }
   },
   {
@@ -20684,49 +20684,6 @@
    }
   },
   {
-   "name": "Jay Huff",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "IND",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 10.75,
-    "REB": 3.0,
-    "AST": 0.5,
-    "STL": 0.0,
-    "BLK": 0.0,
-    "3PM": 1.5,
-    "FG%": 0.65384615,
-    "FT%": 0.6,
-    "TO": 0.75,
-    "FGM": 4.25,
-    "FGA": 6.5,
-    "FTM": 0.75,
-    "FTA": 1.25,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 7.315789473684211,
-    "REB": 2.8421052631578947,
-    "AST": 0.6842105263157895,
-    "STL": 0.10526315789473684,
-    "BLK": 0.5263157894736842,
-    "3PM": 1.0,
-    "FG%": 0.54639175,
-    "FT%": 0.77777778,
-    "TO": 0.5789473684210527,
-    "FGM": 2.789473684210526,
-    "FGA": 5.105263157894737,
-    "FTM": 0.7368421052631579,
-    "FTA": 0.9473684210526315,
-    "GP": 19.0
-   }
-  },
-  {
    "name": "Jamison Battle",
    "pos": "SF",
    "elig": [
@@ -20767,6 +20724,49 @@
     "FTM": 0.6086956521739131,
     "FTA": 0.7391304347826086,
     "GP": 23.0
+   }
+  },
+  {
+   "name": "Jay Huff",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "IND",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 10.75,
+    "REB": 3.0,
+    "AST": 0.5,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 1.5,
+    "FG%": 0.65384615,
+    "FT%": 0.6,
+    "TO": 0.75,
+    "FGM": 4.25,
+    "FGA": 6.5,
+    "FTM": 0.75,
+    "FTA": 1.25,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 7.315789473684211,
+    "REB": 2.8421052631578947,
+    "AST": 0.6842105263157895,
+    "STL": 0.10526315789473684,
+    "BLK": 0.5263157894736842,
+    "3PM": 1.0,
+    "FG%": 0.54639175,
+    "FT%": 0.77777778,
+    "TO": 0.5789473684210527,
+    "FGM": 2.789473684210526,
+    "FGA": 5.105263157894737,
+    "FTM": 0.7368421052631579,
+    "FTA": 0.9473684210526315,
+    "GP": 19.0
    }
   },
   {
@@ -21812,6 +21812,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Franz Wagner: Struggles with turnovers in loss",
+   "link": "https://www.rotowire.com//basketball/player/franz-wagner-5370",
+   "published": "Fri, 11 Dec 2026 11:27:00 AM PST",
+   "summary": "Wagner racked up 21 points (8-20 FG, 0-6 3Pt, 5-5 FT), five rebounds, seven assists, one block and one steal in 38 minutes during Thursday's 106-101 loss to the Bulls.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Desmond Bane: Knocks down five triples in loss",
    "link": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
    "published": "Fri, 11 Dec 2026 11:17:00 AM PST",
@@ -21837,13 +21844,6 @@
    "link": "https://www.rotowire.com//basketball/player/christian-braun-5710",
    "published": "Fri, 11 Dec 2026 10:55:00 AM PST",
    "summary": "Braun closed with 10 points (4-10 FG, 1-6 3Pt, 1-2 FT), four rebounds, four assists and one steal over 30 minutes during Thursday's 142-117 loss to the Warriors.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Kyrie Irving: Shooting slump continues",
-   "link": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
-   "published": "Fri, 11 Dec 2026 10:26:00 AM PST",
-   "summary": "Irving notched 18 points (6-16 FG, 0-5 3Pt, 6-7 FT), four rebounds, six assists and one block over 35 minutes during Thursday's 129-95 victory over Portland.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -25954,6 +25954,6 @@
   "picked_total": 4352.0,
   "direct_total": 4352.0,
   "direct_teams": 10,
-  "run_seconds": 2.9
+  "run_seconds": 3.6
  }
 }
