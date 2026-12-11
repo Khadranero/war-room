@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:40:25.315479Z",
+ "updated": "2026-12-11T08:50:31.885458Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -9287,7 +9287,7 @@
      "PF",
      "C"
     ],
-    "slot": "IR",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "CLE",
     "avg": {
@@ -9928,7 +9928,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "PHO",
     "avg": {
@@ -9981,62 +9981,47 @@
     }
    },
    {
-    "name": "Naji Marshall",
-    "pos": "SF",
+    "name": "Dominick Barlow",
+    "pos": "PF",
     "elig": [
-     "SF",
-     "PF"
+     "PF",
+     "C"
     ],
-    "slot": "F",
+    "slot": "UT",
     "injury": "ACTIVE",
-    "team": "DAL",
+    "team": "PHL",
     "avg": {
-     "PTS": 7.2,
-     "REB": 2.0,
-     "AST": 1.6,
-     "STL": 1.8,
-     "BLK": 0.0,
-     "3PM": 0.6,
-     "FG%": 0.46875,
-     "FT%": 0.75,
+     "PTS": 11.4,
+     "REB": 7.0,
+     "AST": 0.8,
+     "STL": 1.2,
+     "BLK": 1.4,
+     "3PM": 0.0,
+     "FG%": 0.7,
+     "FT%": 0.5,
      "TO": 0.8,
-     "FGM": 3.0,
-     "FGA": 6.4,
-     "FTM": 0.6,
-     "FTA": 0.8,
+     "FGM": 5.6,
+     "FGA": 8.0,
+     "FTM": 0.2,
+     "FTA": 0.4,
      "_src": "2027_last_15"
     },
-    "proj": {
-     "PTS": 11.442857142857143,
-     "REB": 4.1,
-     "AST": 2.6,
-     "STL": 0.9,
-     "BLK": 0.1,
-     "3PM": 0.8,
-     "FG%": 0.502,
-     "FT%": 0.777,
-     "TO": 1.3,
-     "FGM": 4.314285714285714,
-     "FGA": 8.6,
-     "FTM": 2.0142857142857142,
-     "FTA": 2.6,
-     "_src": "2027_projected"
-    },
+    "proj": {},
     "season": {
-     "PTS": 9.95,
-     "REB": 2.45,
-     "AST": 3.2,
-     "STL": 1.6,
-     "BLK": 0.1,
-     "3PM": 0.9,
-     "FG%": 0.44186047,
-     "FT%": 0.725,
-     "TO": 1.5,
-     "FGM": 3.8,
-     "FGA": 8.6,
-     "FTM": 1.45,
-     "FTA": 2.0,
-     "GP": 20.0
+     "PTS": 10.714285714285714,
+     "REB": 5.857142857142857,
+     "AST": 0.7142857142857143,
+     "STL": 1.0,
+     "BLK": 1.2857142857142858,
+     "3PM": 0.14285714285714285,
+     "FG%": 0.69230769,
+     "FT%": 0.66666667,
+     "TO": 0.7142857142857143,
+     "FGM": 5.142857142857143,
+     "FGA": 7.428571428571429,
+     "FTM": 0.2857142857142857,
+     "FTA": 0.42857142857142855,
+     "GP": 7.0
     }
    }
   ],
@@ -10896,6 +10881,18 @@
   ]
  },
  "activity": [
+  {
+   "date": "2026-12-11T08:49:20.165000",
+   "team": "Pasta Warriors",
+   "action": "DROPPED",
+   "player": "Naji Marshall"
+  },
+  {
+   "date": "2026-12-11T08:49:20.165000",
+   "team": "Pasta Warriors",
+   "action": "FA ADDED",
+   "player": "Dominick Barlow"
+  },
   {
    "date": "2026-12-11T05:03:39.916000",
    "team": "Crackheads",
@@ -14605,47 +14602,62 @@
    }
   },
   {
-   "name": "Dominick Barlow",
-   "pos": "PF",
+   "name": "Naji Marshall",
+   "pos": "SF",
    "elig": [
-    "PF",
-    "C"
+    "SF",
+    "PF"
    ],
-   "team": "PHL",
+   "team": "DAL",
    "injury": "ACTIVE",
    "pct": null,
    "avg": {
-    "PTS": 11.4,
-    "REB": 7.0,
-    "AST": 0.8,
-    "STL": 1.2,
-    "BLK": 1.4,
-    "3PM": 0.0,
-    "FG%": 0.7,
-    "FT%": 0.5,
+    "PTS": 7.2,
+    "REB": 2.0,
+    "AST": 1.6,
+    "STL": 1.8,
+    "BLK": 0.0,
+    "3PM": 0.6,
+    "FG%": 0.46875,
+    "FT%": 0.75,
     "TO": 0.8,
-    "FGM": 5.6,
-    "FGA": 8.0,
-    "FTM": 0.2,
-    "FTA": 0.4,
+    "FGM": 3.0,
+    "FGA": 6.4,
+    "FTM": 0.6,
+    "FTA": 0.8,
     "_src": "2027_last_15"
    },
-   "proj": {},
+   "proj": {
+    "PTS": 11.442857142857143,
+    "REB": 4.1,
+    "AST": 2.6,
+    "STL": 0.9,
+    "BLK": 0.1,
+    "3PM": 0.8,
+    "FG%": 0.502,
+    "FT%": 0.777,
+    "TO": 1.3,
+    "FGM": 4.314285714285714,
+    "FGA": 8.6,
+    "FTM": 2.0142857142857142,
+    "FTA": 2.6,
+    "_src": "2027_projected"
+   },
    "season": {
-    "PTS": 10.714285714285714,
-    "REB": 5.857142857142857,
-    "AST": 0.7142857142857143,
-    "STL": 1.0,
-    "BLK": 1.2857142857142858,
-    "3PM": 0.14285714285714285,
-    "FG%": 0.69230769,
-    "FT%": 0.66666667,
-    "TO": 0.7142857142857143,
-    "FGM": 5.142857142857143,
-    "FGA": 7.428571428571429,
-    "FTM": 0.2857142857142857,
-    "FTA": 0.42857142857142855,
-    "GP": 7.0
+    "PTS": 9.95,
+    "REB": 2.45,
+    "AST": 3.2,
+    "STL": 1.6,
+    "BLK": 0.1,
+    "3PM": 0.9,
+    "FG%": 0.44186047,
+    "FT%": 0.725,
+    "TO": 1.5,
+    "FGM": 3.8,
+    "FGA": 8.6,
+    "FTM": 1.45,
+    "FTA": 2.0,
+    "GP": 20.0
    }
   },
   {
@@ -22206,6 +22218,18 @@
  },
  "log": [
   {
+   "date": "2026-12-11T08:49:20.165000",
+   "team": "Pasta Warriors",
+   "action": "DROPPED",
+   "player": "Naji Marshall"
+  },
+  {
+   "date": "2026-12-11T08:49:20.165000",
+   "team": "Pasta Warriors",
+   "action": "FA ADDED",
+   "player": "Dominick Barlow"
+  },
+  {
    "date": "2026-12-11T05:03:39.916000",
    "team": "Crackheads",
    "action": "DROPPED",
@@ -25792,18 +25816,6 @@
    "team": "Akumpo",
    "action": "FA ADDED",
    "player": "Ace Bailey"
-  },
-  {
-   "date": "2026-10-26T03:59:34.372000",
-   "team": "Murray Had a Little Lamb",
-   "action": "FA ADDED",
-   "player": "Anthony Black"
-  },
-  {
-   "date": "2026-10-26T03:59:34.372000",
-   "team": "Murray Had a Little Lamb",
-   "action": "DROPPED",
-   "player": "Jalen Suggs"
   }
  ],
  "pct_hist": {},
@@ -25942,6 +25954,6 @@
   "picked_total": 4352.0,
   "direct_total": 4352.0,
   "direct_teams": 10,
-  "run_seconds": 3.0
+  "run_seconds": 5.7
  }
 }
