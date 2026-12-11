@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:20:30.205413Z",
+ "updated": "2026-12-11T15:30:31.849499Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -13783,6 +13783,64 @@
    }
   },
   {
+   "name": "Mikel Brown Jr.",
+   "pos": "PG",
+   "elig": [
+    "PG"
+   ],
+   "team": "BKN",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 17.333333333333332,
+    "REB": 2.0,
+    "AST": 4.0,
+    "STL": 0.6666666666666666,
+    "BLK": 0.16666666666666666,
+    "3PM": 3.0,
+    "FG%": 0.50684932,
+    "FT%": 0.70588235,
+    "TO": 1.5,
+    "FGM": 6.166666666666667,
+    "FGA": 12.166666666666666,
+    "FTM": 2.0,
+    "FTA": 2.8333333333333335,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 15.929577464788732,
+    "REB": 2.507042253521127,
+    "AST": 3.3943661971830985,
+    "STL": 1.295774647887324,
+    "BLK": 0.19718309859154928,
+    "3PM": 0.704225352112676,
+    "FG%": 0.421,
+    "FT%": 0.801,
+    "TO": 2.3943661971830985,
+    "FGM": 5.690140845070423,
+    "FGA": 13.507042253521126,
+    "FTM": 3.8450704225352115,
+    "FTA": 4.802816901408451,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 13.631578947368421,
+    "REB": 2.0,
+    "AST": 3.736842105263158,
+    "STL": 0.6842105263157895,
+    "BLK": 0.10526315789473684,
+    "3PM": 2.3157894736842106,
+    "FG%": 0.40758294,
+    "FT%": 0.7962963,
+    "TO": 2.1052631578947367,
+    "FGM": 4.526315789473684,
+    "FGA": 11.105263157894736,
+    "FTM": 2.263157894736842,
+    "FTA": 2.8421052631578947,
+    "GP": 19.0
+   }
+  },
+  {
    "name": "Malik Monk",
    "pos": "SG",
    "elig": [
@@ -13838,64 +13896,6 @@
     "FGA": 7.0,
     "FTM": 1.4736842105263157,
     "FTA": 1.631578947368421,
-    "GP": 19.0
-   }
-  },
-  {
-   "name": "Mikel Brown Jr.",
-   "pos": "PG",
-   "elig": [
-    "PG"
-   ],
-   "team": "BKN",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 17.333333333333332,
-    "REB": 2.0,
-    "AST": 4.0,
-    "STL": 0.6666666666666666,
-    "BLK": 0.16666666666666666,
-    "3PM": 3.0,
-    "FG%": 0.50684932,
-    "FT%": 0.70588235,
-    "TO": 1.5,
-    "FGM": 6.166666666666667,
-    "FGA": 12.166666666666666,
-    "FTM": 2.0,
-    "FTA": 2.8333333333333335,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 15.929577464788732,
-    "REB": 2.507042253521127,
-    "AST": 3.3943661971830985,
-    "STL": 1.295774647887324,
-    "BLK": 0.19718309859154928,
-    "3PM": 0.704225352112676,
-    "FG%": 0.421,
-    "FT%": 0.801,
-    "TO": 2.3943661971830985,
-    "FGM": 5.690140845070423,
-    "FGA": 13.507042253521126,
-    "FTM": 3.8450704225352115,
-    "FTA": 4.802816901408451,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 13.631578947368421,
-    "REB": 2.0,
-    "AST": 3.736842105263158,
-    "STL": 0.6842105263157895,
-    "BLK": 0.10526315789473684,
-    "3PM": 2.3157894736842106,
-    "FG%": 0.40758294,
-    "FT%": 0.7962963,
-    "TO": 2.1052631578947367,
-    "FGM": 4.526315789473684,
-    "FGA": 11.105263157894736,
-    "FTM": 2.263157894736842,
-    "FTA": 2.8421052631578947,
     "GP": 19.0
    }
   },
@@ -15229,6 +15229,33 @@
    }
   },
   {
+   "name": "Mark Williams",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "PHO",
+   "injury": "OUT",
+   "pct": null,
+   "avg": {},
+   "proj": {
+    "PTS": 12.916666666666666,
+    "REB": 8.916666666666666,
+    "AST": 1.5,
+    "STL": 0.7916666666666666,
+    "BLK": 1.0,
+    "FG%": 0.629,
+    "FT%": 0.776,
+    "TO": 1.2083333333333333,
+    "FGM": 5.208333333333333,
+    "FGA": 8.291666666666666,
+    "FTM": 2.5,
+    "FTA": 3.2083333333333335,
+    "_src": "2027_projected"
+   },
+   "season": {}
+  },
+  {
    "name": "Kingston Flemings",
    "pos": "SG",
    "elig": [
@@ -15286,33 +15313,6 @@
     "FTA": 1.2105263157894737,
     "GP": 19.0
    }
-  },
-  {
-   "name": "Mark Williams",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "PHO",
-   "injury": "OUT",
-   "pct": null,
-   "avg": {},
-   "proj": {
-    "PTS": 12.916666666666666,
-    "REB": 8.916666666666666,
-    "AST": 1.5,
-    "STL": 0.7916666666666666,
-    "BLK": 1.0,
-    "FG%": 0.629,
-    "FT%": 0.776,
-    "TO": 1.2083333333333333,
-    "FGM": 5.208333333333333,
-    "FGA": 8.291666666666666,
-    "FTM": 2.5,
-    "FTA": 3.2083333333333335,
-    "_src": "2027_projected"
-   },
-   "season": {}
   },
   {
    "name": "Andre Drummond",
@@ -21812,6 +21812,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Giannis Antetokounmpo: Leads Miami in scoring in return",
+   "link": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
+   "published": "Fri, 11 Dec 2026 7:25:00 AM PST",
+   "summary": "Antetokounmpo posted 21 points (8-13 FG, 0-2 3Pt, 5-8 FT), four rebounds, seven assists, two blocks and two steals in 27 minutes during Thursday's 139-89 win over the Cavaliers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Donovan Mitchell: Scores 20 points in blowout loss",
+   "link": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
+   "published": "Fri, 11 Dec 2026 7:21:00 AM PST",
+   "summary": "Mitchell had 20 points (9-16 FG, 2-6 3Pt), five rebounds, three assists and one steal across 29 minutes during Thursday's 139-89 loss to Miami.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Day'Ron Sharpe: Grabs 13 boards in win",
    "link": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
    "published": "Fri, 11 Dec 2026 1:54:00 AM PST",
@@ -21830,20 +21844,6 @@
    "link": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546",
    "published": "Fri, 11 Dec 2026 1:46:00 AM PST",
    "summary": "Fears ended with four points (1-8 FG, 0-2 3Pt, 2-2 FT), two rebounds and two assists in 24 minutes during Thursday's 121-116 overtime loss to Brooklyn.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Anthony Black: Downward trend continues Thursday",
-   "link": "https://www.rotowire.com//basketball/player/anthony-black-5910",
-   "published": "Fri, 11 Dec 2026 1:37:00 AM PST",
-   "summary": "Black accumulated five points (2-4 FG, 1-2 3Pt), four rebounds, six assists and one steal over 25 minutes during Thursday's 106-101 loss to the Bulls.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Norman Powell: Drops 14 points in return",
-   "link": "https://www.rotowire.com//basketball/player/norman-powell-3726",
-   "published": "Fri, 11 Dec 2026 1:29:00 AM PST",
-   "summary": "Powell contributed 14 points (6-13 FG, 1-4 3Pt, 1-1 FT), one rebound and two assists over 26 minutes during Thursday's 106-101 win over the Magic.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -25954,6 +25954,6 @@
   "picked_total": 4352.0,
   "direct_total": 4352.0,
   "direct_teams": 10,
-  "run_seconds": 6.2
+  "run_seconds": 4.6
  }
 }
