@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:10:24.874091Z",
+ "updated": "2026-12-12T01:20:24.900994Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -3893,7 +3893,7 @@
      "SG"
     ],
     "slot": "IR",
-    "injury": "DAY_TO_DAY",
+    "injury": "OUT",
     "team": "POR",
     "avg": {
      "PTS": 13.5,
@@ -21813,6 +21813,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Damian Lillard: Doubtful for Saturday",
+   "link": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
+   "published": "Fri, 11 Dec 2026 5:17:00 PM PST",
+   "summary": "Lillard (calf) is doubtful for Saturday's game against the Hawks.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Dylan Harper: Good to go Friday",
    "link": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
    "published": "Fri, 11 Dec 2026 4:34:00 PM PST",
@@ -21838,27 +21845,12 @@
    "link": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
    "published": "Fri, 11 Dec 2026 3:41:00 PM PST",
    "summary": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jaylen Brown: Ruled out for Saturday",
-   "link": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
-   "published": "Fri, 11 Dec 2026 2:07:00 PM PST",
-   "summary": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
   "today": "2026-12-11",
   "days_left": 3,
   "by_team": {
-   "BOS": {
-    "rest": 2,
-    "next": 4
-   },
-   "SA": {
-    "rest": 2,
-    "next": 4
-   },
    "MEM": {
     "rest": 1,
     "next": 4
@@ -21927,6 +21919,10 @@
     "rest": 1,
     "next": 4
    },
+   "BOS": {
+    "rest": 1,
+    "next": 4
+   },
    "OKC": {
     "rest": 1,
     "next": 3
@@ -21948,6 +21944,10 @@
     "next": 4
    },
    "HOU": {
+    "rest": 1,
+    "next": 4
+   },
+   "SA": {
     "rest": 1,
     "next": 4
    },
@@ -21984,7 +21984,7 @@
     "next": 4
    },
    "SAS": {
-    "rest": 2,
+    "rest": 1,
     "next": 4
    },
    "UTA": {
@@ -22017,11 +22017,6 @@
    "2026-12-20"
   ],
   "by_day": {
-   "2026-12-11": [
-    "BOS",
-    "SA",
-    "SAS"
-   ],
    "2026-12-12": [
     "MEM",
     "MIL",
@@ -25955,6 +25950,6 @@
   "picked_total": 4352.0,
   "direct_total": 4352.0,
   "direct_teams": 10,
-  "run_seconds": 3.8
+  "run_seconds": 5.0
  }
 }
