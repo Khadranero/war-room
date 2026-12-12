@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:10:23.901566Z",
+ "updated": "2026-12-12T21:20:24.234674Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -2837,7 +2837,7 @@
      "PF"
     ],
     "slot": "BE",
-    "injury": "ACTIVE",
+    "injury": "DAY_TO_DAY",
     "team": "BOS",
     "avg": {
      "PTS": 13.2,
@@ -12500,7 +12500,7 @@
     "C"
    ],
    "team": "BOS",
-   "injury": "ACTIVE",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 10.833333333333334,
@@ -21812,6 +21812,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Neemias Queta: Questionable for Sunday",
+   "link": "https://www.rotowire.com//basketball/player/neemias-queta-5333",
+   "published": "Sat, 12 Dec 2026 1:16:00 PM PST",
+   "summary": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Norman Powell: Won't play Sunday",
    "link": "https://www.rotowire.com//basketball/player/norman-powell-3726",
    "published": "Sat, 12 Dec 2026 12:38:00 PM PST",
@@ -21837,13 +21844,6 @@
    "link": "https://www.rotowire.com//basketball/player/draymond-green-3299",
    "published": "Sat, 12 Dec 2026 9:44:00 AM PST",
    "summary": "Green (shoulder) is listed as out for Saturday's game in Cleveland.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Kawhi Leonard: Limited to individual workouts Saturday",
-   "link": "https://www.rotowire.com//basketball/player/kawhi-leonard-3195",
-   "published": "Sat, 12 Dec 2026 9:10:00 AM PST",
-   "summary": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -25948,6 +25948,6 @@
   "picked_total": 4351.0,
   "direct_total": 4351.0,
   "direct_teams": 10,
-  "run_seconds": 3.2
+  "run_seconds": 4.2
  }
 }
