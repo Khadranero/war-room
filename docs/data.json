@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:10:26.194592Z",
+ "updated": "2026-12-12T00:20:25.363093Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -5656,7 +5656,7 @@
      "C"
     ],
     "slot": "BE",
-    "injury": "ACTIVE",
+    "injury": "DAY_TO_DAY",
     "team": "UTA",
     "avg": {
      "PTS": 7.166666666666667,
@@ -21812,6 +21812,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Jusuf Nurkic: Questionable for Saturday",
+   "link": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580",
+   "published": "Fri, 11 Dec 2026 4:11:00 PM PST",
+   "summary": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "LaMelo Ball: Ruled out for Saturday",
    "link": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
    "published": "Fri, 11 Dec 2026 3:41:00 PM PST",
@@ -21837,13 +21844,6 @@
    "link": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
    "published": "Fri, 11 Dec 2026 12:20:00 PM PST",
    "summary": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Toumani Camara: Delivers three blocks in blowout loss",
-   "link": "https://www.rotowire.com//basketball/player/toumani-camara-5987",
-   "published": "Fri, 11 Dec 2026 11:42:00 AM PST",
-   "summary": "Camara posted 17 points (6-15 FG, 4-10 3Pt, 1-2 FT), four rebounds, three assists and three blocks across 32 minutes during Thursday's 129-95 loss to the Mavericks.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22146,12 +22146,13 @@
    "2026-12-18": [
     "CHA",
     "OKC",
-    "MIA",
-    "LAC",
     "WSH",
     "WAS",
     "NY",
     "NYK",
+    "TOR",
+    "GS",
+    "GSW",
     "BOS",
     "UTAH",
     "UTA",
@@ -22159,9 +22160,8 @@
     "ORL",
     "DET",
     "CLE",
-    "TOR",
-    "GS",
-    "GSW",
+    "MIA",
+    "LAC",
     "MEM",
     "HOU",
     "MIL",
@@ -25954,6 +25954,6 @@
   "picked_total": 4352.0,
   "direct_total": 4352.0,
   "direct_teams": 10,
-  "run_seconds": 5.0
+  "run_seconds": 4.5
  }
 }
