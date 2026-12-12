@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:00:33.567864Z",
+ "updated": "2026-12-12T22:10:25.015431Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -10883,6 +10883,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-12T22:03:11.017000",
+   "team": "Pasta Warriors",
+   "action": "FA ADDED",
+   "player": "Jimmy Butler III"
+  },
+  {
+   "date": "2026-12-12T22:03:11.017000",
+   "team": "Pasta Warriors",
+   "action": "DROPPED",
+   "player": "Dominick Barlow"
+  },
+  {
    "date": "2026-12-12T21:07:38.503000",
    "team": "Real Men Eat Ass(ouad)",
    "action": "DROPPED",
@@ -11090,12 +11102,6 @@
    "date": "2026-12-08T00:51:53.792000",
    "team": "Wembelieve I can fly",
    "action": "DROPPED",
-   "player": "Tre Jones"
-  },
-  {
-   "date": "2026-12-07T23:30:36.130000",
-   "team": "Wembelieve I can fly",
-   "action": "FA ADDED",
    "player": "Tre Jones"
   }
  ],
@@ -12406,35 +12412,6 @@
    }
   },
   {
-   "name": "Jimmy Butler III",
-   "pos": "SF",
-   "elig": [
-    "SG",
-    "SF"
-   ],
-   "team": "GSW",
-   "injury": "OUT",
-   "pct": null,
-   "avg": {},
-   "proj": {
-    "PTS": 19.41025641025641,
-    "REB": 5.410256410256411,
-    "AST": 5.102564102564102,
-    "STL": 1.4102564102564104,
-    "BLK": 0.3076923076923077,
-    "3PM": 0.8205128205128205,
-    "FG%": 0.507,
-    "FT%": 0.855,
-    "TO": 1.5128205128205128,
-    "FGM": 6.128205128205129,
-    "FGA": 12.102564102564102,
-    "FTM": 6.333333333333333,
-    "FTA": 7.410256410256411,
-    "_src": "2027_projected"
-   },
-   "season": {}
-  },
-  {
    "name": "Rui Hachimura",
    "pos": "PF",
    "elig": [
@@ -12854,7 +12831,7 @@
     "SG"
    ],
    "team": "BKN",
-   "injury": "ACTIVE",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 12.666666666666666,
@@ -14073,6 +14050,50 @@
     "FTM": 3.272727272727273,
     "FTA": 4.181818181818182,
     "GP": 22.0
+   }
+  },
+  {
+   "name": "Dominick Barlow",
+   "pos": "PF",
+   "elig": [
+    "PF",
+    "C"
+   ],
+   "team": "PHL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 12.0,
+    "REB": 6.75,
+    "AST": 1.0,
+    "STL": 1.5,
+    "BLK": 1.5,
+    "3PM": 0.0,
+    "FG%": 0.75,
+    "FT%": 0.0,
+    "TO": 1.0,
+    "FGM": 6.0,
+    "FGA": 8.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 10.714285714285714,
+    "REB": 5.857142857142857,
+    "AST": 0.7142857142857143,
+    "STL": 1.0,
+    "BLK": 1.2857142857142858,
+    "3PM": 0.14285714285714285,
+    "FG%": 0.69230769,
+    "FT%": 0.66666667,
+    "TO": 0.7142857142857143,
+    "FGM": 5.142857142857143,
+    "FGA": 7.428571428571429,
+    "FTM": 0.2857142857142857,
+    "FTA": 0.42857142857142855,
+    "GP": 7.0
    }
   },
   {
@@ -22212,6 +22233,18 @@
  },
  "log": [
   {
+   "date": "2026-12-12T22:03:11.017000",
+   "team": "Pasta Warriors",
+   "action": "FA ADDED",
+   "player": "Jimmy Butler III"
+  },
+  {
+   "date": "2026-12-12T22:03:11.017000",
+   "team": "Pasta Warriors",
+   "action": "DROPPED",
+   "player": "Dominick Barlow"
+  },
+  {
    "date": "2026-12-12T21:07:38.503000",
    "team": "Real Men Eat Ass(ouad)",
    "action": "DROPPED",
@@ -25798,18 +25831,6 @@
    "team": "Murray Had a Little Lamb",
    "action": "FA ADDED",
    "player": "Jrue Holiday"
-  },
-  {
-   "date": "2026-10-27T00:29:38.808000",
-   "team": "Momo in Six",
-   "action": "FA ADDED",
-   "player": "Matisse Thybulle"
-  },
-  {
-   "date": "2026-10-27T00:29:38.808000",
-   "team": "Momo in Six",
-   "action": "DROPPED",
-   "player": "Obi Toppin"
   }
  ],
  "pct_hist": {},
@@ -25948,6 +25969,6 @@
   "picked_total": 4351.0,
   "direct_total": 4351.0,
   "direct_teams": 10,
-  "run_seconds": 3.9
+  "run_seconds": 2.8
  }
 }
