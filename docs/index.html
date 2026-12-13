@@ -857,7 +857,19 @@ function zstats(){
     const sd=Math.sqrt(v.reduce((a,b)=>a+(b-m)**2,0)/(v.length||1))||1;ZS[c]={m,sd}});
   return ZS;
 }
-const pv=p=>(p.proj&&p.proj.PTS!=null)?p.proj:(p.avg||{});
+// Real stats lead. Season-to-date (and recent form) is blended with the projection, weighted by games played,
+// so a hot or cold start moves a player's value quickly and projections only fill in for small samples.
+const pv=p=>{if(p.__bl)return p.__bl;const pr=(p.proj&&p.proj.PTS!=null)?p.proj:null,s=(p.season&&p.season.PTS!=null)?p.season:null,r=(p.avg&&p.avg.PTS!=null)?p.avg:null;
+  const real=s||r;let out;
+  if(!real)out=pr||{};else if(!pr)out=real;else{
+    const gp=s&&s.GP?s.GP:(D&&D.week?D.week*3:6),w=Math.min(.95,gp/(gp+5));
+    // recent form (last 7/15/30 games) counts for a third of the real part when it exists and differs from the season line
+    const rr=(s&&r&&r!==s&&r._src&&r._src!=='2027_total')?r:null;
+    out={};Object.keys(pr).forEach(k=>{if(k==='_src')return;const a=real[k],b=pr[k],c=rr?rr[k]:null;
+      const rv=(a==null)?null:(c!=null?(2*a+c)/3:a);out[k]=rv==null?b:w*rv+(1-w)*b});
+    out._src='blend'}
+  try{Object.defineProperty(p,'__bl',{value:out,enumerable:false,configurable:true})}catch(e){}
+  return out};
 const hasStats=p=>pv(p).PTS!=null;
 const zv=(s,c)=>{const q=zstats()[c],v=s?s[c]:null;if(v==null)return 0;return(pct(c)?0.5:1)*(low(c)?-1:1)*(v-q.m)/q.sd};
 const z=(p,c)=>zv(pv(p),c);
@@ -2855,7 +2867,7 @@ setTimeout(()=>{try{if(typeof D!=='undefined'&&D&&D.power){heroFx();addInstall()
 /* ===== Two yardsticks: ESPN projections vs actual season averages, side by side on every trade ===== */
 (function(){
 const CATS=()=>D.cats,LOWc=c=>c==='TO',PCTc=c=>c==='FG%'||c==='FT%';
-const P1=p=>(p.proj&&p.proj.PTS!=null)?p.proj:(p.avg||{});
+const P1=p=>pv(p);
 const S1=p=>(p.season&&p.season.PTS!=null&&(+p.season.GP||0)>=3)?p.season:P1(p);
 let INJ=true;try{INJ=localStorage.getItem('wr_dual_inj')!=='0'}catch(e){}
 function vals(R,src){const V={};Object.keys(R).forEach(t=>{const ps=R[t].filter(p=>(INJ||(p.slot!=='IR'&&p.injury!=='OUT'))&&src(p).PTS!=null);V[t]={};CATS().forEach(c=>{const xs=ps.map(p=>src(p)[c]).filter(x=>x!=null).map(Number);V[t][c]=xs.length?(PCTc(c)?xs.reduce((a,x)=>a+(x>1?x/100:x),0)/xs.length:xs.reduce((a,b)=>a+b,0)/xs.length*35):null})});return V}
