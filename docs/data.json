@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:00:35.950224Z",
+ "updated": "2026-12-13T14:10:24.467634Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -6068,7 +6068,7 @@
      "SF",
      "PF"
     ],
-    "slot": "UT",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "NYK",
     "avg": {
@@ -6590,62 +6590,62 @@
     }
    },
    {
-    "name": "Kevin Porter Jr.",
-    "pos": "SG",
+    "name": "Payton Pritchard",
+    "pos": "PG",
     "elig": [
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
-    "team": "ORL",
+    "team": "BOS",
     "avg": {
-     "PTS": 10.75,
-     "REB": 3.75,
-     "AST": 2.5,
-     "STL": 0.75,
+     "PTS": 17.0,
+     "REB": 1.8,
+     "AST": 5.2,
+     "STL": 0.4,
      "BLK": 0.0,
-     "3PM": 0.75,
-     "FG%": 0.46428571,
-     "FT%": 0.82352941,
-     "TO": 1.25,
-     "FGM": 3.25,
-     "FGA": 7.0,
-     "FTM": 3.5,
-     "FTA": 4.25,
+     "3PM": 2.4,
+     "FG%": 0.53846154,
+     "FT%": 0.75,
+     "TO": 1.8,
+     "FGM": 7.0,
+     "FGA": 13.0,
+     "FTM": 0.6,
+     "FTA": 0.8,
      "_src": "2027_last_15"
     },
     "proj": {
-     "PTS": 14.096774193548388,
-     "REB": 4.290322580645161,
-     "AST": 5.709677419354839,
-     "STL": 1.7096774193548387,
-     "BLK": 0.3870967741935484,
-     "3PM": 1.0,
-     "FG%": 0.462,
-     "FT%": 0.861,
-     "TO": 2.3870967741935485,
-     "FGM": 5.129032258064516,
-     "FGA": 11.096774193548388,
-     "FTM": 2.838709677419355,
-     "FTA": 3.2903225806451615,
+     "PTS": 16.041666666666668,
+     "REB": 3.8055555555555554,
+     "AST": 4.805555555555555,
+     "STL": 0.6944444444444444,
+     "BLK": 0.09722222222222222,
+     "3PM": 2.625,
+     "FG%": 0.465,
+     "FT%": 0.885,
+     "TO": 1.3055555555555556,
+     "FGM": 6.0,
+     "FGA": 12.902777777777779,
+     "FTM": 1.4166666666666667,
+     "FTA": 1.5972222222222223,
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 10.75,
-     "REB": 3.75,
-     "AST": 2.5,
-     "STL": 0.75,
-     "BLK": 0.0,
-     "3PM": 0.75,
-     "FG%": 0.46428571,
-     "FT%": 0.82352941,
-     "TO": 1.25,
-     "FGM": 3.25,
-     "FGA": 7.0,
-     "FTM": 3.5,
-     "FTA": 4.25,
-     "GP": 4.0
+     "PTS": 13.708333333333334,
+     "REB": 2.875,
+     "AST": 4.208333333333333,
+     "STL": 0.6666666666666666,
+     "BLK": 0.125,
+     "3PM": 2.2916666666666665,
+     "FG%": 0.41992883,
+     "FT%": 0.86363636,
+     "TO": 1.4583333333333333,
+     "FGM": 4.916666666666667,
+     "FGA": 11.708333333333334,
+     "FTM": 1.5833333333333333,
+     "FTA": 1.8333333333333333,
+     "GP": 24.0
     }
    }
   ],
@@ -8405,7 +8405,7 @@
      "PG",
      "SG"
     ],
-    "slot": "PG",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "PHL",
     "avg": {
@@ -8464,7 +8464,7 @@
      "PF",
      "C"
     ],
-    "slot": "PF",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "WAS",
     "avg": {
@@ -8523,7 +8523,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "BOS",
     "avg": {
@@ -8582,7 +8582,7 @@
      "PF",
      "C"
     ],
-    "slot": "F",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "CHA",
     "avg": {
@@ -8641,7 +8641,7 @@
      "PG",
      "SG"
     ],
-    "slot": "G",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "ATL",
     "avg": {
@@ -8699,7 +8699,7 @@
     "elig": [
      "C"
     ],
-    "slot": "C",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "PHL",
     "avg": {
@@ -8875,7 +8875,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "HOU",
     "avg": {
@@ -8992,7 +8992,7 @@
     "elig": [
      "C"
     ],
-    "slot": "UT",
+    "slot": "C",
     "injury": "ACTIVE",
     "team": "OKC",
     "avg": {
@@ -9050,7 +9050,7 @@
      "PF",
      "C"
     ],
-    "slot": "UT",
+    "slot": "PF",
     "injury": "ACTIVE",
     "team": "CHI",
     "avg": {
@@ -9109,7 +9109,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "OKC",
     "avg": {
@@ -9168,7 +9168,7 @@
      "SG",
      "SF"
     ],
-    "slot": "SG",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "PHO",
     "avg": {
@@ -10838,6 +10838,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-13T14:01:59.255000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Payton Pritchard"
+  },
+  {
+   "date": "2026-12-13T14:01:59.255000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Kevin Porter Jr."
+  },
+  {
    "date": "2026-12-13T12:34:14.354000",
    "team": "Real Men Eat Ass(ouad)",
    "action": "DROPPED",
@@ -11046,30 +11058,6 @@
    "team": "Crackheads",
    "action": "FA ADDED",
    "player": "Neemias Queta"
-  },
-  {
-   "date": "2026-12-08T13:17:49.523000",
-   "team": "Akumpo",
-   "action": "DROPPED",
-   "player": "Kelly Oubre Jr."
-  },
-  {
-   "date": "2026-12-08T13:17:49.523000",
-   "team": "Akumpo",
-   "action": "FA ADDED",
-   "player": "Zach Edey"
-  },
-  {
-   "date": "2026-12-08T09:39:39.759000",
-   "team": "Pasta Warriors",
-   "action": "FA ADDED",
-   "player": "Keldon Johnson"
-  },
-  {
-   "date": "2026-12-08T09:39:39.759000",
-   "team": "Pasta Warriors",
-   "action": "DROPPED",
-   "player": "Bobby Portis"
   }
  ],
  "schedule": {
@@ -11265,65 +11253,6 @@
   ]
  },
  "free_agents": [
-  {
-   "name": "Payton Pritchard",
-   "pos": "PG",
-   "elig": [
-    "PG",
-    "SG"
-   ],
-   "team": "BOS",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 17.0,
-    "REB": 1.8,
-    "AST": 5.2,
-    "STL": 0.4,
-    "BLK": 0.0,
-    "3PM": 2.4,
-    "FG%": 0.53846154,
-    "FT%": 0.75,
-    "TO": 1.8,
-    "FGM": 7.0,
-    "FGA": 13.0,
-    "FTM": 0.6,
-    "FTA": 0.8,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 16.041666666666668,
-    "REB": 3.8055555555555554,
-    "AST": 4.805555555555555,
-    "STL": 0.6944444444444444,
-    "BLK": 0.09722222222222222,
-    "3PM": 2.625,
-    "FG%": 0.465,
-    "FT%": 0.885,
-    "TO": 1.3055555555555556,
-    "FGM": 6.0,
-    "FGA": 12.902777777777779,
-    "FTM": 1.4166666666666667,
-    "FTA": 1.5972222222222223,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 13.708333333333334,
-    "REB": 2.875,
-    "AST": 4.208333333333333,
-    "STL": 0.6666666666666666,
-    "BLK": 0.125,
-    "3PM": 2.2916666666666665,
-    "FG%": 0.41992883,
-    "FT%": 0.86363636,
-    "TO": 1.4583333333333333,
-    "FGM": 4.916666666666667,
-    "FGA": 11.708333333333334,
-    "FTM": 1.5833333333333333,
-    "FTA": 1.8333333333333333,
-    "GP": 24.0
-   }
-  },
   {
    "name": "Devin Vassell",
    "pos": "SG",
@@ -11793,6 +11722,65 @@
     "FTM": 2.0,
     "FTA": 2.25,
     "GP": 20.0
+   }
+  },
+  {
+   "name": "Kevin Porter Jr.",
+   "pos": "SG",
+   "elig": [
+    "PG",
+    "SG"
+   ],
+   "team": "ORL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 10.75,
+    "REB": 3.75,
+    "AST": 2.5,
+    "STL": 0.75,
+    "BLK": 0.0,
+    "3PM": 0.75,
+    "FG%": 0.46428571,
+    "FT%": 0.82352941,
+    "TO": 1.25,
+    "FGM": 3.25,
+    "FGA": 7.0,
+    "FTM": 3.5,
+    "FTA": 4.25,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 14.096774193548388,
+    "REB": 4.290322580645161,
+    "AST": 5.709677419354839,
+    "STL": 1.7096774193548387,
+    "BLK": 0.3870967741935484,
+    "3PM": 1.0,
+    "FG%": 0.462,
+    "FT%": 0.861,
+    "TO": 2.3870967741935485,
+    "FGM": 5.129032258064516,
+    "FGA": 11.096774193548388,
+    "FTM": 2.838709677419355,
+    "FTA": 3.2903225806451615,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 10.75,
+    "REB": 3.75,
+    "AST": 2.5,
+    "STL": 0.75,
+    "BLK": 0.0,
+    "3PM": 0.75,
+    "FG%": 0.46428571,
+    "FT%": 0.82352941,
+    "TO": 1.25,
+    "FGM": 3.25,
+    "FGA": 7.0,
+    "FTM": 3.5,
+    "FTA": 4.25,
+    "GP": 4.0
    }
   },
   {
@@ -21846,6 +21834,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Davion Mitchell: Contributes across board in win",
+   "link": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
+   "published": "Sun, 13 Dec 2026 6:06:00 AM PST",
+   "summary": "Mitchell notched 15 points (6-14 FG, 1-6 3Pt, 2-2 FT), a rebound, seven assists, two steals and a block across 38 minutes during Saturday's 104-98 win over the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Klay Thompson: Scores 15 points in win",
+   "link": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
+   "published": "Sun, 13 Dec 2026 6:04:00 AM PST",
+   "summary": "Thompson logged 15 points (4-11 FG, 3-10 3Pt, 4-6 FT), a rebound, a steal and a block across 22 minutes during Saturday's 104-98 win over New York.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "OG Anunoby: Drains seven three-pointers Saturday",
    "link": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
    "published": "Sun, 13 Dec 2026 5:52:00 AM PST",
@@ -21864,20 +21866,6 @@
    "link": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
    "published": "Sun, 13 Dec 2026 4:30:00 AM PST",
    "summary": "Podziemski amassed 24 points (8-10 FG, 4-5 3Pt, 4-4 FT), six rebounds, six assists and one steal in 37 minutes during Saturday's 116-106 win over the Cavaliers.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Stephen Curry: Directs offense in victory",
-   "link": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-   "published": "Sun, 13 Dec 2026 4:28:00 AM PST",
-   "summary": "Curry posted 24 points (9-16 FG, 3-9 3Pt, 3-3 FT), four rebounds and two assists over 30 minutes during Saturday's 116-106 win over Cleveland.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jarrett Allen: Tepid output in loss",
-   "link": "https://www.rotowire.com//basketball/player/jarrett-allen-4122",
-   "published": "Sun, 13 Dec 2026 4:24:00 AM PST",
-   "summary": "Allen racked up four points (2-3 FG) and three rebounds across 24 minutes during Saturday's 116-106 loss to the Warriors.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22220,6 +22208,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-13T14:01:59.255000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Payton Pritchard"
+  },
+  {
+   "date": "2026-12-13T14:01:59.255000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Kevin Porter Jr."
+  },
   {
    "date": "2026-12-13T12:34:14.354000",
    "team": "Real Men Eat Ass(ouad)",
@@ -25807,18 +25807,6 @@
    "team": "AARON VENGERS",
    "action": "FA ADDED",
    "player": "Terrence Shannon Jr."
-  },
-  {
-   "date": "2026-10-27T18:51:48.045000",
-   "team": "AllThisToBeatLeGoat",
-   "action": "FA ADDED",
-   "player": "Devin Vassell"
-  },
-  {
-   "date": "2026-10-27T18:51:48.045000",
-   "team": "AllThisToBeatLeGoat",
-   "action": "DROPPED",
-   "player": "Alex Caruso"
   }
  ],
  "pct_hist": {},
@@ -25957,6 +25945,6 @@
   "picked_total": 6456.0,
   "direct_total": 6456.0,
   "direct_teams": 10,
-  "run_seconds": 4.3
+  "run_seconds": 3.3
  }
 }
