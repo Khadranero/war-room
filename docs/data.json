@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:40:57.901890Z",
+ "updated": "2026-12-14T21:50:25.723836Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -22156,7 +22156,482 @@
    "summary": "Sengun (illness) is listed as questionable for Monday's game against New York.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
- "games": {},
+ "games": {
+  "today": "2026-12-14",
+  "days_left": 7,
+  "by_team": {
+   "CHA": {
+    "rest": 4,
+    "next": 4
+   },
+   "TOR": {
+    "rest": 4,
+    "next": 3
+   },
+   "DET": {
+    "rest": 4,
+    "next": 4
+   },
+   "BKN": {
+    "rest": 4,
+    "next": 4
+   },
+   "ORL": {
+    "rest": 4,
+    "next": 4
+   },
+   "PHI": {
+    "rest": 2,
+    "next": 4
+   },
+   "BOS": {
+    "rest": 4,
+    "next": 2
+   },
+   "WSH": {
+    "rest": 4,
+    "next": 4
+   },
+   "CHI": {
+    "rest": 4,
+    "next": 3
+   },
+   "MIA": {
+    "rest": 4,
+    "next": 4
+   },
+   "DAL": {
+    "rest": 4,
+    "next": 3
+   },
+   "MIL": {
+    "rest": 4,
+    "next": 3
+   },
+   "MEM": {
+    "rest": 4,
+    "next": 4
+   },
+   "GS": {
+    "rest": 4,
+    "next": 4
+   },
+   "HOU": {
+    "rest": 4,
+    "next": 2
+   },
+   "NY": {
+    "rest": 3,
+    "next": 4
+   },
+   "PHX": {
+    "rest": 4,
+    "next": 3
+   },
+   "ATL": {
+    "rest": 4,
+    "next": 3
+   },
+   "UTAH": {
+    "rest": 4,
+    "next": 3
+   },
+   "MIN": {
+    "rest": 3,
+    "next": 4
+   },
+   "LAL": {
+    "rest": 4,
+    "next": 4
+   },
+   "NO": {
+    "rest": 4,
+    "next": 3
+   },
+   "CLE": {
+    "rest": 4,
+    "next": 3
+   },
+   "SA": {
+    "rest": 4,
+    "next": 4
+   },
+   "POR": {
+    "rest": 3,
+    "next": 4
+   },
+   "DEN": {
+    "rest": 3,
+    "next": 4
+   },
+   "LAC": {
+    "rest": 3,
+    "next": 4
+   },
+   "IND": {
+    "rest": 3,
+    "next": 4
+   },
+   "OKC": {
+    "rest": 3,
+    "next": 4
+   },
+   "SAC": {
+    "rest": 3,
+    "next": 3
+   },
+   "GSW": {
+    "rest": 4,
+    "next": 4
+   },
+   "NYK": {
+    "rest": 3,
+    "next": 4
+   },
+   "NOP": {
+    "rest": 4,
+    "next": 3
+   },
+   "SAS": {
+    "rest": 4,
+    "next": 4
+   },
+   "UTA": {
+    "rest": 4,
+    "next": 3
+   },
+   "PHL": {
+    "rest": 2,
+    "next": 4
+   },
+   "WAS": {
+    "rest": 4,
+    "next": 4
+   },
+   "PHO": {
+    "rest": 4,
+    "next": 3
+   }
+  },
+  "days": [
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "by_day": {
+   "2026-12-14": [
+    "CHA",
+    "TOR",
+    "DET",
+    "BKN",
+    "ORL",
+    "PHI",
+    "PHL",
+    "BOS",
+    "WSH",
+    "WAS",
+    "CHI",
+    "MIA",
+    "DAL",
+    "MIL",
+    "MEM",
+    "GS",
+    "GSW",
+    "HOU",
+    "NY",
+    "NYK",
+    "PHX",
+    "PHO",
+    "ATL",
+    "UTAH",
+    "UTA",
+    "MIN",
+    "LAL",
+    "NO",
+    "NOP"
+   ],
+   "2026-12-15": [
+    "CLE",
+    "SA",
+    "SAS",
+    "POR",
+    "DEN"
+   ],
+   "2026-12-16": [
+    "BOS",
+    "WSH",
+    "WAS",
+    "CHA",
+    "LAC",
+    "DET",
+    "PHX",
+    "PHO",
+    "IND",
+    "GS",
+    "GSW",
+    "ORL",
+    "CLE",
+    "BKN",
+    "DAL",
+    "TOR",
+    "SA",
+    "SAS",
+    "CHI",
+    "UTAH",
+    "UTA",
+    "MEM",
+    "MIA",
+    "NO",
+    "NOP",
+    "NY",
+    "NYK",
+    "OKC",
+    "SAC",
+    "HOU",
+    "MIL",
+    "MIN",
+    "LAL"
+   ],
+   "2026-12-17": [
+    "IND",
+    "POR",
+    "PHI",
+    "PHL",
+    "DAL",
+    "DEN",
+    "ATL"
+   ],
+   "2026-12-18": [
+    "CHA",
+    "OKC",
+    "WSH",
+    "WAS",
+    "NY",
+    "NYK",
+    "TOR",
+    "GS",
+    "GSW",
+    "BOS",
+    "UTAH",
+    "UTA",
+    "BKN",
+    "ORL",
+    "DET",
+    "CLE",
+    "MIA",
+    "LAC",
+    "MEM",
+    "HOU",
+    "MIL",
+    "PHX",
+    "PHO",
+    "MIN",
+    "LAL",
+    "NO",
+    "NOP",
+    "SAC",
+    "SA",
+    "SAS",
+    "CHI"
+   ],
+   "2026-12-19": [
+    "CHA",
+    "POR",
+    "ATL",
+    "ORL",
+    "DAL",
+    "CHI",
+    "DEN",
+    "LAL"
+   ],
+   "2026-12-20": [
+    "BKN",
+    "WSH",
+    "WAS",
+    "TOR",
+    "HOU",
+    "MEM",
+    "PHX",
+    "PHO",
+    "CLE",
+    "UTAH",
+    "UTA",
+    "MIA",
+    "SAC",
+    "ATL",
+    "OKC",
+    "NO",
+    "NOP",
+    "SA",
+    "SAS",
+    "BOS",
+    "DET",
+    "MIL",
+    "GS",
+    "GSW",
+    "LAC",
+    "IND"
+   ],
+   "2026-12-21": [
+    "CHA",
+    "PHI",
+    "PHL",
+    "CLE",
+    "NY",
+    "NYK",
+    "ORL",
+    "SAC",
+    "BKN",
+    "POR",
+    "MIA",
+    "CHI",
+    "MIN",
+    "PHX",
+    "PHO",
+    "NO",
+    "NOP",
+    "MEM",
+    "SA",
+    "SAS",
+    "MIL",
+    "LAL",
+    "IND",
+    "LAC",
+    "DEN"
+   ],
+   "2026-12-22": [
+    "WSH",
+    "WAS",
+    "TOR",
+    "OKC",
+    "DET",
+    "GS",
+    "GSW",
+    "DAL"
+   ],
+   "2026-12-23": [
+    "ATL",
+    "DET",
+    "ORL",
+    "CHA",
+    "WSH",
+    "WAS",
+    "CLE",
+    "BOS",
+    "POR",
+    "BKN",
+    "SA",
+    "SAS",
+    "MIA",
+    "CHI",
+    "NY",
+    "NYK",
+    "UTAH",
+    "UTA",
+    "PHI",
+    "PHL",
+    "HOU",
+    "MEM",
+    "TOR",
+    "MIL",
+    "MIN",
+    "NO",
+    "NOP",
+    "OKC",
+    "PHX",
+    "PHO",
+    "IND",
+    "LAL",
+    "DEN",
+    "SAC",
+    "DAL",
+    "LAC",
+    "GS",
+    "GSW"
+   ],
+   "2026-12-25": [
+    "NY",
+    "NYK",
+    "SA",
+    "SAS",
+    "BOS",
+    "MIA",
+    "LAL",
+    "PHI",
+    "PHL",
+    "MIN",
+    "OKC",
+    "GS",
+    "GSW",
+    "DEN"
+   ],
+   "2026-12-26": [
+    "WSH",
+    "WAS",
+    "POR",
+    "ATL",
+    "CHA",
+    "UTAH",
+    "UTA",
+    "IND",
+    "BKN",
+    "NO",
+    "NOP",
+    "ORL",
+    "TOR",
+    "CHI",
+    "DET",
+    "DAL",
+    "PHX",
+    "PHO",
+    "LAC",
+    "MEM"
+   ],
+   "2026-12-27": [
+    "HOU",
+    "OKC",
+    "CLE",
+    "WSH",
+    "WAS",
+    "MIA",
+    "CHA",
+    "NY",
+    "NYK",
+    "BKN",
+    "ORL",
+    "MIL",
+    "SAC",
+    "UTAH",
+    "UTA",
+    "DET",
+    "POR",
+    "SA",
+    "SAS",
+    "ATL",
+    "DEN",
+    "IND",
+    "GS",
+    "GSW",
+    "MIN",
+    "LAC",
+    "PHI",
+    "PHL",
+    "LAL",
+    "MEM"
+   ]
+  }
+ },
  "log": [
   {
    "date": "2026-12-14T20:20:48.809000",
@@ -25895,6 +26370,6 @@
   "picked_total": 0.0,
   "direct_total": 0.0,
   "direct_teams": 10,
-  "run_seconds": 34.0
+  "run_seconds": 5.4
  }
 }
