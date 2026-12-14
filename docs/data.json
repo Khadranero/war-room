@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:10:23.738089Z",
+ "updated": "2026-12-14T03:20:23.643928Z",
  "week": 8,
  "cats": [
   "PTS",
@@ -4838,9 +4838,9 @@
     "avg": {
      "PTS": 12.5,
      "REB": 3.6666666666666665,
-     "AST": 4.833333333333333,
+     "AST": 5.0,
      "STL": 1.3333333333333333,
-     "BLK": 0.8333333333333334,
+     "BLK": 1.0,
      "3PM": 0.6666666666666666,
      "FG%": 0.3164557,
      "FT%": 0.84,
@@ -4870,9 +4870,9 @@
     "season": {
      "PTS": 15.115384615384615,
      "REB": 4.576923076923077,
-     "AST": 5.384615384615385,
+     "AST": 5.423076923076923,
      "STL": 1.2692307692307692,
-     "BLK": 0.5,
+     "BLK": 0.5384615384615384,
      "3PM": 1.0384615384615385,
      "FG%": 0.40331492,
      "FT%": 0.81318681,
@@ -13941,7 +13941,7 @@
     "REB": 5.6,
     "AST": 0.4,
     "STL": 0.0,
-    "BLK": 1.0,
+    "BLK": 0.8,
     "3PM": 0.0,
     "FG%": 0.34615385,
     "FT%": 0.33333333,
@@ -13972,7 +13972,7 @@
     "REB": 8.0,
     "AST": 1.1428571428571428,
     "STL": 0.5,
-    "BLK": 1.2857142857142858,
+    "BLK": 1.2142857142857142,
     "3PM": 0.0,
     "FG%": 0.43478261,
     "FT%": 0.46153846,
@@ -21824,6 +21824,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Trey Murphy: Modest numbers in Nets debut",
+   "link": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
+   "published": "Sun, 13 Dec 2026 7:14:00 PM PST",
+   "summary": "Murphy contributed 12 points (3-9 FG, 2-7 3Pt, 4-4 FT), four rebounds and three assists in 34 minutes during Sunday's 115-105 loss to the Celtics.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Darius Garland: Scores team-high 28 points",
    "link": "https://www.rotowire.com//basketball/player/darius-garland-4749",
    "published": "Sun, 13 Dec 2026 7:02:00 PM PST",
@@ -21849,13 +21856,6 @@
    "link": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
    "published": "Sun, 13 Dec 2026 6:54:00 PM PST",
    "summary": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Michael Porter: Starting in Pelicans' debut",
-   "link": "https://www.rotowire.com//basketball/player/michael-porter-4375",
-   "published": "Sun, 13 Dec 2026 5:45:00 PM PST",
-   "summary": "Porter will start Sunday's game against the Kings, Matt George of ABC 10 Sacramento reports.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -25919,6 +25919,6 @@
   "picked_total": 6456.0,
   "direct_total": 6456.0,
   "direct_teams": 10,
-  "run_seconds": 3.5
+  "run_seconds": 3.4
  }
 }
