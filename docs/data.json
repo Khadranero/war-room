@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:20:24.741228Z",
+ "updated": "2026-12-15T20:30:29.721689Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -14166,65 +14166,6 @@
    }
   },
   {
-   "name": "Bobby Portis",
-   "pos": "PF",
-   "elig": [
-    "PF",
-    "C"
-   ],
-   "team": "MIA",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 7.666666666666667,
-    "REB": 6.0,
-    "AST": 0.3333333333333333,
-    "STL": 0.6666666666666666,
-    "BLK": 0.3333333333333333,
-    "3PM": 1.6666666666666667,
-    "FG%": 0.37777778,
-    "FT%": 1.0,
-    "TO": 1.0,
-    "FGM": 2.8333333333333335,
-    "FGA": 7.5,
-    "FTM": 0.3333333333333333,
-    "FTA": 0.3333333333333333,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 13.646153846153846,
-    "REB": 6.707692307692308,
-    "AST": 1.6,
-    "STL": 0.6,
-    "BLK": 0.2,
-    "3PM": 1.8615384615384616,
-    "FG%": 0.486,
-    "FT%": 0.733,
-    "TO": 1.0,
-    "FGM": 5.492307692307692,
-    "FGA": 11.307692307692308,
-    "FTM": 0.8,
-    "FTA": 1.1076923076923078,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 7.6,
-    "REB": 5.6,
-    "AST": 1.08,
-    "STL": 0.64,
-    "BLK": 0.36,
-    "3PM": 1.36,
-    "FG%": 0.38586957,
-    "FT%": 0.82352941,
-    "TO": 0.88,
-    "FGM": 2.84,
-    "FGA": 7.36,
-    "FTM": 0.56,
-    "FTA": 0.68,
-    "GP": 25.0
-   }
-  },
-  {
    "name": "Derrick Jones Jr.",
    "pos": "SF",
    "elig": [
@@ -14281,6 +14222,65 @@
     "FTM": 1.391304347826087,
     "FTA": 2.217391304347826,
     "GP": 23.0
+   }
+  },
+  {
+   "name": "Bobby Portis",
+   "pos": "PF",
+   "elig": [
+    "PF",
+    "C"
+   ],
+   "team": "MIA",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 7.666666666666667,
+    "REB": 6.0,
+    "AST": 0.3333333333333333,
+    "STL": 0.6666666666666666,
+    "BLK": 0.3333333333333333,
+    "3PM": 1.6666666666666667,
+    "FG%": 0.37777778,
+    "FT%": 1.0,
+    "TO": 1.0,
+    "FGM": 2.8333333333333335,
+    "FGA": 7.5,
+    "FTM": 0.3333333333333333,
+    "FTA": 0.3333333333333333,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 13.646153846153846,
+    "REB": 6.707692307692308,
+    "AST": 1.6,
+    "STL": 0.6,
+    "BLK": 0.2,
+    "3PM": 1.8615384615384616,
+    "FG%": 0.486,
+    "FT%": 0.733,
+    "TO": 1.0,
+    "FGM": 5.492307692307692,
+    "FGA": 11.307692307692308,
+    "FTM": 0.8,
+    "FTA": 1.1076923076923078,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 7.6,
+    "REB": 5.6,
+    "AST": 1.08,
+    "STL": 0.64,
+    "BLK": 0.36,
+    "3PM": 1.36,
+    "FG%": 0.38586957,
+    "FT%": 0.82352941,
+    "TO": 0.88,
+    "FGM": 2.84,
+    "FGA": 7.36,
+    "FTM": 0.56,
+    "FTA": 0.68,
+    "GP": 25.0
    }
   },
   {
@@ -17273,64 +17273,6 @@
    }
   },
   {
-   "name": "Kenrich Williams",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "OKC",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 8.4,
-    "REB": 4.8,
-    "AST": 1.0,
-    "STL": 0.6,
-    "BLK": 0.4,
-    "3PM": 2.0,
-    "FG%": 0.34883721,
-    "FT%": 0.33333333,
-    "TO": 0.8,
-    "FGM": 3.0,
-    "FGA": 8.6,
-    "FTM": 0.4,
-    "FTA": 1.2,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 6.323076923076923,
-    "REB": 3.3076923076923075,
-    "AST": 1.4,
-    "STL": 0.6,
-    "BLK": 0.1076923076923077,
-    "3PM": 0.8923076923076924,
-    "FG%": 0.474,
-    "FT%": 0.643,
-    "TO": 0.7076923076923077,
-    "FGM": 2.4615384615384617,
-    "FGA": 5.2,
-    "FTM": 0.5076923076923077,
-    "FTA": 0.8,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 8.44,
-    "REB": 4.16,
-    "AST": 1.44,
-    "STL": 0.76,
-    "BLK": 0.32,
-    "3PM": 1.64,
-    "FG%": 0.44571429,
-    "FT%": 0.60869565,
-    "TO": 0.44,
-    "FGM": 3.12,
-    "FGA": 7.0,
-    "FTM": 0.56,
-    "FTA": 0.92,
-    "GP": 25.0
-   }
-  },
-  {
    "name": "Ziaire Williams",
    "pos": "SF",
    "elig": [
@@ -17445,6 +17387,64 @@
     "FTM": 0.9090909090909091,
     "FTA": 1.4545454545454546,
     "GP": 22.0
+   }
+  },
+  {
+   "name": "Kenrich Williams",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "OKC",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 8.4,
+    "REB": 4.8,
+    "AST": 1.0,
+    "STL": 0.6,
+    "BLK": 0.4,
+    "3PM": 2.0,
+    "FG%": 0.34883721,
+    "FT%": 0.33333333,
+    "TO": 0.8,
+    "FGM": 3.0,
+    "FGA": 8.6,
+    "FTM": 0.4,
+    "FTA": 1.2,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 6.323076923076923,
+    "REB": 3.3076923076923075,
+    "AST": 1.4,
+    "STL": 0.6,
+    "BLK": 0.1076923076923077,
+    "3PM": 0.8923076923076924,
+    "FG%": 0.474,
+    "FT%": 0.643,
+    "TO": 0.7076923076923077,
+    "FGM": 2.4615384615384617,
+    "FGA": 5.2,
+    "FTM": 0.5076923076923077,
+    "FTA": 0.8,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 8.44,
+    "REB": 4.16,
+    "AST": 1.44,
+    "STL": 0.76,
+    "BLK": 0.32,
+    "3PM": 1.64,
+    "FG%": 0.44571429,
+    "FT%": 0.60869565,
+    "TO": 0.44,
+    "FGM": 3.12,
+    "FGA": 7.0,
+    "FTM": 0.56,
+    "FTA": 0.92,
+    "GP": 25.0
    }
   },
   {
@@ -21644,64 +21644,6 @@
    }
   },
   {
-   "name": "Mike Conley",
-   "pos": "PG",
-   "elig": [
-    "PG"
-   ],
-   "team": "BOS",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 3.5,
-    "REB": 0.75,
-    "AST": 4.0,
-    "STL": 0.5,
-    "BLK": 0.0,
-    "3PM": 1.0,
-    "FG%": 0.41666667,
-    "FT%": 0.0,
-    "TO": 0.5,
-    "FGM": 1.25,
-    "FGA": 3.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 4.927272727272728,
-    "REB": 1.709090909090909,
-    "AST": 3.0,
-    "STL": 0.7090909090909091,
-    "BLK": 0.2,
-    "3PM": 1.0909090909090908,
-    "FG%": 0.366,
-    "FT%": 0.901,
-    "TO": 0.7090909090909091,
-    "FGM": 1.509090909090909,
-    "FGA": 4.109090909090909,
-    "FTM": 0.8181818181818182,
-    "FTA": 0.9090909090909091,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 5.181818181818182,
-    "REB": 1.1818181818181819,
-    "AST": 2.1818181818181817,
-    "STL": 0.8181818181818182,
-    "BLK": 0.09090909090909091,
-    "3PM": 1.4545454545454546,
-    "FG%": 0.59375,
-    "FT%": 1.0,
-    "TO": 0.45454545454545453,
-    "FGM": 1.7272727272727273,
-    "FGA": 2.909090909090909,
-    "FTM": 0.2727272727272727,
-    "FTA": 0.2727272727272727,
-    "GP": 11.0
-   }
-  },
-  {
    "name": "Bogdan Bogdanovic",
    "pos": "SG",
    "elig": [
@@ -21758,6 +21700,64 @@
     "FTM": 0.5652173913043478,
     "FTA": 0.6956521739130435,
     "GP": 23.0
+   }
+  },
+  {
+   "name": "Mike Conley",
+   "pos": "PG",
+   "elig": [
+    "PG"
+   ],
+   "team": "BOS",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 3.5,
+    "REB": 0.75,
+    "AST": 4.0,
+    "STL": 0.5,
+    "BLK": 0.0,
+    "3PM": 1.0,
+    "FG%": 0.41666667,
+    "FT%": 0.0,
+    "TO": 0.5,
+    "FGM": 1.25,
+    "FGA": 3.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 4.927272727272728,
+    "REB": 1.709090909090909,
+    "AST": 3.0,
+    "STL": 0.7090909090909091,
+    "BLK": 0.2,
+    "3PM": 1.0909090909090908,
+    "FG%": 0.366,
+    "FT%": 0.901,
+    "TO": 0.7090909090909091,
+    "FGM": 1.509090909090909,
+    "FGA": 4.109090909090909,
+    "FTM": 0.8181818181818182,
+    "FTA": 0.9090909090909091,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 5.181818181818182,
+    "REB": 1.1818181818181819,
+    "AST": 2.1818181818181817,
+    "STL": 0.8181818181818182,
+    "BLK": 0.09090909090909091,
+    "3PM": 1.4545454545454546,
+    "FG%": 0.59375,
+    "FT%": 1.0,
+    "TO": 0.45454545454545453,
+    "FGM": 1.7272727272727273,
+    "FGA": 2.909090909090909,
+    "FTM": 0.2727272727272727,
+    "FTA": 0.2727272727272727,
+    "GP": 11.0
    }
   },
   {
@@ -22166,6 +22166,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Jayson Tatum: Absent from injury report",
+   "link": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
+   "published": "Tue, 15 Dec 2026 12:17:00 PM PST",
+   "summary": "Tatum (rest) is off the injury report for Wednesday's game against the Wizards, per Justin Turpin of WEEI.com.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Damian Lillard: Awaiting clearance to play",
    "link": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
    "published": "Tue, 15 Dec 2026 12:09:00 PM PST",
@@ -22191,13 +22198,6 @@
    "link": "https://www.rotowire.com//basketball/player/darryn-peterson-6924",
    "published": "Tue, 15 Dec 2026 9:32:00 AM PST",
    "summary": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Desmond Bane: Continues torrid three-point shooting",
-   "link": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
-   "published": "Tue, 15 Dec 2026 9:00:00 AM PST",
-   "summary": "Bane amassed 18 points (6-13 FG, 4-8 3Pt, 2-2 FT), three rebounds, four assists and two steals over 28 minutes during Monday's 133-101 win over the 76ers.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26382,6 +26382,6 @@
   "picked_total": 2586.0,
   "direct_total": 2586.0,
   "direct_teams": 10,
-  "run_seconds": 3.3
+  "run_seconds": 4.6
  }
 }
