@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:00:36.316990Z",
+ "updated": "2026-12-15T20:10:27.250895Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -4297,7 +4297,7 @@
      "PF"
     ],
     "slot": "SF",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "BOS",
     "avg": {
      "PTS": 27.0,
@@ -8807,7 +8807,7 @@
      "SG"
     ],
     "slot": "G",
-    "injury": "ACTIVE",
+    "injury": "DAY_TO_DAY",
     "team": "BOS",
     "avg": {
      "PTS": 17.166666666666668,
@@ -14115,7 +14115,7 @@
     "C"
    ],
    "team": "BOS",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 5.0,
@@ -22166,6 +22166,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Derrick White: Likely to sit Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/derrick-white-4195",
+   "published": "Tue, 15 Dec 2026 12:03:00 PM PST",
+   "summary": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Evan Mobley: Late addition to injury report",
    "link": "https://www.rotowire.com//basketball/player/evan-mobley-5355",
    "published": "Tue, 15 Dec 2026 9:49:00 AM PST",
@@ -22191,13 +22198,6 @@
    "link": "https://www.rotowire.com//basketball/player/matas-buzelis-5938",
    "published": "Tue, 15 Dec 2026 8:40:00 AM PST",
    "summary": "Buzelis provided 12 points (4-8 FG, 0-3 3Pt, 4-4 FT), five rebounds and three blocks across 22 minutes during Monday's 125-120 loss to the Heat.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jeremiah Fears: Leads team in assists Monday",
-   "link": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546",
-   "published": "Tue, 15 Dec 2026 8:32:00 AM PST",
-   "summary": "Fears accumulated 14 points (5-9 FG, 2-3 3Pt, 2-2 FT), one rebound, five assists and one block over 30 minutes during Monday's 111-103 loss to the Lakers.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26382,6 +26382,6 @@
   "picked_total": 2586.0,
   "direct_total": 2586.0,
   "direct_teams": 10,
-  "run_seconds": 3.5
+  "run_seconds": 5.6
  }
 }
