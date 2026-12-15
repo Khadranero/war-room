@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:00:42.935555Z",
+ "updated": "2026-12-15T16:10:25.597472Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -5999,7 +5999,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "G",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "OKC",
     "avg": {
@@ -6757,64 +6757,6 @@
     }
    },
    {
-    "name": "Isaiah Joe",
-    "pos": "SG",
-    "elig": [
-     "SG"
-    ],
-    "slot": "BE",
-    "injury": "ACTIVE",
-    "team": "DET",
-    "avg": {
-     "PTS": 14.333333333333334,
-     "REB": 3.5,
-     "AST": 5.0,
-     "STL": 2.3333333333333335,
-     "BLK": 0.5,
-     "3PM": 3.1666666666666665,
-     "FG%": 0.4057971,
-     "FT%": 0.84615385,
-     "TO": 1.8333333333333333,
-     "FGM": 4.666666666666667,
-     "FGA": 11.5,
-     "FTM": 1.8333333333333333,
-     "FTA": 2.1666666666666665,
-     "_src": "2027_last_15"
-    },
-    "proj": {
-     "PTS": 10.75,
-     "REB": 2.5,
-     "AST": 1.4027777777777777,
-     "STL": 0.6944444444444444,
-     "BLK": 0.19444444444444445,
-     "3PM": 2.5277777777777777,
-     "FG%": 0.453,
-     "FT%": 0.888,
-     "TO": 0.5972222222222222,
-     "FGM": 3.4444444444444446,
-     "FGA": 7.597222222222222,
-     "FTM": 1.3333333333333333,
-     "FTA": 1.5,
-     "_src": "2027_projected"
-    },
-    "season": {
-     "PTS": 14.2,
-     "REB": 2.533333333333333,
-     "AST": 3.0,
-     "STL": 1.4666666666666666,
-     "BLK": 0.26666666666666666,
-     "3PM": 2.8666666666666667,
-     "FG%": 0.43670886,
-     "FT%": 0.82051282,
-     "TO": 1.1333333333333333,
-     "FGM": 4.6,
-     "FGA": 10.533333333333333,
-     "FTM": 2.1333333333333333,
-     "FTA": 2.6,
-     "GP": 15.0
-    }
-   },
-   {
     "name": "Mikel Brown Jr.",
     "pos": "PG",
     "elig": [
@@ -6870,6 +6812,64 @@
      "FTM": 2.2857142857142856,
      "FTA": 2.8095238095238093,
      "GP": 21.0
+    }
+   },
+   {
+    "name": "Sam Merrill",
+    "pos": "SG",
+    "elig": [
+     "SG"
+    ],
+    "slot": "G",
+    "injury": "ACTIVE",
+    "team": "CLE",
+    "avg": {
+     "PTS": 9.8,
+     "REB": 2.6,
+     "AST": 2.6,
+     "STL": 1.6,
+     "BLK": 0.8,
+     "3PM": 1.8,
+     "FG%": 0.46153846,
+     "FT%": 1.0,
+     "TO": 0.8,
+     "FGM": 3.6,
+     "FGA": 7.8,
+     "FTM": 0.8,
+     "FTA": 0.8,
+     "_src": "2027_last_15"
+    },
+    "proj": {
+     "PTS": 10.596774193548388,
+     "REB": 2.306451612903226,
+     "AST": 2.0,
+     "STL": 0.5967741935483871,
+     "BLK": 0.0967741935483871,
+     "3PM": 2.596774193548387,
+     "FG%": 0.451,
+     "FT%": 0.865,
+     "TO": 0.6935483870967742,
+     "FGM": 3.564516129032258,
+     "FGA": 7.903225806451613,
+     "FTM": 0.8709677419354839,
+     "FTA": 1.0,
+     "_src": "2027_projected"
+    },
+    "season": {
+     "PTS": 7.947368421052632,
+     "REB": 2.736842105263158,
+     "AST": 2.0,
+     "STL": 1.105263157894737,
+     "BLK": 0.3157894736842105,
+     "3PM": 1.5789473684210527,
+     "FG%": 0.4,
+     "FT%": 0.875,
+     "TO": 0.47368421052631576,
+     "FGM": 2.6315789473684212,
+     "FGA": 6.578947368421052,
+     "FTM": 1.105263157894737,
+     "FTA": 1.263157894736842,
+     "GP": 19.0
     }
    }
   ],
@@ -11194,6 +11194,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-15T16:09:18.058000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Sam Merrill"
+  },
+  {
+   "date": "2026-12-15T16:09:18.058000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Isaiah Joe"
+  },
+  {
    "date": "2026-12-15T04:08:54.950000",
    "team": "Khadracadabra",
    "action": "DROPPED",
@@ -12581,6 +12593,64 @@
     "_src": "2027_projected"
    },
    "season": {}
+  },
+  {
+   "name": "Isaiah Joe",
+   "pos": "SG",
+   "elig": [
+    "SG"
+   ],
+   "team": "DET",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 14.333333333333334,
+    "REB": 3.5,
+    "AST": 5.0,
+    "STL": 2.3333333333333335,
+    "BLK": 0.5,
+    "3PM": 3.1666666666666665,
+    "FG%": 0.4057971,
+    "FT%": 0.84615385,
+    "TO": 1.8333333333333333,
+    "FGM": 4.666666666666667,
+    "FGA": 11.5,
+    "FTM": 1.8333333333333333,
+    "FTA": 2.1666666666666665,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 10.75,
+    "REB": 2.5,
+    "AST": 1.4027777777777777,
+    "STL": 0.6944444444444444,
+    "BLK": 0.19444444444444445,
+    "3PM": 2.5277777777777777,
+    "FG%": 0.453,
+    "FT%": 0.888,
+    "TO": 0.5972222222222222,
+    "FGM": 3.4444444444444446,
+    "FGA": 7.597222222222222,
+    "FTM": 1.3333333333333333,
+    "FTA": 1.5,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 14.2,
+    "REB": 2.533333333333333,
+    "AST": 3.0,
+    "STL": 1.4666666666666666,
+    "BLK": 0.26666666666666666,
+    "3PM": 2.8666666666666667,
+    "FG%": 0.43670886,
+    "FT%": 0.82051282,
+    "TO": 1.1333333333333333,
+    "FGM": 4.6,
+    "FGA": 10.533333333333333,
+    "FTM": 2.1333333333333333,
+    "FTA": 2.6,
+    "GP": 15.0
+   }
   },
   {
    "name": "Nikola Vucevic",
@@ -17211,64 +17281,6 @@
     "FTM": 0.56,
     "FTA": 0.92,
     "GP": 25.0
-   }
-  },
-  {
-   "name": "Sam Merrill",
-   "pos": "SG",
-   "elig": [
-    "SG"
-   ],
-   "team": "CLE",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 9.8,
-    "REB": 2.6,
-    "AST": 2.6,
-    "STL": 1.6,
-    "BLK": 0.8,
-    "3PM": 1.8,
-    "FG%": 0.46153846,
-    "FT%": 1.0,
-    "TO": 0.8,
-    "FGM": 3.6,
-    "FGA": 7.8,
-    "FTM": 0.8,
-    "FTA": 0.8,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 10.596774193548388,
-    "REB": 2.306451612903226,
-    "AST": 2.0,
-    "STL": 0.5967741935483871,
-    "BLK": 0.0967741935483871,
-    "3PM": 2.596774193548387,
-    "FG%": 0.451,
-    "FT%": 0.865,
-    "TO": 0.6935483870967742,
-    "FGM": 3.564516129032258,
-    "FGA": 7.903225806451613,
-    "FTM": 0.8709677419354839,
-    "FTA": 1.0,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 7.947368421052632,
-    "REB": 2.736842105263158,
-    "AST": 2.0,
-    "STL": 1.105263157894737,
-    "BLK": 0.3157894736842105,
-    "3PM": 1.5789473684210527,
-    "FG%": 0.4,
-    "FT%": 0.875,
-    "TO": 0.47368421052631576,
-    "FGM": 2.6315789473684212,
-    "FGA": 6.578947368421052,
-    "FTM": 1.105263157894737,
-    "FTA": 1.263157894736842,
-    "GP": 19.0
    }
   },
   {
@@ -22166,6 +22178,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Lauri Markkanen: Finds perimeter rhythm in loss",
+   "link": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
+   "published": "Tue, 15 Dec 2026 8:06:00 AM PST",
+   "summary": "Markkanen racked up 19 points (7-14 FG, 4-9 3Pt, 1-1 FT), five rebounds and two steals in 35 minutes during Monday's 119-115 loss to Minnesota.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Keyonte George: Leads Utah with 25 points, eight assists",
+   "link": "https://www.rotowire.com//basketball/player/keyonte-george-5899",
+   "published": "Tue, 15 Dec 2026 7:57:00 AM PST",
+   "summary": "George chipped in 25 points (10-20 FG, 3-8 3Pt, 2-2 FT), two rebounds and eight assists across 38 minutes during Monday's 119-115 loss to Minnesota.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Ayo Dosunmu: Rediscovering scoring touch",
    "link": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
    "published": "Tue, 15 Dec 2026 7:52:00 AM PST",
@@ -22184,132 +22210,6 @@
    "link": "https://www.rotowire.com//basketball/player/dyson-daniels-5385",
    "published": "Tue, 15 Dec 2026 7:35:00 AM PST",
    "summary": "Daniels provided seven points (2-5 FG, 3-4 FT), 15 rebounds, 11 assists, one block and one steal in 30 minutes during Monday's 124-106 loss to the Suns.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Dejounte Murray: Limited role continues off bench",
-   "link": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
-   "published": "Tue, 15 Dec 2026 7:30:00 AM PST",
-   "summary": "Murray registered 11 points (5-9 FG, 1-4 3Pt, 0-2 FT), two rebounds and one assist across 18 minutes during Monday's 124-106 win over the Hawks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Miles Bridges: Efficient scoring stretch continues",
-   "link": "https://www.rotowire.com//basketball/player/miles-bridges-4383",
-   "published": "Tue, 15 Dec 2026 7:22:00 AM PST",
-   "summary": "Bridges ended Monday's 124-106 win over Atlanta with 19 points (7-13 FG, 2-5 3Pt, 3-5 FT), eight rebounds, two assists and one steal across 33 minutes.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Bobby Marks' NBA trade preview: Players, picks and deals to watch for all 30 teams",
-   "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-   "published": "Tue, 15 Dec 2026 10:30:42 EST",
-   "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams."
-  },
-  {
-   "source": "ESPN",
-   "title": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
-   "link": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year",
-   "published": "Tue, 15 Dec 2026 10:21:27 EST",
-   "summary": "Jalen Brunson became just the sixth NBA player to be voted the Associated Press Male Athlete of the Year after his outstanding play led the Knicks to their first championship since 1973."
-  },
-  {
-   "source": "ESPN",
-   "title": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
-   "link": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
-   "published": "Tue, 15 Dec 2026 10:21:27 EST",
-   "summary": "After a successful debut last season, the NBA is bringing back its U.S. vs. The World format for the 2027 All Star Game in Phoenix, the league announced Tuesday."
-  },
-  {
-   "source": "ESPN",
-   "title": "Coward outduels Curry (40 points) with career-best 44 in Grizzlies' win",
-   "link": "https://www.espn.com/nba/story/_/id/50786859/grizzlies-cedric-coward-scores-career-high-44-points-win-warriors",
-   "published": "Tue, 15 Dec 2026 10:14:09 EST",
-   "summary": "On the same night Warriors star Stephen Curry reached 40 points for the 79th time in his illustrious career, second-year Grizzlies guard Cedric Coward outdueled him with 44 points of his own in a 135-129 win."
-  },
-  {
-   "source": "ESPN",
-   "title": "Spectrum SportsNet plans to shut down, cut ties with Lakers as RSN provider",
-   "link": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
-   "published": "Tue, 15 Dec 2026 10:14:09 EST",
-   "summary": "Spectrum SportsNet, the Lakers' regional sports television network provider contracted to carry the team's games through 2031-32, informed the franchise Monday it will shutter its operation after this season, a network spokesperson confirmed to ESPN."
-  },
-  {
-   "source": "ESPN",
-   "title": "Rollins, Washington ejected after altercation in Bucks-Mavs",
-   "link": "https://www.espn.com/nba/story/_/id/50786748/rollins-washington-ejected-altercation-bucks-mavs",
-   "published": "Tue, 15 Dec 2026 10:14:09 EST",
-   "summary": "Milwaukee guard Ryan Rollins and Dallas forward P.J. Washington were ejected after an altercation that started under the basket and spilled across the sideline."
-  },
-  {
-   "source": "ESPN",
-   "title": "Rockets' Udoka tossed after yelling at officials",
-   "link": "https://www.espn.com/nba/story/_/id/50785573/rockets-coach-ime-udoka-ejected-yelling-officials",
-   "published": "Tue, 15 Dec 2026 10:14:09 EST",
-   "summary": "Houston coach Ime Udoka was ejected Monday in the second quarter of the club's loss to the New York Knicks."
-  },
-  {
-   "source": "ESPN",
-   "title": "Ball sparks Wolves in winning return with 29 points",
-   "link": "https://www.espn.com/nba/story/_/id/50786341/lamelo-ball-paces-wolves-29-return-ankle-sprain",
-   "published": "Tue, 15 Dec 2026 10:14:09 EST",
-   "summary": "LaMelo Ball had 29 points and seven assists in his return to the Timberwolves after missing seven games with an ankle sprain."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Duke's Cameron Indoor early favorite to host '27 NBA Cup final",
-   "link": "https://www.espn.com/nba/story/_/id/50783889/cameron-indoor-early-fave-host-27-nba-cup-final",
-   "published": "Tue, 15 Dec 2026 10:14:09 EST",
-   "summary": "Duke's Cameron Indoor Stadium sits at the top of the NBA's list of prospective venues for the 2027 NBA Cup final, sources told ESPN's Shams Charania."
-  },
-  {
-   "source": "ESPN",
-   "title": "\u26f3 From King James to 'LeAce James': LeBron has a personal first in golf",
-   "link": "https://www.espn.com/nba/story/_/id/50774114/lebron-james-first-hole-one",
-   "published": "Tue, 15 Dec 2026 10:14:09 EST",
-   "summary": "The 76ers star shared his first ace on Instagram, drawing reactions from Stephen Curry, Jamie Foxx and Callaway Golf."
-  },
-  {
-   "source": "ESPN",
-   "title": "2027 NBA draft lottery projections: Which teams are likely to get the No. 1 pick?",
-   "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
-   "published": "Tue, 15 Dec 2026 09:16:34 EST",
-   "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details."
-  },
-  {
-   "source": "ESPN",
-   "title": "Paul George, Anthony Davis and the NBA's best newcomers, ranked",
-   "link": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers",
-   "published": "Tue, 15 Dec 2026 09:58:50 EST",
-   "summary": "Which offseason additions are making the biggest impact? Ben Golliver breaks down his top 20 through the first two months of 2026-27."
-  },
-  {
-   "source": "ESPN",
-   "title": "'We didn't let it defeat us': The resilient Celtics bounce back in the NBA Cup",
-   "link": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around",
-   "published": "Mon, 14 Dec 2026 14:49:20 EST",
-   "summary": "Boston had lost six of seven games before the knockout round of the NBA Cup. Now, with a trophy in hand, they know who they want to be."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA 25 under 25 rankings: New era for league's top young stars",
-   "link": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25",
-   "published": "Mon, 14 Dec 2026 19:11:48 EST",
-   "summary": "ESPN's 25 under 25 rankings have gotten a significant overhaul. See which young stars headline our 2026 update, and who barely makes the cut."
-  },
-  {
-   "source": "ESPN",
-   "title": "Risers and fallers: Scottie Barnes, Zion Williamson reaching new heights",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50781460/fantasy-basketball-risers-fallers-keep-cut-add-today",
-   "published": "Mon, 14 Dec 2026 12:55:27 EST",
-   "summary": "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react."
-  },
-  {
-   "source": "ESPN",
-   "title": "Is Trey Murphy the big winner in Pelicans-Nets deal?",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50752383/fantasy-basketball-trade-michael-porter-trey-murphy",
-   "published": "Mon, 14 Dec 2026 12:55:27 EST",
-   "summary": "Eric Moody thinks Trey Murphy III has the most to gain after the Brooklyn Nets-New Orleans Pelicans trade."
   }
  ],
  "games": {
@@ -22757,6 +22657,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-15T16:09:18.058000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Sam Merrill"
+  },
+  {
+   "date": "2026-12-15T16:09:18.058000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Isaiah Joe"
+  },
   {
    "date": "2026-12-15T04:08:54.950000",
    "team": "Khadracadabra",
@@ -26344,18 +26256,6 @@
    "team": "Team Batrouni",
    "action": "DROPPED",
    "player": "Robert Williams III"
-  },
-  {
-   "date": "2026-10-30T06:32:57.393000",
-   "team": "Pasta Warriors",
-   "action": "DROPPED",
-   "player": "De'Andre Hunter"
-  },
-  {
-   "date": "2026-10-30T06:32:57.393000",
-   "team": "Pasta Warriors",
-   "action": "FA ADDED",
-   "player": "Draymond Green"
   }
  ],
  "pct_hist": {},
@@ -26494,6 +26394,6 @@
   "picked_total": 2586.0,
   "direct_total": 2586.0,
   "direct_teams": 10,
-  "run_seconds": 3.6
+  "run_seconds": 3.7
  }
 }
