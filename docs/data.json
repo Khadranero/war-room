@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:20:34.605063Z",
+ "updated": "2026-12-16T19:30:32.893637Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -16210,64 +16210,6 @@
    }
   },
   {
-   "name": "Khaman Maluach",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "PHO",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 7.0,
-    "REB": 8.5,
-    "AST": 1.0,
-    "STL": 0.3333333333333333,
-    "BLK": 0.6666666666666666,
-    "3PM": 0.0,
-    "FG%": 0.48387097,
-    "FT%": 0.75,
-    "TO": 0.8333333333333334,
-    "FGM": 2.5,
-    "FGA": 5.166666666666667,
-    "FTM": 2.0,
-    "FTA": 2.6666666666666665,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 7.7846153846153845,
-    "REB": 7.507692307692308,
-    "AST": 0.3076923076923077,
-    "STL": 0.3076923076923077,
-    "BLK": 1.9076923076923078,
-    "3PM": 0.4,
-    "FG%": 0.522,
-    "FT%": 0.722,
-    "TO": 1.4,
-    "FGM": 3.076923076923077,
-    "FGA": 5.907692307692308,
-    "FTM": 1.2307692307692308,
-    "FTA": 1.7076923076923076,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 7.6,
-    "REB": 6.32,
-    "AST": 0.88,
-    "STL": 0.36,
-    "BLK": 0.88,
-    "3PM": 0.08,
-    "FG%": 0.59836066,
-    "FT%": 0.76363636,
-    "TO": 1.16,
-    "FGM": 2.92,
-    "FGA": 4.88,
-    "FTM": 1.68,
-    "FTA": 2.2,
-    "GP": 25.0
-   }
-  },
-  {
    "name": "Landry Shamet",
    "pos": "SG",
    "elig": [
@@ -16323,6 +16265,64 @@
     "FTM": 1.2692307692307692,
     "FTA": 1.5769230769230769,
     "GP": 26.0
+   }
+  },
+  {
+   "name": "Khaman Maluach",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "PHO",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 7.0,
+    "REB": 8.5,
+    "AST": 1.0,
+    "STL": 0.3333333333333333,
+    "BLK": 0.6666666666666666,
+    "3PM": 0.0,
+    "FG%": 0.48387097,
+    "FT%": 0.75,
+    "TO": 0.8333333333333334,
+    "FGM": 2.5,
+    "FGA": 5.166666666666667,
+    "FTM": 2.0,
+    "FTA": 2.6666666666666665,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 7.7846153846153845,
+    "REB": 7.507692307692308,
+    "AST": 0.3076923076923077,
+    "STL": 0.3076923076923077,
+    "BLK": 1.9076923076923078,
+    "3PM": 0.4,
+    "FG%": 0.522,
+    "FT%": 0.722,
+    "TO": 1.4,
+    "FGM": 3.076923076923077,
+    "FGA": 5.907692307692308,
+    "FTM": 1.2307692307692308,
+    "FTA": 1.7076923076923076,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 7.6,
+    "REB": 6.32,
+    "AST": 0.88,
+    "STL": 0.36,
+    "BLK": 0.88,
+    "3PM": 0.08,
+    "FG%": 0.59836066,
+    "FT%": 0.76363636,
+    "TO": 1.16,
+    "FGM": 2.92,
+    "FGA": 4.88,
+    "FTM": 1.68,
+    "FTA": 2.2,
+    "GP": 25.0
    }
   },
   {
@@ -19384,49 +19384,6 @@
    }
   },
   {
-   "name": "Mario Hezonja",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "CLE",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 6.0,
-    "REB": 3.6666666666666665,
-    "AST": 1.0,
-    "STL": 0.0,
-    "BLK": 0.0,
-    "3PM": 0.3333333333333333,
-    "FG%": 0.36363636,
-    "FT%": 1.0,
-    "TO": 1.0,
-    "FGM": 2.6666666666666665,
-    "FGA": 7.333333333333333,
-    "FTM": 0.3333333333333333,
-    "FTA": 0.3333333333333333,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 7.826086956521739,
-    "REB": 5.130434782608695,
-    "AST": 1.565217391304348,
-    "STL": 0.43478260869565216,
-    "BLK": 0.13043478260869565,
-    "3PM": 1.0,
-    "FG%": 0.4601227,
-    "FT%": 0.63636364,
-    "TO": 0.9565217391304348,
-    "FGM": 3.260869565217391,
-    "FGA": 7.086956521739131,
-    "FTM": 0.30434782608695654,
-    "FTA": 0.4782608695652174,
-    "GP": 23.0
-   }
-  },
-  {
    "name": "Marvin Bagley III",
    "pos": "PF",
    "elig": [
@@ -19483,6 +19440,49 @@
     "FTM": 0.9166666666666666,
     "FTA": 1.3333333333333333,
     "GP": 24.0
+   }
+  },
+  {
+   "name": "Mario Hezonja",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "CLE",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 6.0,
+    "REB": 3.6666666666666665,
+    "AST": 1.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.3333333333333333,
+    "FG%": 0.36363636,
+    "FT%": 1.0,
+    "TO": 1.0,
+    "FGM": 2.6666666666666665,
+    "FGA": 7.333333333333333,
+    "FTM": 0.3333333333333333,
+    "FTA": 0.3333333333333333,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 7.826086956521739,
+    "REB": 5.130434782608695,
+    "AST": 1.565217391304348,
+    "STL": 0.43478260869565216,
+    "BLK": 0.13043478260869565,
+    "3PM": 1.0,
+    "FG%": 0.4601227,
+    "FT%": 0.63636364,
+    "TO": 0.9565217391304348,
+    "FGM": 3.260869565217391,
+    "FGA": 7.086956521739131,
+    "FTM": 0.30434782608695654,
+    "FTA": 0.4782608695652174,
+    "GP": 23.0
    }
   },
   {
@@ -22114,111 +22114,6 @@
    "link": "https://www.rotowire.com//basketball/player/derrick-white-4195",
    "published": "Wed, 16 Dec 2026 9:53:00 AM PST",
    "summary": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA Power Rankings: Who is the most impactful bench player on all 30 teams?",
-   "link": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
-   "published": "Wed, 16 Dec 2026 08:50:40 EST",
-   "summary": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount."
-  },
-  {
-   "source": "ESPN",
-   "title": "Rockets coach Udoka fined $50K for Monday's ejection vs. Knicks",
-   "link": "https://www.espn.com/nba/story/_/id/50800997/rockets-coach-ime-udoka-fined-50k-ejection-vs-knicks",
-   "published": "Wed, 16 Dec 2026 14:02:04 EST",
-   "summary": "The NBA has fined Rockets coach Ime Udoka $50K following his outburst and ejection during Monday night's loss to the Knicks."
-  },
-  {
-   "source": "ESPN",
-   "title": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
-   "link": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
-   "published": "Wed, 16 Dec 2026 14:02:04 EST",
-   "summary": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play."
-  },
-  {
-   "source": "ESPN",
-   "title": "DOJ: Ex-NBA assistant Jones sold injury info from Lue without Clips coach knowing",
-   "link": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
-   "published": "Wed, 16 Dec 2026 14:02:04 EST",
-   "summary": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document."
-  },
-  {
-   "source": "ESPN",
-   "title": "Nuggets' Jokic, Blazers' Morant ejected after late-game scuffle",
-   "link": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
-   "published": "Wed, 16 Dec 2026 14:02:04 EST",
-   "summary": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were both ejected following a late-game scuffle that spilled over into the Portland bench Tuesday night."
-  },
-  {
-   "source": "ESPN",
-   "title": "Wemby scores 15 of Spurs' last 16 points to close out Cavs",
-   "link": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
-   "published": "Wed, 16 Dec 2026 14:02:04 EST",
-   "summary": "Victor Wembanyama scored 19 of his 39 points in the fourth quarter -- including 15 of the Spurs' final 16 -- to cap a 117-113 win over the Cavaliers."
-  },
-  {
-   "source": "ESPN",
-   "title": "Ball details 'easy' fit with surging Timberwolves",
-   "link": "https://www.espn.com/nba/story/_/id/50793912/lamelo-ball-details-easy-fit-surging-timberwolves",
-   "published": "Wed, 16 Dec 2026 14:02:04 EST",
-   "summary": "LaMelo Ball called his transition to Minnesota \"very easy,\" in large part due to his relationship with \"long lost brother\" Anthony Edwards."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Jokic is Nuggets' only untouchable in trade talks",
-   "link": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
-   "published": "Wed, 16 Dec 2026 14:02:04 EST",
-   "summary": "Nikola Jokic is the Nuggets' only untouchable player in trade talks ahead of the Feb. 11 trade deadline as Denver searches for ways to improve its roster."
-  },
-  {
-   "source": "ESPN",
-   "title": "Pacers assistant Boucek not a candidate for Fever job: 'She's in the NBA'",
-   "link": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job",
-   "published": "Wed, 16 Dec 2026 14:02:04 EST",
-   "summary": "Pacers assistant Jenny Boucek will not be a candidate for the WNBA's Fever head coaching job, with Rick Carlisle saying \"she's in the NBA.\""
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udc40 Marks' trade season preview: Players, picks, deals to watch",
-   "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-   "published": "Wed, 16 Dec 2026 14:02:04 EST",
-   "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams."
-  },
-  {
-   "source": "ESPN",
-   "title": "The fight life of Celtics coach Joe Mazzulla",
-   "link": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc",
-   "published": "Wed, 16 Dec 2026 14:07:54 EST",
-   "summary": "Mazzulla's dedication to MMA is the perfect window into his quest to get better as an NBA coach."
-  },
-  {
-   "source": "ESPN",
-   "title": "What's next for Damian Lillard? Here's everything we know so far",
-   "link": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next",
-   "published": "Wed, 16 Dec 2026 08:52:09 EST",
-   "summary": "Here's what our insiders are hearing about Lillard's condition, what it means for the Blazers and how it might impact the rest of the future Hall of Famer's career."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA buzz: Latest news, updates and intel for the season",
-   "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-   "published": "Wed, 16 Dec 2026 10:24:59 EST",
-   "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline."
-  },
-  {
-   "source": "ESPN",
-   "title": "Draft lottery projections: Which teams are likely to get the No. 1 pick?",
-   "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
-   "published": "Wed, 16 Dec 2026 10:24:59 EST",
-   "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details."
-  },
-  {
-   "source": "ESPN",
-   "title": "What happens to Scottie Barnes' numbers when Kawhi Leonard returns?",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50790543/fantasy-basketball-trends-nba-2026-2027",
-   "published": "Tue, 15 Dec 2026 13:48:12 EST",
-   "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy."
   }
  ],
  "games": {
@@ -26395,6 +26290,6 @@
   "picked_total": 3172.0,
   "direct_total": 3172.0,
   "direct_teams": 10,
-  "run_seconds": 3.9
+  "run_seconds": 4.6
  }
 }
