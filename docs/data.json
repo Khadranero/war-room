@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:20:23.749323Z",
+ "updated": "2026-12-16T20:30:38.556717Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -15905,49 +15905,6 @@
    }
   },
   {
-   "name": "Ja'Kobi Gillespie",
-   "pos": "PG",
-   "elig": [
-    "PG"
-   ],
-   "team": "SAS",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 8.5,
-    "REB": 1.0,
-    "AST": 2.0,
-    "STL": 2.5,
-    "BLK": 0.5,
-    "3PM": 2.5,
-    "FG%": 0.6,
-    "FT%": 0.0,
-    "TO": 0.5,
-    "FGM": 3.0,
-    "FGA": 5.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 3.5714285714285716,
-    "REB": 0.7142857142857143,
-    "AST": 1.1428571428571428,
-    "STL": 0.8571428571428571,
-    "BLK": 0.14285714285714285,
-    "3PM": 1.0,
-    "FG%": 0.45,
-    "FT%": 0.0,
-    "TO": 0.14285714285714285,
-    "FGM": 1.2857142857142858,
-    "FGA": 2.857142857142857,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "GP": 7.0
-   }
-  },
-  {
    "name": "Mo Bamba",
    "pos": "C",
    "elig": [
@@ -15988,6 +15945,49 @@
     "FTM": 0.7222222222222222,
     "FTA": 1.2777777777777777,
     "GP": 18.0
+   }
+  },
+  {
+   "name": "Ja'Kobi Gillespie",
+   "pos": "PG",
+   "elig": [
+    "PG"
+   ],
+   "team": "SAS",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 8.5,
+    "REB": 1.0,
+    "AST": 2.0,
+    "STL": 2.5,
+    "BLK": 0.5,
+    "3PM": 2.5,
+    "FG%": 0.6,
+    "FT%": 0.0,
+    "TO": 0.5,
+    "FGM": 3.0,
+    "FGA": 5.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 3.5714285714285716,
+    "REB": 0.7142857142857143,
+    "AST": 1.1428571428571428,
+    "STL": 0.8571428571428571,
+    "BLK": 0.14285714285714285,
+    "3PM": 1.0,
+    "FG%": 0.45,
+    "FT%": 0.0,
+    "TO": 0.14285714285714285,
+    "FGM": 1.2857142857142858,
+    "FGA": 2.857142857142857,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "GP": 7.0
    }
   },
   {
@@ -16910,6 +16910,64 @@
    }
   },
   {
+   "name": "Goga Bitadze",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "ORL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 8.2,
+    "REB": 7.4,
+    "AST": 1.4,
+    "STL": 0.4,
+    "BLK": 1.8,
+    "3PM": 0.0,
+    "FG%": 0.6,
+    "FT%": 0.71428571,
+    "TO": 1.4,
+    "FGM": 3.6,
+    "FGA": 6.0,
+    "FTM": 1.0,
+    "FTA": 1.4,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 5.030769230769231,
+    "REB": 4.3076923076923075,
+    "AST": 1.2,
+    "STL": 0.5076923076923077,
+    "BLK": 0.9076923076923077,
+    "3PM": 0.03076923076923077,
+    "FG%": 0.659,
+    "FT%": 0.695,
+    "TO": 0.6,
+    "FGM": 2.046153846153846,
+    "FGA": 3.1076923076923078,
+    "FTM": 0.9076923076923077,
+    "FTA": 1.3076923076923077,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 5.363636363636363,
+    "REB": 5.409090909090909,
+    "AST": 0.9545454545454546,
+    "STL": 0.3181818181818182,
+    "BLK": 1.0909090909090908,
+    "3PM": 0.0,
+    "FG%": 0.63636364,
+    "FT%": 0.625,
+    "TO": 0.7727272727272727,
+    "FGM": 2.227272727272727,
+    "FGA": 3.5,
+    "FTM": 0.9090909090909091,
+    "FTA": 1.4545454545454546,
+    "GP": 22.0
+   }
+  },
+  {
    "name": "Trevon Brazile",
    "pos": "SF",
    "elig": [
@@ -17010,64 +17068,6 @@
     "FTM": 0.5714285714285714,
     "FTA": 0.5714285714285714,
     "GP": 7.0
-   }
-  },
-  {
-   "name": "Goga Bitadze",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "ORL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 8.2,
-    "REB": 7.4,
-    "AST": 1.4,
-    "STL": 0.4,
-    "BLK": 1.8,
-    "3PM": 0.0,
-    "FG%": 0.6,
-    "FT%": 0.71428571,
-    "TO": 1.4,
-    "FGM": 3.6,
-    "FGA": 6.0,
-    "FTM": 1.0,
-    "FTA": 1.4,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 5.030769230769231,
-    "REB": 4.3076923076923075,
-    "AST": 1.2,
-    "STL": 0.5076923076923077,
-    "BLK": 0.9076923076923077,
-    "3PM": 0.03076923076923077,
-    "FG%": 0.659,
-    "FT%": 0.695,
-    "TO": 0.6,
-    "FGM": 2.046153846153846,
-    "FGA": 3.1076923076923078,
-    "FTM": 0.9076923076923077,
-    "FTA": 1.3076923076923077,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 5.363636363636363,
-    "REB": 5.409090909090909,
-    "AST": 0.9545454545454546,
-    "STL": 0.3181818181818182,
-    "BLK": 1.0909090909090908,
-    "3PM": 0.0,
-    "FG%": 0.63636364,
-    "FT%": 0.625,
-    "TO": 0.7727272727272727,
-    "FGM": 2.227272727272727,
-    "FGA": 3.5,
-    "FTM": 0.9090909090909091,
-    "FTA": 1.4545454545454546,
-    "GP": 22.0
    }
   },
   {
@@ -17986,6 +17986,64 @@
    "season": {}
   },
   {
+   "name": "Noah Clowney",
+   "pos": "PF",
+   "elig": [
+    "PF"
+   ],
+   "team": "BKN",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 12.0,
+    "REB": 4.0,
+    "AST": 1.4,
+    "STL": 0.4,
+    "BLK": 1.0,
+    "3PM": 1.6,
+    "FG%": 0.40909091,
+    "FT%": 0.88888889,
+    "TO": 0.4,
+    "FGM": 3.6,
+    "FGA": 8.8,
+    "FTM": 3.2,
+    "FTA": 3.6,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 8.797101449275363,
+    "REB": 3.101449275362319,
+    "AST": 1.1014492753623188,
+    "STL": 0.5072463768115942,
+    "BLK": 0.5072463768115942,
+    "3PM": 1.4202898550724639,
+    "FG%": 0.394,
+    "FT%": 0.805,
+    "TO": 1.1014492753623188,
+    "FGM": 2.7246376811594204,
+    "FGA": 6.898550724637682,
+    "FTM": 1.9275362318840579,
+    "FTA": 2.4057971014492754,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 8.64,
+    "REB": 3.96,
+    "AST": 1.28,
+    "STL": 0.4,
+    "BLK": 0.72,
+    "3PM": 1.36,
+    "FG%": 0.44171779,
+    "FT%": 0.7755102,
+    "TO": 0.84,
+    "FGM": 2.88,
+    "FGA": 6.52,
+    "FTM": 1.52,
+    "FTA": 1.96,
+    "GP": 25.0
+   }
+  },
+  {
    "name": "Bub Carrington",
    "pos": "PG",
    "elig": [
@@ -18042,64 +18100,6 @@
     "FTM": 0.4,
     "FTA": 0.45,
     "GP": 20.0
-   }
-  },
-  {
-   "name": "Noah Clowney",
-   "pos": "PF",
-   "elig": [
-    "PF"
-   ],
-   "team": "BKN",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 12.0,
-    "REB": 4.0,
-    "AST": 1.4,
-    "STL": 0.4,
-    "BLK": 1.0,
-    "3PM": 1.6,
-    "FG%": 0.40909091,
-    "FT%": 0.88888889,
-    "TO": 0.4,
-    "FGM": 3.6,
-    "FGA": 8.8,
-    "FTM": 3.2,
-    "FTA": 3.6,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 8.797101449275363,
-    "REB": 3.101449275362319,
-    "AST": 1.1014492753623188,
-    "STL": 0.5072463768115942,
-    "BLK": 0.5072463768115942,
-    "3PM": 1.4202898550724639,
-    "FG%": 0.394,
-    "FT%": 0.805,
-    "TO": 1.1014492753623188,
-    "FGM": 2.7246376811594204,
-    "FGA": 6.898550724637682,
-    "FTM": 1.9275362318840579,
-    "FTA": 2.4057971014492754,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 8.64,
-    "REB": 3.96,
-    "AST": 1.28,
-    "STL": 0.4,
-    "BLK": 0.72,
-    "3PM": 1.36,
-    "FG%": 0.44171779,
-    "FT%": 0.7755102,
-    "TO": 0.84,
-    "FGM": 2.88,
-    "FGA": 6.52,
-    "FTM": 1.52,
-    "FTA": 1.96,
-    "GP": 25.0
    }
   },
   {
@@ -20239,6 +20239,49 @@
    }
   },
   {
+   "name": "Christian Anderson",
+   "pos": "PG",
+   "elig": [
+    "PG"
+   ],
+   "team": "CHA",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 6.2,
+    "REB": 2.4,
+    "AST": 1.2,
+    "STL": 0.6,
+    "BLK": 0.2,
+    "3PM": 1.4,
+    "FG%": 0.46153846,
+    "FT%": 0.0,
+    "TO": 0.6,
+    "FGM": 2.4,
+    "FGA": 5.2,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 6.739130434782608,
+    "REB": 1.7826086956521738,
+    "AST": 2.347826086956522,
+    "STL": 0.5217391304347826,
+    "BLK": 0.2608695652173913,
+    "3PM": 1.3478260869565217,
+    "FG%": 0.44186047,
+    "FT%": 1.0,
+    "TO": 1.3478260869565217,
+    "FGM": 2.4782608695652173,
+    "FGA": 5.608695652173913,
+    "FTM": 0.43478260869565216,
+    "FTA": 0.43478260869565216,
+    "GP": 23.0
+   }
+  },
+  {
    "name": "Harrison Barnes",
    "pos": "PF",
    "elig": [
@@ -20353,49 +20396,6 @@
     "FTM": 0.6538461538461539,
     "FTA": 1.0,
     "GP": 26.0
-   }
-  },
-  {
-   "name": "Christian Anderson",
-   "pos": "PG",
-   "elig": [
-    "PG"
-   ],
-   "team": "CHA",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 6.2,
-    "REB": 2.4,
-    "AST": 1.2,
-    "STL": 0.6,
-    "BLK": 0.2,
-    "3PM": 1.4,
-    "FG%": 0.46153846,
-    "FT%": 0.0,
-    "TO": 0.6,
-    "FGM": 2.4,
-    "FGA": 5.2,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 6.739130434782608,
-    "REB": 1.7826086956521738,
-    "AST": 2.347826086956522,
-    "STL": 0.5217391304347826,
-    "BLK": 0.2608695652173913,
-    "3PM": 1.3478260869565217,
-    "FG%": 0.44186047,
-    "FT%": 1.0,
-    "TO": 1.3478260869565217,
-    "FGM": 2.4782608695652173,
-    "FGA": 5.608695652173913,
-    "FTM": 0.43478260869565216,
-    "FTA": 0.43478260869565216,
-    "GP": 23.0
    }
   },
   {
@@ -22114,6 +22114,118 @@
    "link": "https://www.rotowire.com//basketball/player/derrick-white-4195",
    "published": "Wed, 16 Dec 2026 9:53:00 AM PST",
    "summary": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "ESPN",
+   "title": "The fight life of Celtics coach Joe Mazzulla",
+   "link": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc",
+   "published": "Wed, 16 Dec 2026 14:07:54 EST",
+   "summary": "Mazzulla's dedication to MMA is the perfect window into his quest to get better as an NBA coach."
+  },
+  {
+   "source": "ESPN",
+   "title": "Amid AD rumors, Nurse dismisses idea that Sixers are looking to trade Embiid",
+   "link": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
+   "published": "Wed, 16 Dec 2026 14:47:54 EST",
+   "summary": "Nick Nurse dismissed the narrative that the 76ers are looking to trade Joel Embiid, adding that \"all kinds of stars\" are included in trade rumors every season."
+  },
+  {
+   "source": "ESPN",
+   "title": "Kyrie Irving (thumb fracture) cleared to play in Mavs' game Wednesday",
+   "link": "https://www.espn.com/nba/story/_/id/50801026/mavs-kyrie-irving-thumb-cleared-play-wednesday",
+   "published": "Wed, 16 Dec 2026 14:23:20 EST",
+   "summary": "Kyrie Irving, who fractured his left thumb against the Trail Blazers on Thursday, has been cleared to play Wednesday against the Nets."
+  },
+  {
+   "source": "ESPN",
+   "title": "Rockets coach Udoka fined $50K for Monday's ejection vs. Knicks",
+   "link": "https://www.espn.com/nba/story/_/id/50800997/rockets-coach-ime-udoka-fined-50k-ejection-vs-knicks",
+   "published": "Wed, 16 Dec 2026 14:23:20 EST",
+   "summary": "The NBA has fined Rockets coach Ime Udoka $50K following his outburst and ejection during Monday night's loss to the Knicks."
+  },
+  {
+   "source": "ESPN",
+   "title": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
+   "link": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+   "published": "Wed, 16 Dec 2026 14:23:20 EST",
+   "summary": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play."
+  },
+  {
+   "source": "ESPN",
+   "title": "DOJ: Ex-NBA assistant Jones sold injury info from Lue without Clips coach knowing",
+   "link": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+   "published": "Wed, 16 Dec 2026 14:23:20 EST",
+   "summary": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document."
+  },
+  {
+   "source": "ESPN",
+   "title": "Nuggets' Jokic, Blazers' Morant ejected after late-game scuffle",
+   "link": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
+   "published": "Wed, 16 Dec 2026 14:23:20 EST",
+   "summary": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were both ejected following a late-game scuffle that spilled over into the Portland bench Tuesday night."
+  },
+  {
+   "source": "ESPN",
+   "title": "Wemby scores 15 of Spurs' last 16 points to close out Cavs",
+   "link": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+   "published": "Wed, 16 Dec 2026 14:23:20 EST",
+   "summary": "Victor Wembanyama scored 19 of his 39 points in the fourth quarter -- including 15 of the Spurs' final 16 -- to cap a 117-113 win over the Cavaliers."
+  },
+  {
+   "source": "ESPN",
+   "title": "Ball details 'easy' fit with surging Timberwolves",
+   "link": "https://www.espn.com/nba/story/_/id/50793912/lamelo-ball-details-easy-fit-surging-timberwolves",
+   "published": "Wed, 16 Dec 2026 14:23:20 EST",
+   "summary": "LaMelo Ball called his transition to Minnesota \"very easy,\" in large part due to his relationship with \"long lost brother\" Anthony Edwards."
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83d\udc40 Marks' trade season preview: Players, picks, deals to watch",
+   "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "published": "Wed, 16 Dec 2026 14:23:21 EST",
+   "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA Power Rankings: Who is the most impactful bench player on all 30 teams?",
+   "link": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
+   "published": "Wed, 16 Dec 2026 08:50:40 EST",
+   "summary": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount."
+  },
+  {
+   "source": "ESPN",
+   "title": "What's next for Damian Lillard? Here's everything we know so far",
+   "link": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next",
+   "published": "Wed, 16 Dec 2026 08:52:09 EST",
+   "summary": "Here's what our insiders are hearing about Lillard's condition, what it means for the Blazers and how it might impact the rest of the future Hall of Famer's career."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA buzz: Latest news, updates and intel for the season",
+   "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "published": "Wed, 16 Dec 2026 10:24:59 EST",
+   "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline."
+  },
+  {
+   "source": "ESPN",
+   "title": "Draft lottery projections: Which teams are likely to get the No. 1 pick?",
+   "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
+   "published": "Wed, 16 Dec 2026 10:24:59 EST",
+   "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details."
+  },
+  {
+   "source": "ESPN",
+   "title": "Updated NBA title and MVP odds: Celtics gaining ground; Tatum fourth in MVP race",
+   "link": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds",
+   "published": "Wed, 16 Dec 2026 14:21:16 EST",
+   "summary": "After knocking off the Spurs in the NBA Cup Finals, the Celtics' NBA championship odds are shortening."
+  },
+  {
+   "source": "ESPN",
+   "title": "What happens to Scottie Barnes' numbers when Kawhi Leonard returns?",
+   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50790543/fantasy-basketball-trends-nba-2026-2027",
+   "published": "Tue, 15 Dec 2026 13:48:12 EST",
+   "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy."
   }
  ],
  "games": {
@@ -26290,6 +26402,6 @@
   "picked_total": 3172.0,
   "direct_total": 3172.0,
   "direct_teams": 10,
-  "run_seconds": 4.0
+  "run_seconds": 4.2
  }
 }
