@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:30:35.646468Z",
+ "updated": "2026-12-16T18:40:33.320593Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -5176,7 +5176,7 @@
      "C"
     ],
     "slot": "C",
-    "injury": "ACTIVE",
+    "injury": "DAY_TO_DAY",
     "team": "SAS",
     "avg": {
      "PTS": 38.8,
@@ -12313,7 +12313,7 @@
     "PF"
    ],
    "team": "SAC",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 12.666666666666666,
@@ -22094,6 +22094,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Victor Wembanyama: Questionable Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+   "published": "Wed, 16 Dec 2026 10:32:00 AM PST",
+   "summary": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Day'Ron Sharpe: Available Wednesday",
    "link": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
    "published": "Wed, 16 Dec 2026 10:24:00 AM PST",
@@ -22119,13 +22126,6 @@
    "link": "https://www.rotowire.com//basketball/player/pj-washington-4781",
    "published": "Wed, 16 Dec 2026 9:37:00 AM PST",
    "summary": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Kyrie Irving: Cleared to play Wednesday",
-   "link": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
-   "published": "Wed, 16 Dec 2026 9:35:00 AM PST",
-   "summary": "Irving (thumb) is available for Wednesday's game against the Nets.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26302,6 +26302,6 @@
   "picked_total": 3172.0,
   "direct_total": 3172.0,
   "direct_teams": 10,
-  "run_seconds": 6.3
+  "run_seconds": 3.9
  }
 }
