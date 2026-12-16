@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:00:40.322933Z",
+ "updated": "2026-12-16T15:10:30.499298Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -2769,8 +2769,8 @@
     "elig": [
      "PG"
     ],
-    "slot": "PG",
-    "injury": "ACTIVE",
+    "slot": "UT",
+    "injury": "DAY_TO_DAY",
     "team": "GSW",
     "avg": {
      "PTS": 33.5,
@@ -2944,7 +2944,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "UT",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "LAC",
     "avg": {
@@ -6880,7 +6880,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "DAY_TO_DAY",
     "team": "DAL",
     "avg": {
@@ -6998,7 +6998,7 @@
      "PF",
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "UTA",
     "avg": {
@@ -8217,7 +8217,7 @@
      "SG"
     ],
     "slot": "SG",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "SAS",
     "avg": {
      "PTS": 22.333333333333332,
@@ -11360,30 +11360,6 @@
    "team": "Crackheads",
    "action": "DROPPED",
    "player": "Peyton Watson"
-  },
-  {
-   "date": "2026-12-12T22:15:24.488000",
-   "team": "Momo in Six",
-   "action": "FA ADDED",
-   "player": "Julian Champagnie"
-  },
-  {
-   "date": "2026-12-12T22:15:24.488000",
-   "team": "Momo in Six",
-   "action": "DROPPED",
-   "player": "Aaron Wiggins"
-  },
-  {
-   "date": "2026-12-12T22:15:05.703000",
-   "team": "Momo in Six",
-   "action": "DROPPED",
-   "player": "Grayson Allen"
-  },
-  {
-   "date": "2026-12-12T22:15:05.703000",
-   "team": "Momo in Six",
-   "action": "FA ADDED",
-   "player": "Kelly Oubre Jr."
   }
  ],
  "schedule": {
@@ -19540,7 +19516,7 @@
     "C"
    ],
    "team": "SAS",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 2.6666666666666665,
@@ -22130,6 +22106,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Stephen Curry: Downgraded to questionable",
+   "link": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+   "published": "Wed, 16 Dec 2026 7:07:00 AM PST",
+   "summary": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Donovan Mitchell: Strong all-around effort in loss",
    "link": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
    "published": "Wed, 16 Dec 2026 6:40:00 AM PST",
@@ -22155,13 +22138,6 @@
    "link": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
    "published": "Tue, 15 Dec 2026 11:19:00 PM PST",
    "summary": "Avdija recorded 25 points (5-11 FG, 1-4 3Pt, 14-19 FT), three rebounds, six assists, one steal and two blocks across 37 minutes during Tuesday's 120-111 loss to Denver.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Nikola Jokic: Drops 30 points prior to ejection Tuesday",
-   "link": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
-   "published": "Tue, 15 Dec 2026 11:05:00 PM PST",
-   "summary": "Jokic was ejected from Tuesday's 120-111 win over Portland after an altercation with Ja Morant.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26338,6 +26314,6 @@
   "picked_total": 3172.0,
   "direct_total": 3172.0,
   "direct_teams": 10,
-  "run_seconds": 4.7
+  "run_seconds": 5.6
  }
 }
