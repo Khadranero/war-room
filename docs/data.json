@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:10:22.741838Z",
+ "updated": "2026-12-17T18:20:26.371316Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -6941,7 +6941,7 @@
      "PG"
     ],
     "slot": "UT",
-    "injury": "DAY_TO_DAY",
+    "injury": "OUT",
     "team": "DAL",
     "avg": {
      "PTS": 13.5,
@@ -7413,7 +7413,7 @@
      "SG"
     ],
     "slot": "BE",
-    "injury": "DAY_TO_DAY",
+    "injury": "OUT",
     "team": "IND",
     "avg": {
      "PTS": 20.0,
@@ -14247,7 +14247,7 @@
     "PG"
    ],
    "team": "IND",
-   "injury": "ACTIVE",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 6.25,
@@ -22092,6 +22092,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Kyrie Irving: Ruled out Thursday",
+   "link": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
+   "published": "Thu, 17 Dec 2026 10:14:00 AM PST",
+   "summary": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Ayo Dosunmu: Explodes for 28-point double-double",
    "link": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
    "published": "Thu, 17 Dec 2026 10:05:00 AM PST",
@@ -22117,13 +22124,6 @@
    "link": "https://www.rotowire.com//basketball/player/kevin-durant-2811",
    "published": "Thu, 17 Dec 2026 9:28:00 AM PST",
    "summary": "Durant ended with 21 points (7-14 FG, 0-1 3Pt, 7-8 FT), one rebound, three assists and one steal in 30 minutes during Wednesday's 122-111 victory over Milwaukee.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Tyler Herro: Shooting struggles persist in loss",
-   "link": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
-   "published": "Thu, 17 Dec 2026 9:25:00 AM PST",
-   "summary": "Herro contributed 15 points (5-18 FG, 3-10 3Pt, 2-3 FT), two rebounds, one assist and one block in 28 minutes during Wednesday's 122-111 loss to Houston.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26264,6 +26264,6 @@
   "picked_total": 5830.0,
   "direct_total": 5830.0,
   "direct_teams": 10,
-  "run_seconds": 4.0
+  "run_seconds": 4.8
  }
 }
