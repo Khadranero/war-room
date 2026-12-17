@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:46:39.490389Z",
+ "updated": "2026-12-17T14:50:25.440704Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -3062,7 +3062,7 @@
      "PF"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "BOS",
     "avg": {
      "PTS": 14.0,
@@ -8807,7 +8807,7 @@
      "SG"
     ],
     "slot": "G",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "BOS",
     "avg": {
      "PTS": 18.2,
@@ -12330,7 +12330,7 @@
     "PG"
    ],
    "team": "PHO",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 12.6,
@@ -12651,7 +12651,7 @@
     "SG"
    ],
    "team": "DET",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 13.6,
@@ -22095,6 +22095,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Scottie Barnes: Exits with right knee contusion",
+   "link": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
+   "published": "Thu, 17 Dec 2026 6:47:00 AM PST",
+   "summary": "Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Trey Murphy: Scores 19 points in return",
    "link": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
    "published": "Thu, 17 Dec 2026 3:59:00 AM PST",
@@ -22120,13 +22127,6 @@
    "link": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
    "published": "Thu, 17 Dec 2026 3:52:00 AM PST",
    "summary": "Mitchell provided 18 points (6-15 FG, 3-7 3Pt, 3-4 FT), three rebounds, seven assists and one steal in 34 minutes during Wednesday's 130-112 victory over Orlando.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "James Harden: Leads Cleveland in scoring",
-   "link": "https://www.rotowire.com//basketball/player/james-harden-3018",
-   "published": "Thu, 17 Dec 2026 3:50:00 AM PST",
-   "summary": "Harden finished with 26 points (8-15 FG, 4-8 3Pt, 6-6 FT), four rebounds, seven assists and three steals across 33 minutes during Wednesday's 130-112 victory over the Magic.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26267,6 +26267,6 @@
   "picked_total": 5830.0,
   "direct_total": 5830.0,
   "direct_teams": 10,
-  "run_seconds": 3.1
+  "run_seconds": 4.8
  }
 }
