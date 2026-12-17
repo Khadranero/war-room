@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:40:24.838107Z",
+ "updated": "2026-12-17T15:50:28.995901Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -3119,7 +3119,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "SAC",
     "avg": {
@@ -3465,61 +3465,62 @@
     }
    },
    {
-    "name": "Zach Edey",
-    "pos": "C",
+    "name": "Morez Johnson Jr.",
+    "pos": "PF",
     "elig": [
+     "PF",
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
-    "team": "MEM",
+    "team": "DAL",
     "avg": {
-     "PTS": 9.5,
-     "REB": 7.166666666666667,
-     "AST": 1.0,
-     "STL": 0.3333333333333333,
-     "BLK": 0.5,
+     "PTS": 7.4,
+     "REB": 4.8,
+     "AST": 1.2,
+     "STL": 0.8,
+     "BLK": 0.6,
      "3PM": 0.0,
-     "FG%": 0.53846154,
-     "FT%": 0.88235294,
-     "TO": 0.6666666666666666,
-     "FGM": 3.5,
-     "FGA": 6.5,
-     "FTM": 2.5,
-     "FTA": 2.8333333333333335,
+     "FG%": 0.42857143,
+     "FT%": 0.875,
+     "TO": 0.8,
+     "FGM": 3.0,
+     "FGA": 7.0,
+     "FTM": 1.4,
+     "FTA": 1.6,
      "_src": "2027_last_15"
     },
     "proj": {
-     "PTS": 12.725806451612904,
-     "REB": 10.806451612903226,
-     "AST": 1.1935483870967742,
-     "STL": 0.6935483870967742,
-     "BLK": 1.8064516129032258,
-     "3PM": 0.20967741935483872,
-     "FG%": 0.609,
-     "FT%": 0.751,
-     "TO": 2.096774193548387,
-     "FGM": 5.241935483870968,
-     "FGA": 8.596774193548388,
-     "FTM": 2.032258064516129,
-     "FTA": 2.693548387096774,
+     "PTS": 10.605633802816902,
+     "REB": 5.605633802816901,
+     "AST": 1.6056338028169015,
+     "STL": 0.8028169014084507,
+     "BLK": 0.9014084507042254,
+     "3PM": 0.2676056338028169,
+     "FG%": 0.493,
+     "FT%": 0.755,
+     "TO": 1.0985915492957747,
+     "FGM": 4.0,
+     "FGA": 8.098591549295774,
+     "FTM": 2.3380281690140845,
+     "FTA": 3.0985915492957745,
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 8.863636363636363,
-     "REB": 7.045454545454546,
-     "AST": 0.9090909090909091,
-     "STL": 0.3181818181818182,
-     "BLK": 0.9090909090909091,
-     "3PM": 0.045454545454545456,
-     "FG%": 0.59055118,
-     "FT%": 0.89795918,
-     "TO": 1.1363636363636365,
-     "FGM": 3.409090909090909,
-     "FGA": 5.7727272727272725,
-     "FTM": 2.0,
-     "FTA": 2.227272727272727,
-     "GP": 22.0
+     "PTS": 6.625,
+     "REB": 4.875,
+     "AST": 1.4583333333333333,
+     "STL": 0.7083333333333334,
+     "BLK": 0.25,
+     "3PM": 0.20833333333333334,
+     "FG%": 0.4375,
+     "FT%": 0.75675676,
+     "TO": 1.25,
+     "FGM": 2.625,
+     "FGA": 6.0,
+     "FTM": 1.1666666666666667,
+     "FTA": 1.5416666666666667,
+     "GP": 24.0
     }
    }
   ],
@@ -11210,6 +11211,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-17T15:43:05.717000",
+   "team": "Rubio Bzeit ",
+   "action": "FA ADDED",
+   "player": "Morez Johnson Jr."
+  },
+  {
+   "date": "2026-12-17T15:43:05.717000",
+   "team": "Rubio Bzeit ",
+   "action": "DROPPED",
+   "player": "Zach Edey"
+  },
+  {
    "date": "2026-12-17T12:38:04.204000",
    "team": "Akumpo",
    "action": "FA ADDED",
@@ -12028,6 +12041,64 @@
     "FTM": 2.642857142857143,
     "FTA": 3.107142857142857,
     "GP": 28.0
+   }
+  },
+  {
+   "name": "Zach Edey",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "MEM",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 9.5,
+    "REB": 7.166666666666667,
+    "AST": 1.0,
+    "STL": 0.3333333333333333,
+    "BLK": 0.5,
+    "3PM": 0.0,
+    "FG%": 0.53846154,
+    "FT%": 0.88235294,
+    "TO": 0.6666666666666666,
+    "FGM": 3.5,
+    "FGA": 6.5,
+    "FTM": 2.5,
+    "FTA": 2.8333333333333335,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 12.725806451612904,
+    "REB": 10.806451612903226,
+    "AST": 1.1935483870967742,
+    "STL": 0.6935483870967742,
+    "BLK": 1.8064516129032258,
+    "3PM": 0.20967741935483872,
+    "FG%": 0.609,
+    "FT%": 0.751,
+    "TO": 2.096774193548387,
+    "FGM": 5.241935483870968,
+    "FGA": 8.596774193548388,
+    "FTM": 2.032258064516129,
+    "FTA": 2.693548387096774,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 8.863636363636363,
+    "REB": 7.045454545454546,
+    "AST": 0.9090909090909091,
+    "STL": 0.3181818181818182,
+    "BLK": 0.9090909090909091,
+    "3PM": 0.045454545454545456,
+    "FG%": 0.59055118,
+    "FT%": 0.89795918,
+    "TO": 1.1363636363636365,
+    "FGM": 3.409090909090909,
+    "FGA": 5.7727272727272725,
+    "FTM": 2.0,
+    "FTA": 2.227272727272727,
+    "GP": 22.0
    }
   },
   {
@@ -15770,65 +15841,6 @@
     "_src": "2027_projected"
    },
    "season": {}
-  },
-  {
-   "name": "Morez Johnson Jr.",
-   "pos": "PF",
-   "elig": [
-    "PF",
-    "C"
-   ],
-   "team": "DAL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 7.4,
-    "REB": 4.8,
-    "AST": 1.2,
-    "STL": 0.8,
-    "BLK": 0.6,
-    "3PM": 0.0,
-    "FG%": 0.42857143,
-    "FT%": 0.875,
-    "TO": 0.8,
-    "FGM": 3.0,
-    "FGA": 7.0,
-    "FTM": 1.4,
-    "FTA": 1.6,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 10.605633802816902,
-    "REB": 5.605633802816901,
-    "AST": 1.6056338028169015,
-    "STL": 0.8028169014084507,
-    "BLK": 0.9014084507042254,
-    "3PM": 0.2676056338028169,
-    "FG%": 0.493,
-    "FT%": 0.755,
-    "TO": 1.0985915492957747,
-    "FGM": 4.0,
-    "FGA": 8.098591549295774,
-    "FTM": 2.3380281690140845,
-    "FTA": 3.0985915492957745,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 6.625,
-    "REB": 4.875,
-    "AST": 1.4583333333333333,
-    "STL": 0.7083333333333334,
-    "BLK": 0.25,
-    "3PM": 0.20833333333333334,
-    "FG%": 0.4375,
-    "FT%": 0.75675676,
-    "TO": 1.25,
-    "FGM": 2.625,
-    "FGA": 6.0,
-    "FTM": 1.1666666666666667,
-    "FTA": 1.5416666666666667,
-    "GP": 24.0
-   }
   },
   {
    "name": "D'Angelo Russell",
@@ -22080,6 +22092,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Stephon Castle: Shines with 21 points, eight assists",
+   "link": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
+   "published": "Thu, 17 Dec 2026 7:48:00 AM PST",
+   "summary": "Castle notched 21 points (8-13 FG, 0-3 3Pt, 5-6 FT), two rebounds, eight assists, one block and one steal across 28 minutes during Wednesday's 106-93 win over Toronto.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Dylan Harper: Strong showing in return",
+   "link": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
+   "published": "Thu, 17 Dec 2026 7:44:00 AM PST",
+   "summary": "Harper finished Wednesday's 106-93 win over the Raptors with 17 points (8-18 FG, 1-4 3Pt), four rebounds, seven assists and one steal over 32 minutes.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Miles Bridges: Extends double-digit scoring streak",
    "link": "https://www.rotowire.com//basketball/player/miles-bridges-4383",
    "published": "Thu, 17 Dec 2026 7:30:00 AM PST",
@@ -22098,20 +22124,6 @@
    "link": "https://www.rotowire.com//basketball/player/coby-white-4801",
    "published": "Thu, 17 Dec 2026 7:07:00 AM PST",
    "summary": "White finished Wednesday's 109-86 win over the Clippers with 21 points (8-13 FG, 3-5 3Pt, 2-2 FT), five rebounds and two assists in 28 minutes.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Brook Lopez: Woeful shooting from behind the arc",
-   "link": "https://www.rotowire.com//basketball/player/brook-lopez-2918",
-   "published": "Thu, 17 Dec 2026 7:00:00 AM PST",
-   "summary": "Lopez finished Wednesday's 109-86 loss to the Hornets with seven points (3-12 FG, 1-8 3Pt), three rebounds and two blocks over 22 minutes.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Brandon Ingram: Quiet outing against Charlotte",
-   "link": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
-   "published": "Thu, 17 Dec 2026 6:59:00 AM PST",
-   "summary": "Ingram posted 12 points (4-9 FG, 1-2 3Pt, 3-4 FT), four rebounds and one assist across 26 minutes during Wednesday's 109-86 loss to Charlotte.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22515,6 +22527,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-17T15:43:05.717000",
+   "team": "Rubio Bzeit ",
+   "action": "FA ADDED",
+   "player": "Morez Johnson Jr."
+  },
+  {
+   "date": "2026-12-17T15:43:05.717000",
+   "team": "Rubio Bzeit ",
+   "action": "DROPPED",
+   "player": "Zach Edey"
+  },
   {
    "date": "2026-12-17T12:38:04.204000",
    "team": "Akumpo",
@@ -26102,18 +26126,6 @@
    "team": "Momo in Six",
    "action": "FA ADDED",
    "player": "Tari Eason"
-  },
-  {
-   "date": "2026-10-31T09:21:35.999000",
-   "team": "Akumpo",
-   "action": "FA ADDED",
-   "player": "Dennis Schroder"
-  },
-  {
-   "date": "2026-10-31T09:21:35.999000",
-   "team": "Akumpo",
-   "action": "DROPPED",
-   "player": "Grayson Allen"
   }
  ],
  "pct_hist": {},
@@ -26252,6 +26264,6 @@
   "picked_total": 5830.0,
   "direct_total": 5830.0,
   "direct_teams": 10,
-  "run_seconds": 3.9
+  "run_seconds": 6.2
  }
 }
