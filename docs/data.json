@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:50:25.440704Z",
+ "updated": "2026-12-17T15:00:36.503000Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -2770,7 +2770,7 @@
      "PG"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "GSW",
     "avg": {
      "PTS": 33.5,
@@ -5233,7 +5233,7 @@
      "PG"
     ],
     "slot": "UT",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "MIN",
     "avg": {
      "PTS": 23.6,
@@ -9276,7 +9276,7 @@
      "C"
     ],
     "slot": "UT",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "OKC",
     "avg": {
      "PTS": 6.666666666666667,
@@ -9746,7 +9746,7 @@
      "SF"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "MIL",
     "avg": {
      "PTS": 16.25,
@@ -11096,7 +11096,7 @@
      "PF"
     ],
     "slot": "BE",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "SAS",
     "avg": {
      "PTS": 8.5,
@@ -14409,7 +14409,7 @@
     "SG"
    ],
    "team": "GSW",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 11.666666666666666,
@@ -16902,7 +16902,7 @@
     "SG"
    ],
    "team": "LAL",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 0.0,
@@ -18021,7 +18021,7 @@
     "SF"
    ],
    "team": "TOR",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 13.8,
@@ -19010,7 +19010,7 @@
     "PG"
    ],
    "team": "MIL",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 9.0,
@@ -19623,7 +19623,7 @@
     "C"
    ],
    "team": "SAS",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 2.6666666666666665,
@@ -20200,7 +20200,7 @@
     "SF"
    ],
    "team": "MIL",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 8.8,
@@ -20987,7 +20987,7 @@
     "SF"
    ],
    "team": "LAL",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 6.333333333333333,
@@ -22095,6 +22095,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Darius Garland: Limited production in blowout loss",
+   "link": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+   "published": "Thu, 17 Dec 2026 6:56:00 AM PST",
+   "summary": "Garland logged 10 points (3-9 FG, 2-4 3Pt, 2-3 FT), one rebound, six assists and three steals across 23 minutes during Wednesday's 109-86 loss to the Hornets.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Scottie Barnes: Exits with right knee contusion",
    "link": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
    "published": "Thu, 17 Dec 2026 6:47:00 AM PST",
@@ -22120,13 +22127,6 @@
    "link": "https://www.rotowire.com//basketball/player/jarrett-allen-4122",
    "published": "Thu, 17 Dec 2026 3:53:00 AM PST",
    "summary": "Allen chipped in 14 points (5-9 FG, 4-6 FT), seven rebounds, three assists and one block across 28 minutes during Wednesday's 130-112 win over the Magic.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Donovan Mitchell: Contributes seven assists in win",
-   "link": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
-   "published": "Thu, 17 Dec 2026 3:52:00 AM PST",
-   "summary": "Mitchell provided 18 points (6-15 FG, 3-7 3Pt, 3-4 FT), three rebounds, seven assists and one steal in 34 minutes during Wednesday's 130-112 victory over Orlando.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26267,6 +26267,6 @@
   "picked_total": 5830.0,
   "direct_total": 5830.0,
   "direct_teams": 10,
-  "run_seconds": 4.8
+  "run_seconds": 3.3
  }
 }
