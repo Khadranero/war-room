@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:40:32.044118Z",
+ "updated": "2026-12-18T23:50:26.148226Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -3708,7 +3708,7 @@
      "PF",
      "C"
     ],
-    "slot": "PF",
+    "slot": "C",
     "injury": "ACTIVE",
     "team": "CHA",
     "avg": {
@@ -4176,7 +4176,7 @@
      "SG",
      "SF"
     ],
-    "slot": "G",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
@@ -4235,7 +4235,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "BOS",
     "avg": {
@@ -4288,62 +4288,62 @@
     }
    },
    {
-    "name": "Kelly Oubre Jr.",
+    "name": "Tari Eason",
     "pos": "SF",
     "elig": [
-     "SG",
-     "SF"
+     "SF",
+     "PF"
     ],
-    "slot": "BE",
+    "slot": "PF",
     "injury": "ACTIVE",
-    "team": "IND",
+    "team": "HOU",
     "avg": {
-     "PTS": 16.0,
-     "REB": 4.2,
-     "AST": 0.8,
-     "STL": 1.2,
-     "BLK": 0.8,
-     "3PM": 3.2,
-     "FG%": 0.4516129,
-     "FT%": 0.57142857,
-     "TO": 0.8,
-     "FGM": 5.6,
-     "FGA": 12.4,
-     "FTM": 1.6,
-     "FTA": 2.8,
+     "PTS": 12.0,
+     "REB": 5.6,
+     "AST": 1.4,
+     "STL": 1.0,
+     "BLK": 1.2,
+     "3PM": 1.4,
+     "FG%": 0.64102564,
+     "FT%": 0.6,
+     "TO": 1.6,
+     "FGM": 5.0,
+     "FGA": 7.8,
+     "FTM": 0.6,
+     "FTA": 1.0,
      "_src": "2027_last_15"
     },
     "proj": {
-     "PTS": 12.238805970149254,
-     "REB": 4.402985074626866,
-     "AST": 1.2985074626865671,
-     "STL": 1.1044776119402986,
-     "BLK": 0.5074626865671642,
-     "3PM": 1.1940298507462686,
-     "FG%": 0.458,
-     "FT%": 0.755,
-     "TO": 1.1044776119402986,
-     "FGM": 4.537313432835821,
-     "FGA": 9.895522388059701,
-     "FTM": 1.9701492537313432,
-     "FTA": 2.5970149253731343,
+     "PTS": 10.378787878787879,
+     "REB": 6.106060606060606,
+     "AST": 1.393939393939394,
+     "STL": 1.196969696969697,
+     "BLK": 0.5,
+     "3PM": 1.4242424242424243,
+     "FG%": 0.427,
+     "FT%": 0.769,
+     "TO": 1.303030303030303,
+     "FGM": 4.015151515151516,
+     "FGA": 9.393939393939394,
+     "FTM": 0.9242424242424242,
+     "FTA": 1.196969696969697,
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 13.4,
-     "REB": 3.6,
-     "AST": 1.04,
-     "STL": 0.96,
-     "BLK": 0.88,
-     "3PM": 1.68,
-     "FG%": 0.48971193,
-     "FT%": 0.75342466,
-     "TO": 0.8,
-     "FGM": 4.76,
-     "FGA": 9.72,
-     "FTM": 2.2,
-     "FTA": 2.92,
-     "GP": 25.0
+     "PTS": 10.481481481481481,
+     "REB": 5.777777777777778,
+     "AST": 1.6666666666666667,
+     "STL": 0.9259259259259259,
+     "BLK": 0.9259259259259259,
+     "3PM": 1.1111111111111112,
+     "FG%": 0.49339207,
+     "FT%": 0.85294118,
+     "TO": 1.4074074074074074,
+     "FGM": 4.148148148148148,
+     "FGA": 8.407407407407407,
+     "FTM": 1.0740740740740742,
+     "FTA": 1.2592592592592593,
+     "GP": 27.0
     }
    }
   ],
@@ -7233,7 +7233,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "UTA",
     "avg": {
@@ -7401,65 +7401,6 @@
      "FTM": 2.037037037037037,
      "FTA": 2.6296296296296298,
      "GP": 27.0
-    }
-   },
-   {
-    "name": "Tyrese Haliburton",
-    "pos": "PG",
-    "elig": [
-     "PG",
-     "SG"
-    ],
-    "slot": "BE",
-    "injury": "OUT",
-    "team": "IND",
-    "avg": {
-     "PTS": 20.0,
-     "REB": 2.3333333333333335,
-     "AST": 6.333333333333333,
-     "STL": 0.3333333333333333,
-     "BLK": 1.0,
-     "3PM": 3.3333333333333335,
-     "FG%": 0.48837209,
-     "FT%": 0.88888889,
-     "TO": 2.3333333333333335,
-     "FGM": 7.0,
-     "FGA": 14.333333333333334,
-     "FTM": 2.6666666666666665,
-     "FTA": 3.0,
-     "_src": "2027_last_15"
-    },
-    "proj": {
-     "PTS": 19.166666666666668,
-     "REB": 3.7,
-     "AST": 9.9,
-     "STL": 1.3,
-     "BLK": 0.7,
-     "3PM": 2.9166666666666665,
-     "FG%": 0.475,
-     "FT%": 0.853,
-     "TO": 1.9,
-     "FGM": 6.8,
-     "FGA": 14.3,
-     "FTM": 2.65,
-     "FTA": 3.1,
-     "_src": "2027_projected"
-    },
-    "season": {
-     "PTS": 19.875,
-     "REB": 3.375,
-     "AST": 7.875,
-     "STL": 0.75,
-     "BLK": 0.75,
-     "3PM": 2.75,
-     "FG%": 0.5,
-     "FT%": 0.86206897,
-     "TO": 2.0,
-     "FGM": 7.0,
-     "FGA": 14.0,
-     "FTM": 3.125,
-     "FTA": 3.625,
-     "GP": 8.0
     }
    },
    {
@@ -7701,7 +7642,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "PG",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "DET",
     "avg": {
@@ -7795,6 +7736,65 @@
      "FTM": 1.2272727272727273,
      "FTA": 1.4545454545454546,
      "GP": 22.0
+    }
+   },
+   {
+    "name": "Jalen Green",
+    "pos": "SG",
+    "elig": [
+     "SG",
+     "SF"
+    ],
+    "slot": "UT",
+    "injury": "ACTIVE",
+    "team": "NOP",
+    "avg": {
+     "PTS": 14.8,
+     "REB": 3.4,
+     "AST": 3.4,
+     "STL": 1.0,
+     "BLK": 0.4,
+     "3PM": 1.6,
+     "FG%": 0.42424242,
+     "FT%": 0.66666667,
+     "TO": 1.4,
+     "FGM": 5.6,
+     "FGA": 13.2,
+     "FTM": 2.0,
+     "FTA": 3.0,
+     "_src": "2027_last_15"
+    },
+    "proj": {
+     "PTS": 18.085714285714285,
+     "REB": 3.9,
+     "AST": 3.0,
+     "STL": 0.9,
+     "BLK": 0.3,
+     "3PM": 2.3285714285714287,
+     "FG%": 0.422,
+     "FT%": 0.778,
+     "TO": 2.2,
+     "FGM": 6.671428571428572,
+     "FGA": 15.8,
+     "FTM": 2.414285714285714,
+     "FTA": 3.1,
+     "_src": "2027_projected"
+    },
+    "season": {
+     "PTS": 13.4,
+     "REB": 3.56,
+     "AST": 3.08,
+     "STL": 0.92,
+     "BLK": 0.4,
+     "3PM": 1.28,
+     "FG%": 0.41946309,
+     "FT%": 0.67948718,
+     "TO": 2.08,
+     "FGM": 5.0,
+     "FGA": 11.92,
+     "FTM": 2.12,
+     "FTA": 3.12,
+     "GP": 25.0
     }
    }
   ],
@@ -11193,6 +11193,30 @@
  },
  "activity": [
   {
+   "date": "2026-12-18T23:47:23.259000",
+   "team": "Momo in Six",
+   "action": "FA ADDED",
+   "player": "Tari Eason"
+  },
+  {
+   "date": "2026-12-18T23:47:23.259000",
+   "team": "Momo in Six",
+   "action": "DROPPED",
+   "player": "Kelly Oubre Jr."
+  },
+  {
+   "date": "2026-12-18T23:44:35.135000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Jalen Green"
+  },
+  {
+   "date": "2026-12-18T23:42:48.457000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Tyrese Haliburton"
+  },
+  {
    "date": "2026-12-18T23:34:42.538000",
    "team": "Rubio Bzeit ",
    "action": "DROPPED",
@@ -11335,18 +11359,6 @@
    "team": "Rubio Bzeit ",
    "action": "FA ADDED",
    "player": "Zach Edey"
-  },
-  {
-   "date": "2026-12-16T08:46:49.803000",
-   "team": "Momo in Six",
-   "action": "FA ADDED",
-   "player": "Payton Pritchard"
-  },
-  {
-   "date": "2026-12-16T08:46:49.803000",
-   "team": "Momo in Six",
-   "action": "DROPPED",
-   "player": "Isaiah Stewart"
   }
  ],
  "schedule": {
@@ -11543,6 +11555,65 @@
  },
  "free_agents": [
   {
+   "name": "Tyrese Haliburton",
+   "pos": "PG",
+   "elig": [
+    "PG",
+    "SG"
+   ],
+   "team": "IND",
+   "injury": "OUT",
+   "pct": null,
+   "avg": {
+    "PTS": 20.0,
+    "REB": 2.3333333333333335,
+    "AST": 6.333333333333333,
+    "STL": 0.3333333333333333,
+    "BLK": 1.0,
+    "3PM": 3.3333333333333335,
+    "FG%": 0.48837209,
+    "FT%": 0.88888889,
+    "TO": 2.3333333333333335,
+    "FGM": 7.0,
+    "FGA": 14.333333333333334,
+    "FTM": 2.6666666666666665,
+    "FTA": 3.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 19.166666666666668,
+    "REB": 3.7,
+    "AST": 9.9,
+    "STL": 1.3,
+    "BLK": 0.7,
+    "3PM": 2.9166666666666665,
+    "FG%": 0.475,
+    "FT%": 0.853,
+    "TO": 1.9,
+    "FGM": 6.8,
+    "FGA": 14.3,
+    "FTM": 2.65,
+    "FTA": 3.1,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 19.875,
+    "REB": 3.375,
+    "AST": 7.875,
+    "STL": 0.75,
+    "BLK": 0.75,
+    "3PM": 2.75,
+    "FG%": 0.5,
+    "FT%": 0.86206897,
+    "TO": 2.0,
+    "FGM": 7.0,
+    "FGA": 14.0,
+    "FTM": 3.125,
+    "FTA": 3.625,
+    "GP": 8.0
+   }
+  },
+  {
    "name": "Kawhi Leonard",
    "pos": "SF",
    "elig": [
@@ -11658,65 +11729,6 @@
     "FTM": 0.4074074074074074,
     "FTA": 0.5925925925925926,
     "GP": 27.0
-   }
-  },
-  {
-   "name": "Jalen Green",
-   "pos": "SG",
-   "elig": [
-    "SG",
-    "SF"
-   ],
-   "team": "NOP",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 14.8,
-    "REB": 3.4,
-    "AST": 3.4,
-    "STL": 1.0,
-    "BLK": 0.4,
-    "3PM": 1.6,
-    "FG%": 0.42424242,
-    "FT%": 0.66666667,
-    "TO": 1.4,
-    "FGM": 5.6,
-    "FGA": 13.2,
-    "FTM": 2.0,
-    "FTA": 3.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 18.085714285714285,
-    "REB": 3.9,
-    "AST": 3.0,
-    "STL": 0.9,
-    "BLK": 0.3,
-    "3PM": 2.3285714285714287,
-    "FG%": 0.422,
-    "FT%": 0.778,
-    "TO": 2.2,
-    "FGM": 6.671428571428572,
-    "FGA": 15.8,
-    "FTM": 2.414285714285714,
-    "FTA": 3.1,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 13.4,
-    "REB": 3.56,
-    "AST": 3.08,
-    "STL": 0.92,
-    "BLK": 0.4,
-    "3PM": 1.28,
-    "FG%": 0.41946309,
-    "FT%": 0.67948718,
-    "TO": 2.08,
-    "FGM": 5.0,
-    "FGA": 11.92,
-    "FTM": 2.12,
-    "FTA": 3.12,
-    "GP": 25.0
    }
   },
   {
@@ -12921,6 +12933,65 @@
    }
   },
   {
+   "name": "Kelly Oubre Jr.",
+   "pos": "SF",
+   "elig": [
+    "SG",
+    "SF"
+   ],
+   "team": "IND",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 16.0,
+    "REB": 4.2,
+    "AST": 0.8,
+    "STL": 1.2,
+    "BLK": 0.8,
+    "3PM": 3.2,
+    "FG%": 0.4516129,
+    "FT%": 0.57142857,
+    "TO": 0.8,
+    "FGM": 5.6,
+    "FGA": 12.4,
+    "FTM": 1.6,
+    "FTA": 2.8,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 12.238805970149254,
+    "REB": 4.402985074626866,
+    "AST": 1.2985074626865671,
+    "STL": 1.1044776119402986,
+    "BLK": 0.5074626865671642,
+    "3PM": 1.1940298507462686,
+    "FG%": 0.458,
+    "FT%": 0.755,
+    "TO": 1.1044776119402986,
+    "FGM": 4.537313432835821,
+    "FGA": 9.895522388059701,
+    "FTM": 1.9701492537313432,
+    "FTA": 2.5970149253731343,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 13.4,
+    "REB": 3.6,
+    "AST": 1.04,
+    "STL": 0.96,
+    "BLK": 0.88,
+    "3PM": 1.68,
+    "FG%": 0.48971193,
+    "FT%": 0.75342466,
+    "TO": 0.8,
+    "FGM": 4.76,
+    "FGA": 9.72,
+    "FTM": 2.2,
+    "FTA": 2.92,
+    "GP": 25.0
+   }
+  },
+  {
    "name": "Paul Reed",
    "pos": "C",
    "elig": [
@@ -13094,65 +13165,6 @@
     "FTM": 2.392857142857143,
     "FTA": 3.142857142857143,
     "GP": 28.0
-   }
-  },
-  {
-   "name": "Tari Eason",
-   "pos": "SF",
-   "elig": [
-    "SF",
-    "PF"
-   ],
-   "team": "HOU",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 12.0,
-    "REB": 5.6,
-    "AST": 1.4,
-    "STL": 1.0,
-    "BLK": 1.2,
-    "3PM": 1.4,
-    "FG%": 0.64102564,
-    "FT%": 0.6,
-    "TO": 1.6,
-    "FGM": 5.0,
-    "FGA": 7.8,
-    "FTM": 0.6,
-    "FTA": 1.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 10.378787878787879,
-    "REB": 6.106060606060606,
-    "AST": 1.393939393939394,
-    "STL": 1.196969696969697,
-    "BLK": 0.5,
-    "3PM": 1.4242424242424243,
-    "FG%": 0.427,
-    "FT%": 0.769,
-    "TO": 1.303030303030303,
-    "FGM": 4.015151515151516,
-    "FGA": 9.393939393939394,
-    "FTM": 0.9242424242424242,
-    "FTA": 1.196969696969697,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 10.481481481481481,
-    "REB": 5.777777777777778,
-    "AST": 1.6666666666666667,
-    "STL": 0.9259259259259259,
-    "BLK": 0.9259259259259259,
-    "3PM": 1.1111111111111112,
-    "FG%": 0.49339207,
-    "FT%": 0.85294118,
-    "TO": 1.4074074074074074,
-    "FGM": 4.148148148148148,
-    "FGA": 8.407407407407407,
-    "FTM": 1.0740740740740742,
-    "FTA": 1.2592592592592593,
-    "GP": 27.0
    }
   },
   {
@@ -21638,7 +21650,7 @@
     "C"
    ],
    "team": "HOU",
-   "injury": "DAY_TO_DAY",
+   "injury": "OUT",
    "pct": null,
    "avg": {
     "PTS": 4.25,
@@ -22095,6 +22107,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Aday Mara: Headed to bench",
+   "link": "https://www.rotowire.com//basketball/player/aday-mara-6932",
+   "published": "Fri, 18 Dec 2026 3:42:00 PM PST",
+   "summary": "Mara will come off the bench in Friday's game against the Hornets, Justin Martinez of The Oklahoman reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Dennis Schroder: Starting Friday",
+   "link": "https://www.rotowire.com//basketball/player/dennis-schroder-3444",
+   "published": "Fri, 18 Dec 2026 3:38:00 PM PST",
+   "summary": "Schroder will start Friday against the Thunder.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Payton Pritchard: Available to play",
    "link": "https://www.rotowire.com//basketball/player/payton-pritchard-5131",
    "published": "Fri, 18 Dec 2026 3:34:00 PM PST",
@@ -22113,20 +22139,6 @@
    "link": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
    "published": "Fri, 18 Dec 2026 3:20:00 PM PST",
    "summary": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Anthony Davis: Out Friday",
-   "link": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-   "published": "Fri, 18 Dec 2026 3:08:00 PM PST",
-   "summary": "Davis (back) has been ruled out for Friday's game against the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Wendell Carter: Won't play Friday",
-   "link": "https://www.rotowire.com//basketball/player/wendell-carter-4407",
-   "published": "Fri, 18 Dec 2026 3:07:00 PM PST",
-   "summary": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22520,6 +22532,30 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-18T23:47:23.259000",
+   "team": "Momo in Six",
+   "action": "FA ADDED",
+   "player": "Tari Eason"
+  },
+  {
+   "date": "2026-12-18T23:47:23.259000",
+   "team": "Momo in Six",
+   "action": "DROPPED",
+   "player": "Kelly Oubre Jr."
+  },
+  {
+   "date": "2026-12-18T23:44:35.135000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Jalen Green"
+  },
+  {
+   "date": "2026-12-18T23:42:48.457000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Tyrese Haliburton"
+  },
   {
    "date": "2026-12-18T23:34:42.538000",
    "team": "Rubio Bzeit ",
@@ -26095,30 +26131,6 @@
    "team": "Akumpo",
    "action": "FA ADDED",
    "player": "Jalen Suggs"
-  },
-  {
-   "date": "2026-11-01T09:15:38.149000",
-   "team": "AllThisToBeatLeGoat",
-   "action": "DROPPED",
-   "player": "Pelle Larsson"
-  },
-  {
-   "date": "2026-11-01T09:15:38.149000",
-   "team": "AllThisToBeatLeGoat",
-   "action": "FA ADDED",
-   "player": "Keon Ellis"
-  },
-  {
-   "date": "2026-11-01T09:15:01.186000",
-   "team": "AllThisToBeatLeGoat",
-   "action": "DROPPED",
-   "player": "Khaman Maluach"
-  },
-  {
-   "date": "2026-11-01T09:15:01.186000",
-   "team": "AllThisToBeatLeGoat",
-   "action": "FA ADDED",
-   "player": "Isaiah Jackson"
   }
  ],
  "pct_hist": {},
@@ -26257,6 +26269,6 @@
   "picked_total": 6647.0,
   "direct_total": 6647.0,
   "direct_teams": 10,
-  "run_seconds": 4.8
+  "run_seconds": 4.6
  }
 }
