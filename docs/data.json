@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:50:27.266738Z",
+ "updated": "2026-12-18T09:00:52.143452Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -8562,61 +8562,46 @@
     }
    },
    {
-    "name": "Obi Toppin",
-    "pos": "PF",
+    "name": "Mo Bamba",
+    "pos": "C",
     "elig": [
-     "PF"
+     "C"
     ],
     "slot": "BE",
     "injury": "ACTIVE",
-    "team": "IND",
+    "team": "UTA",
     "avg": {
-     "PTS": 10.5,
-     "REB": 3.6666666666666665,
-     "AST": 1.8333333333333333,
-     "STL": 1.0,
-     "BLK": 0.3333333333333333,
-     "3PM": 2.0,
-     "FG%": 0.55813953,
-     "FT%": 0.75,
-     "TO": 1.5,
-     "FGM": 4.0,
-     "FGA": 7.166666666666667,
-     "FTM": 0.5,
-     "FTA": 0.6666666666666666,
+     "PTS": 0.6666666666666666,
+     "REB": 0.3333333333333333,
+     "AST": 0.3333333333333333,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.5,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.3333333333333333,
+     "FGA": 0.6666666666666666,
+     "FTM": 0.0,
+     "FTA": 0.0,
      "_src": "2027_last_15"
     },
-    "proj": {
-     "PTS": 10.587301587301587,
-     "REB": 4.0,
-     "AST": 1.6984126984126984,
-     "STL": 0.6031746031746031,
-     "BLK": 0.3968253968253968,
-     "3PM": 1.3492063492063493,
-     "FG%": 0.542,
-     "FT%": 0.798,
-     "TO": 0.9047619047619048,
-     "FGM": 4.063492063492063,
-     "FGA": 7.507936507936508,
-     "FTM": 1.1111111111111112,
-     "FTA": 1.3968253968253967,
-     "_src": "2027_projected"
-    },
+    "proj": {},
     "season": {
-     "PTS": 11.083333333333334,
-     "REB": 3.875,
-     "AST": 1.5,
-     "STL": 0.375,
-     "BLK": 0.20833333333333334,
-     "3PM": 1.5,
-     "FG%": 0.50251256,
-     "FT%": 0.78947368,
-     "TO": 1.0,
-     "FGM": 4.166666666666667,
-     "FGA": 8.291666666666666,
-     "FTM": 1.25,
-     "FTA": 1.5833333333333333,
-     "GP": 24.0
+     "PTS": 6.947368421052632,
+     "REB": 5.578947368421052,
+     "AST": 0.8947368421052632,
+     "STL": 0.2631578947368421,
+     "BLK": 1.368421052631579,
+     "3PM": 0.3684210526315789,
+     "FG%": 0.68292683,
+     "FT%": 0.56521739,
+     "TO": 0.7368421052631579,
+     "FGM": 2.9473684210526314,
+     "FGA": 4.315789473684211,
+     "FTM": 0.6842105263157895,
+     "FTA": 1.2105263157894737,
+     "GP": 19.0
     }
    }
   ],
@@ -9685,7 +9670,7 @@
      "PF",
      "C"
     ],
-    "slot": "UT",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "NOP",
     "avg": {
@@ -9803,7 +9788,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "ORL",
     "avg": {
@@ -9919,7 +9904,7 @@
      "SG",
      "SF"
     ],
-    "slot": "SG",
+    "slot": "BE",
     "injury": "OUT",
     "team": "TOR",
     "avg": {
@@ -9977,7 +9962,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "MIN",
     "avg": {
@@ -10034,7 +10019,7 @@
     "elig": [
      "SF"
     ],
-    "slot": "F",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "LAL",
     "avg": {
@@ -10093,7 +10078,7 @@
      "PG",
      "SG"
     ],
-    "slot": "PG",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "MIN",
     "avg": {
@@ -10152,7 +10137,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "PHO",
     "avg": {
@@ -11208,6 +11193,18 @@
   ]
  },
  "activity": [
+  {
+   "date": "2026-12-18T08:51:03.974000",
+   "team": "Real Men Eat Ass(ouad)",
+   "action": "DROPPED",
+   "player": "Obi Toppin"
+  },
+  {
+   "date": "2026-12-18T08:51:03.974000",
+   "team": "Real Men Eat Ass(ouad)",
+   "action": "FA ADDED",
+   "player": "Mo Bamba"
+  },
   {
    "date": "2026-12-18T05:31:53.513000",
    "team": "Team Batrouni",
@@ -14392,6 +14389,64 @@
    }
   },
   {
+   "name": "Obi Toppin",
+   "pos": "PF",
+   "elig": [
+    "PF"
+   ],
+   "team": "IND",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 10.5,
+    "REB": 3.6666666666666665,
+    "AST": 1.8333333333333333,
+    "STL": 1.0,
+    "BLK": 0.3333333333333333,
+    "3PM": 2.0,
+    "FG%": 0.55813953,
+    "FT%": 0.75,
+    "TO": 1.5,
+    "FGM": 4.0,
+    "FGA": 7.166666666666667,
+    "FTM": 0.5,
+    "FTA": 0.6666666666666666,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 10.587301587301587,
+    "REB": 4.0,
+    "AST": 1.6984126984126984,
+    "STL": 0.6031746031746031,
+    "BLK": 0.3968253968253968,
+    "3PM": 1.3492063492063493,
+    "FG%": 0.542,
+    "FT%": 0.798,
+    "TO": 0.9047619047619048,
+    "FGM": 4.063492063492063,
+    "FGA": 7.507936507936508,
+    "FTM": 1.1111111111111112,
+    "FTA": 1.3968253968253967,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 11.083333333333334,
+    "REB": 3.875,
+    "AST": 1.5,
+    "STL": 0.375,
+    "BLK": 0.20833333333333334,
+    "3PM": 1.5,
+    "FG%": 0.50251256,
+    "FT%": 0.78947368,
+    "TO": 1.0,
+    "FGM": 4.166666666666667,
+    "FGA": 8.291666666666666,
+    "FTM": 1.25,
+    "FTA": 1.5833333333333333,
+    "GP": 24.0
+   }
+  },
+  {
    "name": "Keaton Wagler",
    "pos": "PG",
    "elig": [
@@ -16079,49 +16134,6 @@
     "FTM": 1.3636363636363635,
     "FTA": 1.6818181818181819,
     "GP": 22.0
-   }
-  },
-  {
-   "name": "Mo Bamba",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "UTA",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 0.6666666666666666,
-    "REB": 0.3333333333333333,
-    "AST": 0.3333333333333333,
-    "STL": 0.0,
-    "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 0.5,
-    "FT%": 0.0,
-    "TO": 0.0,
-    "FGM": 0.3333333333333333,
-    "FGA": 0.6666666666666666,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 6.947368421052632,
-    "REB": 5.578947368421052,
-    "AST": 0.8947368421052632,
-    "STL": 0.2631578947368421,
-    "BLK": 1.368421052631579,
-    "3PM": 0.3684210526315789,
-    "FG%": 0.68292683,
-    "FT%": 0.56521739,
-    "TO": 0.7368421052631579,
-    "FGM": 2.9473684210526314,
-    "FGA": 4.315789473684211,
-    "FTM": 0.6842105263157895,
-    "FTA": 1.2105263157894737,
-    "GP": 19.0
    }
   },
   {
@@ -22100,6 +22112,132 @@
    "link": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
    "published": "Thu, 17 Dec 2026 6:49:00 PM PST",
    "summary": "Flagg finished with 19 points (7-20 FG, 1-4 3Pt, 4-4 FT), 13 rebounds, 13 assists, one steal and two blocks over 39 minutes in Thursday's 111-108 loss to Philadelphia.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "ESPN",
+   "title": "Inside the NBA's deal with Kawhi Leonard that iced out Steve Ballmer and the Clippers",
+   "link": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+   "published": "Thu, 17 Dec 2026 18:06:41 EST",
+   "summary": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all."
+  },
+  {
+   "source": "ESPN",
+   "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+   "link": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+   "published": "Fri, 18 Dec 2026 00:56:28 EST",
+   "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks."
+  },
+  {
+   "source": "ESPN",
+   "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+   "link": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+   "published": "Fri, 18 Dec 2026 00:56:28 EST",
+   "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN."
+  },
+  {
+   "source": "ESPN",
+   "title": "Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'",
+   "link": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
+   "published": "Fri, 18 Dec 2026 00:56:29 EST",
+   "summary": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA to hold annual preseason game in Doha amid Europe league ambitions",
+   "link": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
+   "published": "Fri, 18 Dec 2026 00:56:28 EST",
+   "summary": "The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed European league."
+  },
+  {
+   "source": "ESPN",
+   "title": "Raptors lose Kawhi for at least 2 months after knee procedure",
+   "link": "https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure",
+   "published": "Fri, 18 Dec 2026 00:56:28 EST",
+   "summary": "Raptors star Kawhi Leonard underwent an arthroscopic procedure to address his swelling left knee and will miss at least two months, the team announced Thursday."
+  },
+  {
+   "source": "ESPN",
+   "title": "Celtics re-sign president of basketball ops Stevens to multiyear extension",
+   "link": "https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension",
+   "published": "Fri, 18 Dec 2026 00:56:28 EST",
+   "summary": "The Celtics have re-signed president of basketball operations Brad Stevens to a multiyear extension, continuing his ties to the franchise for a 15th season and beyond."
+  },
+  {
+   "source": "ESPN",
+   "title": "Nuggets' Jokic, Blazers' Morant fined $25K each for late-game scuffle",
+   "link": "https://www.espn.com/nba/story/_/id/50809853/nuggets-nikol-jokic-blazers-ja-morant-fined-25k-each",
+   "published": "Fri, 18 Dec 2026 00:56:28 EST",
+   "summary": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were each fined $25,000 by the NBA for their roles in a late-game scuffle Tuesday night."
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83d\udc40 Marks' trade season preview: Players, picks, deals to watch",
+   "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "published": "Fri, 18 Dec 2026 00:56:29 EST",
+   "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams."
+  },
+  {
+   "source": "ESPN",
+   "title": "Grades for the Nuggets-Clippers trade: How much does Aaron Gordon have left?",
+   "link": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
+   "published": "Thu, 17 Dec 2026 14:29:34 EST",
+   "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn."
+  },
+  {
+   "source": "ESPN",
+   "title": "2027 NBA draft rankings: Updated top 100 prospects",
+   "link": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
+   "published": "Thu, 17 Dec 2026 05:32:53 EST",
+   "summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?"
+  },
+  {
+   "source": "ESPN",
+   "title": "Is Jeff Teague the same coach his players hear on the podcast?",
+   "link": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
+   "published": "Thu, 17 Dec 2026 09:33:54 EST",
+   "summary": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?"
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA expansion is coming to Las Vegas and Seattle: Everything we know right now",
+   "link": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
+   "published": "Thu, 17 Dec 2026 17:43:16 EST",
+   "summary": "The NBA is expected to approve ownership groups for Las Vegas and Seattle expansion. Here's what that means for the league and cities involved."
+  },
+  {
+   "source": "ESPN",
+   "title": "The fight life of Celtics coach Joe Mazzulla",
+   "link": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc",
+   "published": "Wed, 16 Dec 2026 18:46:59 EST",
+   "summary": "Mazzulla's dedication to MMA is the perfect window into his quest to get better as an NBA coach."
+  },
+  {
+   "source": "ESPN",
+   "title": "Is Keaton Wagler the biggest winner of the Aaron Gordon trade?",
+   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50809277/fantasy-basketball-trade-aaron-gordon-nuggets",
+   "published": "Thu, 17 Dec 2026 11:11:24 EST",
+   "summary": "Eric Moody outlines the fantasy impact on both the Nuggets and Clippers following their trade."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA Power Rankings: Who is the most impactful bench player on all 30 teams?",
+   "link": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
+   "published": "Thu, 17 Dec 2026 01:43:23 EST",
+   "summary": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount."
+  },
+  {
+   "source": "ESPN",
+   "title": "Draft lottery projections: Which teams are likely to get the No. 1 pick?",
+   "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
+   "published": "Thu, 17 Dec 2026 01:43:22 EST",
+   "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details."
+  },
+  {
+   "source": "ESPN",
+   "title": "What's next for Damian Lillard? Here's everything we know so far",
+   "link": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next",
+   "published": "Wed, 16 Dec 2026 15:43:36 EST",
+   "summary": "Here's what our insiders are hearing about Lillard's condition, what it means for the Blazers and how it might impact the rest of the future Hall of Famer's career."
   }
  ],
  "games": {
@@ -22493,6 +22631,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-18T08:51:03.974000",
+   "team": "Real Men Eat Ass(ouad)",
+   "action": "DROPPED",
+   "player": "Obi Toppin"
+  },
+  {
+   "date": "2026-12-18T08:51:03.974000",
+   "team": "Real Men Eat Ass(ouad)",
+   "action": "FA ADDED",
+   "player": "Mo Bamba"
+  },
   {
    "date": "2026-12-18T05:31:53.513000",
    "team": "Team Batrouni",
@@ -26080,18 +26230,6 @@
    "team": "Pasta Warriors",
    "action": "FA ADDED",
    "player": "Kel'el Ware"
-  },
-  {
-   "date": "2026-11-01T09:09:33.008000",
-   "team": "Pasta Warriors",
-   "action": "DROPPED",
-   "player": "Draymond Green"
-  },
-  {
-   "date": "2026-11-01T06:40:23.205000",
-   "team": "Crackheads",
-   "action": "DROPPED",
-   "player": "Jaxson Hayes"
   }
  ],
  "pct_hist": {},
@@ -26230,6 +26368,6 @@
   "picked_total": 6647.0,
   "direct_total": 6647.0,
   "direct_teams": 10,
-  "run_seconds": 4.3
+  "run_seconds": 2.5
  }
 }
