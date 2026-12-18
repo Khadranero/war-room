@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:50:28.066571Z",
+ "updated": "2026-12-18T23:00:37.250223Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -6940,7 +6940,7 @@
      "PG"
     ],
     "slot": "IR",
-    "injury": "DAY_TO_DAY",
+    "injury": "OUT",
     "team": "DAL",
     "avg": {
      "PTS": 13.0,
@@ -8732,7 +8732,7 @@
      "C"
     ],
     "slot": "PF",
-    "injury": "ACTIVE",
+    "injury": "DAY_TO_DAY",
     "team": "WAS",
     "avg": {
      "PTS": 23.166666666666668,
@@ -10523,7 +10523,7 @@
      "C"
     ],
     "slot": "BE",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "WAS",
     "avg": {
      "PTS": 7.833333333333333,
@@ -15880,7 +15880,7 @@
     "SG"
    ],
    "team": "NYK",
-   "injury": "ACTIVE",
+   "injury": "OUT",
    "pct": null,
    "avg": {
     "PTS": 13.8,
@@ -22095,6 +22095,27 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Anthony Davis: Questionable for Friday",
+   "link": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+   "published": "Fri, 18 Dec 2026 2:55:00 PM PST",
+   "summary": "Davis is questionable for Friday's game against the Knicks due to back spasms.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Alex Sarr: Available to play",
+   "link": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
+   "published": "Fri, 18 Dec 2026 2:52:00 PM PST",
+   "summary": "Sarr (illness) is available for Friday's game versus the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Landry Shamet: Ruled out for Friday",
+   "link": "https://www.rotowire.com//basketball/player/landry-shamet-4414",
+   "published": "Fri, 18 Dec 2026 2:50:00 PM PST",
+   "summary": "Shamet won't play Friday against the Wizards due to a right calf injury.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Aaron Gordon: Plans to play Sunday",
    "link": "https://www.rotowire.com//basketball/player/aaron-gordon-3577",
    "published": "Fri, 18 Dec 2026 2:44:00 PM PST",
@@ -22106,27 +22127,6 @@
    "link": "https://www.rotowire.com//basketball/player/coby-white-4801",
    "published": "Fri, 18 Dec 2026 2:30:00 PM PST",
    "summary": "Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Collin Murray-Boyles: Available to play",
-   "link": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-   "published": "Fri, 18 Dec 2026 2:25:00 PM PST",
-   "summary": "Murray-Boyles (shin) is available for Friday's game versus the Warriors, Vivek Jacob of the Raptors' official site reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jrue Holiday: Questionable for Saturday",
-   "link": "https://www.rotowire.com//basketball/player/jrue-holiday-3029",
-   "published": "Fri, 18 Dec 2026 2:05:00 PM PST",
-   "summary": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Tyrese Haliburton: Facing another extended absence",
-   "link": "https://www.rotowire.com//basketball/player/tyrese-haliburton-5114",
-   "published": "Fri, 18 Dec 2026 12:04:00 PM PST",
-   "summary": "Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26257,6 +26257,6 @@
   "picked_total": 6647.0,
   "direct_total": 6647.0,
   "direct_teams": 10,
-  "run_seconds": 3.7
+  "run_seconds": 4.3
  }
 }
