@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:00:38.505868Z",
+ "updated": "2026-12-19T19:10:28.113928Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -5411,7 +5411,7 @@
      "SF",
      "PF"
     ],
-    "slot": "F",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "UTA",
     "avg": {
@@ -5528,7 +5528,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "BKN",
     "avg": {
@@ -11354,12 +11354,6 @@
    "team": "Real Men Eat Ass(ouad)",
    "action": "DROPPED",
    "player": "Cameron Johnson"
-  },
-  {
-   "date": "2026-12-16T23:50:50.052000",
-   "team": "Wembelieve I can fly",
-   "action": "DROPPED",
-   "player": "Jalen Green"
   }
  ],
  "schedule": {
@@ -13469,7 +13463,7 @@
     "SG"
    ],
    "team": "DEN",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 2.25,
@@ -26252,6 +26246,6 @@
   "picked_total": 9293.0,
   "direct_total": 9293.0,
   "direct_teams": 10,
-  "run_seconds": 5.4
+  "run_seconds": 4.5
  }
 }
