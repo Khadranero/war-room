@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:50:30.837884Z",
+ "updated": "2026-12-19T04:00:45.372274Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -4535,20 +4535,20 @@
     "injury": "OUT",
     "team": "POR",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.35,
-     "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 23.75,
+     "REB": 3.75,
+     "AST": 3.75,
+     "STL": 0.75,
+     "BLK": 0.25,
+     "3PM": 3.0,
+     "FG%": 0.37681159,
+     "FT%": 0.96875,
+     "TO": 1.75,
+     "FGM": 6.5,
+     "FGA": 17.25,
+     "FTM": 7.75,
+     "FTA": 8.0,
+     "_src": "2027_last_30"
     },
     "proj": {
      "PTS": 21.661538461538463,
@@ -6472,20 +6472,20 @@
     "injury": "OUT",
     "team": "ATL",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.5,
-     "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 14.5,
+     "REB": 3.0714285714285716,
+     "AST": 3.857142857142857,
+     "STL": 1.1428571428571428,
+     "BLK": 0.5,
+     "3PM": 1.7857142857142858,
+     "FG%": 0.43274854,
+     "FT%": 0.88235294,
+     "TO": 1.8571428571428572,
+     "FGM": 5.285714285714286,
+     "FGA": 12.214285714285714,
+     "FTM": 2.142857142857143,
+     "FTA": 2.4285714285714284,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 19.078125,
@@ -22130,6 +22130,27 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Mikel Brown: Drains four triples vs. Orlando",
+   "link": "https://www.rotowire.com//basketball/player/mikel-brown-6929",
+   "published": "Fri, 18 Dec 2026 7:56:00 PM PST",
+   "summary": "Brown posted 20 points (8-19 FG, 4-10 3Pt), four assists, two rebounds and one steal over 32 minutes during Friday's 101-97 loss to the Magic.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Donovan Mitchell: Strikes for 26 points in loss",
+   "link": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
+   "published": "Fri, 18 Dec 2026 7:49:00 PM PST",
+   "summary": "Mitchell amassed 26 points (10-19 FG, 2-7 3Pt, 4-5 FT), three rebounds, three assists and one steal across 35 minutes in Friday's 118-109 loss to Detroit.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Devin Booker: Propels Suns past Bucks",
+   "link": "https://www.rotowire.com//basketball/player/devin-booker-3711",
+   "published": "Fri, 18 Dec 2026 7:48:00 PM PST",
+   "summary": "Booker put up 34 points (11-26 FG, 6-9 3Pt, 6-10 FT), seven rebounds and six assists over 36 minutes during Friday's 119-113 win over the Bucks.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Jalen Brunson: Spurs late rally in narrow loss",
    "link": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
    "published": "Fri, 18 Dec 2026 7:41:00 PM PST",
@@ -22143,25 +22164,130 @@
    "summary": "Thompson notched 18 points (6-9 FG, 6-8 FT), 13 rebounds, four assists and one steal across 31 minutes in Friday's 118-109 win over the Cavaliers.\n\n        Visit RotoWire.com for more analysis on this update."
   },
   {
-   "source": "RotoWire",
-   "title": "Julius Randle: Leads Nets with 24 points",
-   "link": "https://www.rotowire.com//basketball/player/julius-randle-3574",
-   "published": "Fri, 18 Dec 2026 7:28:00 PM PST",
-   "summary": "Randle logged 24 points (9-19 FG, 3-7 3Pt, 3-4 FT), nine rebounds and three assists over 37 minutes during Friday's 101-97 loss to the Magic.\n\n        Visit RotoWire.com for more analysis on this update."
+   "source": "ESPN",
+   "title": "Is Luka's historic dominance sustainable? Should the Lakers even want it to be?",
+   "link": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage",
+   "published": "Fri, 18 Dec 2026 20:53:45 EST",
+   "summary": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?"
   },
   {
-   "source": "RotoWire",
-   "title": "Jayson Tatum: Drops 35-point double-double in win",
-   "link": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
-   "published": "Fri, 18 Dec 2026 7:28:00 PM PST",
-   "summary": "Tatum recorded 35 points (11-21 FG, 7-11 3Pt, 6-6 FT), 11 assists, six rebounds and two steals across 30 minutes in Friday's 144-129 win over the Jazz.\n\n        Visit RotoWire.com for more analysis on this update."
+   "source": "ESPN",
+   "title": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
+   "link": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
+   "published": "Fri, 18 Dec 2026 15:02:09 EST",
+   "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania."
   },
   {
-   "source": "RotoWire",
-   "title": "AJ Dybantsa: Posts 18 points in narrow win",
-   "link": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
-   "published": "Fri, 18 Dec 2026 7:28:00 PM PST",
-   "summary": "Dybantsa contributed 18 points (5-14 FG, 3-6 3Pt, 5-6 FT), six rebounds and two assists in 36 minutes during Friday's 108-105 win over the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
+   "source": "ESPN",
+   "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
+   "link": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+   "published": "Fri, 18 Dec 2026 15:02:09 EST",
+   "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks."
+  },
+  {
+   "source": "ESPN",
+   "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+   "link": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+   "published": "Fri, 18 Dec 2026 15:02:09 EST",
+   "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN."
+  },
+  {
+   "source": "ESPN",
+   "title": "Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'",
+   "link": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
+   "published": "Fri, 18 Dec 2026 15:02:09 EST",
+   "summary": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA to hold annual preseason game in Doha amid Europe league ambitions",
+   "link": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
+   "published": "Fri, 18 Dec 2026 15:02:09 EST",
+   "summary": "The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed European league."
+  },
+  {
+   "source": "ESPN",
+   "title": "Raptors lose Kawhi for at least 2 months after knee procedure",
+   "link": "https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure",
+   "published": "Fri, 18 Dec 2026 15:02:09 EST",
+   "summary": "Raptors star Kawhi Leonard underwent an arthroscopic procedure to address his swelling left knee and will miss at least two months, the team announced Thursday."
+  },
+  {
+   "source": "ESPN",
+   "title": "Sources: NBA, union negotiated minimized Kawhi punishment",
+   "link": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+   "published": "Fri, 18 Dec 2026 15:02:09 EST",
+   "summary": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all."
+  },
+  {
+   "source": "ESPN",
+   "title": "Nuggets' Jokic, Blazers' Morant fined $25K each for late-game scuffle",
+   "link": "https://www.espn.com/nba/story/_/id/50809853/nuggets-nikol-jokic-blazers-ja-morant-fined-25k-each",
+   "published": "Fri, 18 Dec 2026 15:02:09 EST",
+   "summary": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were each fined $25,000 by the NBA for their roles in a late-game scuffle Tuesday night."
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83d\udc40 Marks' trade season preview: Players, picks, deals to watch",
+   "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "published": "Fri, 18 Dec 2026 15:02:09 EST",
+   "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
+   "link": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+   "published": "Fri, 18 Dec 2026 08:29:36 EST",
+   "summary": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline."
+  },
+  {
+   "source": "ESPN",
+   "title": "Grades for the Nuggets-Clippers trade: How much does Aaron Gordon have left?",
+   "link": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
+   "published": "Thu, 17 Dec 2026 14:29:34 EST",
+   "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn."
+  },
+  {
+   "source": "ESPN",
+   "title": "2027 NBA draft rankings: Updated top 100 prospects",
+   "link": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
+   "published": "Thu, 17 Dec 2026 05:32:53 EST",
+   "summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?"
+  },
+  {
+   "source": "ESPN",
+   "title": "Is Jeff Teague the same coach his players hear on the podcast?",
+   "link": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
+   "published": "Thu, 17 Dec 2026 09:33:54 EST",
+   "summary": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?"
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA expansion is coming to Las Vegas and Seattle: Everything we know right now",
+   "link": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
+   "published": "Thu, 17 Dec 2026 17:43:16 EST",
+   "summary": "The NBA is expected to approve ownership groups for Las Vegas and Seattle expansion. Here's what that means for the league and cities involved."
+  },
+  {
+   "source": "ESPN",
+   "title": "How lessons learned from Luka and Wemby can help forecast Brooks and Hachimura",
+   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50820071/fantasy-basketball-usage-rate-points-player-doncic",
+   "published": "Fri, 18 Dec 2026 16:03:25 EST",
+   "summary": "Andre looks at which players turn high usage into fantasy points, and how to spot the players likely to improve."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA Power Rankings: Who is the most impactful bench player on all 30 teams?",
+   "link": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
+   "published": "Thu, 17 Dec 2026 01:43:23 EST",
+   "summary": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount."
+  },
+  {
+   "source": "ESPN",
+   "title": "Draft lottery projections: Which teams are likely to get the No. 1 pick?",
+   "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
+   "published": "Thu, 17 Dec 2026 01:43:22 EST",
+   "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details."
   }
  ],
  "games": {
@@ -26259,6 +26385,6 @@
   "picked_total": 6647.0,
   "direct_total": 6647.0,
   "direct_teams": 10,
-  "run_seconds": 4.8
+  "run_seconds": 4.7
  }
 }
