@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:40:28.581828Z",
+ "updated": "2026-12-19T21:50:27.271287Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -4058,7 +4058,7 @@
      "PG",
      "SG"
     ],
-    "slot": "IR",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "POR",
     "avg": {
@@ -4226,65 +4226,6 @@
      "FTM": 1.8518518518518519,
      "FTA": 2.1481481481481484,
      "GP": 27.0
-    }
-   },
-   {
-    "name": "Payton Pritchard",
-    "pos": "PG",
-    "elig": [
-     "PG",
-     "SG"
-    ],
-    "slot": "BE",
-    "injury": "ACTIVE",
-    "team": "BOS",
-    "avg": {
-     "PTS": 19.666666666666668,
-     "REB": 1.6666666666666667,
-     "AST": 5.333333333333333,
-     "STL": 1.3333333333333333,
-     "BLK": 0.0,
-     "3PM": 1.6666666666666667,
-     "FG%": 0.50943396,
-     "FT%": 0.0,
-     "TO": 2.0,
-     "FGM": 9.0,
-     "FGA": 17.666666666666668,
-     "FTM": 0.0,
-     "FTA": 0.6666666666666666,
-     "_src": "2027_last_15"
-    },
-    "proj": {
-     "PTS": 16.041666666666668,
-     "REB": 3.8055555555555554,
-     "AST": 4.805555555555555,
-     "STL": 0.6944444444444444,
-     "BLK": 0.09722222222222222,
-     "3PM": 2.625,
-     "FG%": 0.465,
-     "FT%": 0.885,
-     "TO": 1.3055555555555556,
-     "FGM": 6.0,
-     "FGA": 12.902777777777779,
-     "FTM": 1.4166666666666667,
-     "FTA": 1.5972222222222223,
-     "_src": "2027_projected"
-    },
-    "season": {
-     "PTS": 13.8,
-     "REB": 2.84,
-     "AST": 4.28,
-     "STL": 0.72,
-     "BLK": 0.12,
-     "3PM": 2.28,
-     "FG%": 0.42087542,
-     "FT%": 0.82608696,
-     "TO": 1.48,
-     "FGM": 5.0,
-     "FGA": 11.88,
-     "FTM": 1.52,
-     "FTA": 1.84,
-     "GP": 25.0
     }
    },
    {
@@ -6939,7 +6880,7 @@
      "SF"
     ],
     "slot": "SG",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "CHA",
     "avg": {
      "PTS": 17.833333333333332,
@@ -11134,6 +11075,12 @@
  },
  "activity": [
   {
+   "date": "2026-12-19T21:43:07.978000",
+   "team": "Momo in Six",
+   "action": "DROPPED",
+   "player": "Payton Pritchard"
+  },
+  {
    "date": "2026-12-19T16:24:52.442000",
    "team": "Wembelieve I can fly",
    "action": "DROPPED",
@@ -11724,6 +11671,65 @@
     "FTM": 0.39285714285714285,
     "FTA": 0.5714285714285714,
     "GP": 28.0
+   }
+  },
+  {
+   "name": "Payton Pritchard",
+   "pos": "PG",
+   "elig": [
+    "PG",
+    "SG"
+   ],
+   "team": "BOS",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 19.666666666666668,
+    "REB": 1.6666666666666667,
+    "AST": 5.333333333333333,
+    "STL": 1.3333333333333333,
+    "BLK": 0.0,
+    "3PM": 1.6666666666666667,
+    "FG%": 0.50943396,
+    "FT%": 0.0,
+    "TO": 2.0,
+    "FGM": 9.0,
+    "FGA": 17.666666666666668,
+    "FTM": 0.0,
+    "FTA": 0.6666666666666666,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 16.041666666666668,
+    "REB": 3.8055555555555554,
+    "AST": 4.805555555555555,
+    "STL": 0.6944444444444444,
+    "BLK": 0.09722222222222222,
+    "3PM": 2.625,
+    "FG%": 0.465,
+    "FT%": 0.885,
+    "TO": 1.3055555555555556,
+    "FGM": 6.0,
+    "FGA": 12.902777777777779,
+    "FTM": 1.4166666666666667,
+    "FTA": 1.5972222222222223,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 13.8,
+    "REB": 2.84,
+    "AST": 4.28,
+    "STL": 0.72,
+    "BLK": 0.12,
+    "3PM": 2.28,
+    "FG%": 0.42087542,
+    "FT%": 0.82608696,
+    "TO": 1.48,
+    "FGM": 5.0,
+    "FGA": 11.88,
+    "FTM": 1.52,
+    "FTA": 1.84,
+    "GP": 25.0
    }
   },
   {
@@ -22070,52 +22076,30 @@
     "FTA": 1.3333333333333333,
     "GP": 6.0
    }
-  },
-  {
-   "name": "Leaky Black",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "SAC",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 3.0,
-    "REB": 2.4,
-    "AST": 1.2,
-    "STL": 1.0,
-    "BLK": 0.8,
-    "3PM": 0.0,
-    "FG%": 0.42857143,
-    "FT%": 0.75,
-    "TO": 0.0,
-    "FGM": 1.2,
-    "FGA": 2.8,
-    "FTM": 0.6,
-    "FTA": 0.8,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 3.8181818181818183,
-    "REB": 2.8636363636363638,
-    "AST": 1.4090909090909092,
-    "STL": 1.3181818181818181,
-    "BLK": 0.5909090909090909,
-    "3PM": 0.8181818181818182,
-    "FG%": 0.39240506,
-    "FT%": 0.66666667,
-    "TO": 0.22727272727272727,
-    "FGM": 1.4090909090909092,
-    "FGA": 3.590909090909091,
-    "FTM": 0.18181818181818182,
-    "FTA": 0.2727272727272727,
-    "GP": 22.0
-   }
   }
  ],
  "news": [
+  {
+   "source": "RotoWire",
+   "title": "Aaron Wiggins: Will be re-evaluated in 10-14 days",
+   "link": "https://www.rotowire.com//basketball/player/aaron-wiggins-5412",
+   "published": "Sat, 19 Dec 2026 1:44:00 PM PST",
+   "summary": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Davion Mitchell: Expected back Sunday",
+   "link": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
+   "published": "Sat, 19 Dec 2026 1:42:00 PM PST",
+   "summary": "Mitchell (hamstring) is probable for Sunday's game against the Kings.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Brandon Miller: Available to play",
+   "link": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+   "published": "Sat, 19 Dec 2026 1:40:00 PM PST",
+   "summary": "Miller (head) is available for Saturday's game against the Trail Blazers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
   {
    "source": "RotoWire",
    "title": "Jamison Battle: Questionable for Sunday",
@@ -22129,27 +22113,6 @@
    "link": "https://www.rotowire.com//basketball/player/jrue-holiday-3029",
    "published": "Sat, 19 Dec 2026 1:32:00 PM PST",
    "summary": "Holiday (shoulder) will be available for Saturday's game against Charlotte.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jamal Shead: Questionable for Sunday",
-   "link": "https://www.rotowire.com//basketball/player/jamal-shead-6296",
-   "published": "Sat, 19 Dec 2026 1:31:00 PM PST",
-   "summary": "Shead is questionable to play Saturday against the Rockets due to an illness.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Scottie Barnes: Ruled out for Sunday",
-   "link": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
-   "published": "Sat, 19 Dec 2026 1:29:00 PM PST",
-   "summary": "Barnes (knee) is out for Sunday's tilt with the Rockets.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Egor Demin: Not listed on injury report",
-   "link": "https://www.rotowire.com//basketball/player/egor-demin-6559",
-   "published": "Sat, 19 Dec 2026 1:05:00 PM PST",
-   "summary": "Demin (illness) has been removed from the injury report ahead of Sunday's meeting with the Wizards, Erik Slater of ClutchPoints.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22509,6 +22472,12 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-19T21:43:07.978000",
+   "team": "Momo in Six",
+   "action": "DROPPED",
+   "player": "Payton Pritchard"
+  },
   {
    "date": "2026-12-19T16:24:52.442000",
    "team": "Wembelieve I can fly",
@@ -26102,12 +26071,6 @@
    "team": "Crackheads",
    "action": "FA ADDED",
    "player": "John Collins"
-  },
-  {
-   "date": "2026-11-01T21:18:10.453000",
-   "team": "AllThisToBeatLeGoat",
-   "action": "DROPPED",
-   "player": "Keon Ellis"
   }
  ],
  "pct_hist": {},
@@ -26246,6 +26209,6 @@
   "picked_total": 9293.0,
   "direct_total": 9293.0,
   "direct_teams": 10,
-  "run_seconds": 4.4
+  "run_seconds": 4.5
  }
 }
