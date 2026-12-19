@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:40:25.761633Z",
+ "updated": "2026-12-19T04:50:29.428026Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -8731,7 +8731,7 @@
      "C"
     ],
     "slot": "PF",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "WAS",
     "avg": {
      "PTS": 23.166666666666668,
@@ -9904,7 +9904,7 @@
      "SF"
     ],
     "slot": "BE",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "TOR",
     "avg": {
      "PTS": 29.8,
@@ -13198,7 +13198,7 @@
     "C"
    ],
    "team": "GSW",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 5.0,
@@ -14897,7 +14897,7 @@
     "SG"
    ],
    "team": "GSW",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 11.666666666666666,
@@ -16294,7 +16294,7 @@
     "SG"
    ],
    "team": "NYK",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 13.8,
@@ -18758,7 +18758,7 @@
     "SF"
    ],
    "team": "TOR",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 14.75,
@@ -22130,6 +22130,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Alperen Sengun: Strikes for 25 points in blowout win",
+   "link": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
+   "published": "Fri, 18 Dec 2026 8:44:00 PM PST",
+   "summary": "Sengun logged 25 points (10-17 FG, 1-2 3Pt, 4-5 FT), seven assists, five rebounds and one block across 34 minutes in Friday's 131-104 win over Memphis.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "LaMelo Ball: Sniffs double-double in loss",
+   "link": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
+   "published": "Fri, 18 Dec 2026 8:38:00 PM PST",
+   "summary": "Ball produced 28 points (11-22 FG, 2-9 3Pt, 4-4 FT), eight assists and three rebounds across 32 minutes in Friday's 131-116 loss to the Lakers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Domantas Sabonis: Grabs 19 rebounds in win",
    "link": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
    "published": "Fri, 18 Dec 2026 8:34:00 PM PST",
@@ -22148,20 +22162,6 @@
    "link": "https://www.rotowire.com//basketball/player/keaton-wagler-6928",
    "published": "Fri, 18 Dec 2026 8:23:00 PM PST",
    "summary": "Wagler finished Friday's 117-106 loss to the Heat with 20 points (6-13 FG, 3-8 3Pt, 5-5 FT), four rebounds, one assist and one steal across 24 minutes off the bench.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Giannis Antetokounmpo: Drops 30-point double-double in victory",
-   "link": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
-   "published": "Fri, 18 Dec 2026 8:14:00 PM PST",
-   "summary": "Antetokounmpo supplied 30 points (13-18 FG, 4-12 FT), 14 rebounds, six assists, one steal and one block across 32 minutes in Friday's 117-106 win over the Clippers.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Josh Giddey: Triple-doubles in win",
-   "link": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
-   "published": "Fri, 18 Dec 2026 8:07:00 PM PST",
-   "summary": "Giddey accounted for 13 points (6-11 FG, 1-2 3Pt, 0-1 FT), 10 rebounds, 10 assists and two steals across 33 minutes in Friday's 111-107 win over the Spurs.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26259,6 +26259,6 @@
   "picked_total": 6647.0,
   "direct_total": 6647.0,
   "direct_teams": 10,
-  "run_seconds": 3.9
+  "run_seconds": 3.8
  }
 }
