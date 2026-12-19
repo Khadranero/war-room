@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:50:29.428026Z",
+ "updated": "2026-12-19T05:00:34.189751Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -3942,7 +3942,7 @@
      "C"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "ORL",
     "avg": {
      "PTS": 11.0,
@@ -5587,7 +5587,7 @@
      "SG"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "ACTIVE",
     "team": "CHA",
     "avg": {
      "PTS": 19.8,
@@ -12963,7 +12963,7 @@
     "SG"
    ],
    "team": "BKN",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 11.2,
@@ -13611,7 +13611,7 @@
     "SG"
    ],
    "team": "OKC",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 7.25,
@@ -16879,7 +16879,7 @@
     "SF"
    ],
    "team": "BOS",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 11.4,
@@ -22130,6 +22130,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "OG Anunoby: Muted performance in defeat",
+   "link": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
+   "published": "Fri, 18 Dec 2026 8:54:00 PM PST",
+   "summary": "Anunoby produced 10 points (3-9 FG, 1-3 3Pt, 3-4 FT), two rebounds, two assists and one steal in 33 minutes during Friday's 108-105 loss to the Wizards.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Alperen Sengun: Strikes for 25 points in blowout win",
    "link": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
    "published": "Fri, 18 Dec 2026 8:44:00 PM PST",
@@ -22155,18 +22162,11 @@
    "link": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
    "published": "Fri, 18 Dec 2026 8:33:00 PM PST",
    "summary": "Doncic supplied 42 points (14-27 FG, 6-16 3Pt, 8-10 FT), 11 assists, eight rebounds and one steal across 37 minutes in Friday's 131-116 win over Minnesota.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Keaton Wagler: Paces LAC in loss",
-   "link": "https://www.rotowire.com//basketball/player/keaton-wagler-6928",
-   "published": "Fri, 18 Dec 2026 8:23:00 PM PST",
-   "summary": "Wagler finished Friday's 117-106 loss to the Heat with 20 points (6-13 FG, 3-8 3Pt, 5-5 FT), four rebounds, one assist and one steal across 24 minutes off the bench.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
-  "today": "2026-12-18",
-  "days_left": 3,
+  "today": "2026-12-19",
+  "days_left": 2,
   "by_team": {
    "CHA": {
     "rest": 1,
@@ -22322,7 +22322,6 @@
    }
   },
   "days": [
-   "2026-12-18",
    "2026-12-19",
    "2026-12-20",
    "2026-12-21",
@@ -26259,6 +26258,6 @@
   "picked_total": 6647.0,
   "direct_total": 6647.0,
   "direct_teams": 10,
-  "run_seconds": 3.8
+  "run_seconds": 3.4
  }
 }
