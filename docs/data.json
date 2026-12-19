@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:30:30.440091Z",
+ "updated": "2026-12-19T03:40:27.373818Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -8219,19 +8219,19 @@
     "injury": "ACTIVE",
     "team": "CHI",
     "avg": {
-     "PTS": 21.25,
+     "PTS": 21.5,
      "REB": 1.75,
      "AST": 1.75,
      "STL": 0.25,
      "BLK": 0.25,
      "3PM": 3.0,
      "FG%": 0.46153846,
-     "FT%": 0.86666667,
+     "FT%": 0.82352941,
      "TO": 2.25,
      "FGM": 7.5,
      "FGA": 16.25,
-     "FTM": 3.25,
-     "FTA": 3.75,
+     "FTM": 3.5,
+     "FTA": 4.25,
      "_src": "2027_last_15"
     },
     "proj": {
@@ -8251,19 +8251,19 @@
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 20.941176470588236,
+     "PTS": 21.0,
      "REB": 2.588235294117647,
      "AST": 2.235294117647059,
      "STL": 1.1176470588235294,
      "BLK": 0.17647058823529413,
      "3PM": 2.4705882352941178,
      "FG%": 0.4496124,
-     "FT%": 0.78095238,
+     "FT%": 0.77570093,
      "TO": 2.0588235294117645,
      "FGM": 6.823529411764706,
      "FGA": 15.176470588235293,
-     "FTM": 4.823529411764706,
-     "FTA": 6.176470588235294,
+     "FTM": 4.882352941176471,
+     "FTA": 6.294117647058823,
      "GP": 17.0
     }
    },
@@ -8284,11 +8284,11 @@
      "STL": 1.0,
      "BLK": 0.0,
      "3PM": 1.0,
-     "FG%": 0.50769231,
+     "FG%": 0.5,
      "FT%": 1.0,
      "TO": 1.5,
      "FGM": 8.25,
-     "FGA": 16.25,
+     "FGA": 16.5,
      "FTM": 2.0,
      "FTA": 2.0,
      "_src": "2027_last_15"
@@ -8316,11 +8316,11 @@
      "STL": 0.8636363636363636,
      "BLK": 0.09090909090909091,
      "3PM": 1.0909090909090908,
-     "FG%": 0.52173913,
+     "FG%": 0.52012384,
      "FT%": 0.86956522,
      "TO": 1.6363636363636365,
      "FGM": 7.636363636363637,
-     "FGA": 14.636363636363637,
+     "FGA": 14.681818181818182,
      "FTM": 2.727272727272727,
      "FTA": 3.1363636363636362,
      "GP": 22.0
@@ -9558,7 +9558,7 @@
     "team": "LAL",
     "avg": {
      "PTS": 9.4,
-     "REB": 10.8,
+     "REB": 10.6,
      "AST": 3.8,
      "STL": 1.0,
      "BLK": 3.0,
@@ -9590,7 +9590,7 @@
     },
     "season": {
      "PTS": 12.576923076923077,
-     "REB": 11.076923076923077,
+     "REB": 11.038461538461538,
      "AST": 2.1153846153846154,
      "STL": 1.0384615384615385,
      "BLK": 2.1923076923076925,
@@ -10415,7 +10415,7 @@
      "3PM": 1.7142857142857142,
      "FG%": 0.52040816,
      "FT%": 0.7755102,
-     "TO": 1.5714285714285714,
+     "TO": 1.4285714285714286,
      "FGM": 7.285714285714286,
      "FGA": 14.0,
      "FTM": 5.428571428571429,
@@ -10447,7 +10447,7 @@
      "3PM": 1.037037037037037,
      "FG%": 0.52023121,
      "FT%": 0.75268817,
-     "TO": 1.5555555555555556,
+     "TO": 1.5185185185185186,
      "FGM": 6.666666666666667,
      "FGA": 12.814814814814815,
      "FTM": 5.185185185185185,
@@ -11192,6 +11192,18 @@
   ]
  },
  "activity": [
+  {
+   "date": "2026-12-19T03:39:12.336000",
+   "team": "Crackheads",
+   "action": "FA ADDED",
+   "player": "Quentin Grimes"
+  },
+  {
+   "date": "2026-12-19T03:39:12.336000",
+   "team": "Crackheads",
+   "action": "DROPPED",
+   "player": "Kevin Porter Jr."
+  },
   {
    "date": "2026-12-19T02:11:22.102000",
    "team": "Team Batrouni",
@@ -12214,62 +12226,62 @@
    }
   },
   {
-   "name": "Quentin Grimes",
+   "name": "Kevin Porter Jr.",
    "pos": "SG",
    "elig": [
-    "SG",
-    "SF"
+    "PG",
+    "SG"
    ],
-   "team": "LAL",
+   "team": "ORL",
    "injury": "ACTIVE",
    "pct": null,
    "avg": {
-    "PTS": 16.0,
-    "REB": 3.4,
-    "AST": 2.8,
-    "STL": 1.0,
+    "PTS": 12.0,
+    "REB": 3.3333333333333335,
+    "AST": 2.3333333333333335,
+    "STL": 0.6666666666666666,
     "BLK": 0.0,
-    "3PM": 3.0,
-    "FG%": 0.5,
-    "FT%": 0.80952381,
-    "TO": 2.4,
-    "FGM": 4.8,
-    "FGA": 9.6,
-    "FTM": 3.4,
-    "FTA": 4.2,
+    "3PM": 1.1666666666666667,
+    "FG%": 0.53658537,
+    "FT%": 0.875,
+    "TO": 2.0,
+    "FGM": 3.6666666666666665,
+    "FGA": 6.833333333333333,
+    "FTM": 3.5,
+    "FTA": 4.0,
     "_src": "2027_last_15"
    },
    "proj": {
-    "PTS": 14.917808219178083,
-    "REB": 4.205479452054795,
-    "AST": 3.3972602739726026,
-    "STL": 1.0,
-    "BLK": 0.3972602739726027,
-    "3PM": 2.0684931506849313,
-    "FG%": 0.454,
-    "FT%": 0.804,
-    "TO": 1.904109589041096,
-    "FGM": 5.136986301369863,
-    "FGA": 11.301369863013699,
-    "FTM": 2.5753424657534247,
-    "FTA": 3.2054794520547945,
+    "PTS": 14.108695652173912,
+    "REB": 4.304347826086956,
+    "AST": 5.695652173913044,
+    "STL": 1.6956521739130435,
+    "BLK": 0.391304347826087,
+    "3PM": 1.0,
+    "FG%": 0.462,
+    "FT%": 0.861,
+    "TO": 2.391304347826087,
+    "FGM": 5.130434782608695,
+    "FGA": 11.108695652173912,
+    "FTM": 2.847826086956522,
+    "FTA": 3.3043478260869565,
     "_src": "2027_projected"
    },
    "season": {
-    "PTS": 12.6,
-    "REB": 3.04,
-    "AST": 2.96,
-    "STL": 0.76,
-    "BLK": 0.24,
-    "3PM": 2.0,
-    "FG%": 0.46226415,
-    "FT%": 0.78409091,
-    "TO": 1.76,
-    "FGM": 3.92,
-    "FGA": 8.48,
-    "FTM": 2.76,
-    "FTA": 3.52,
-    "GP": 25.0
+    "PTS": 10.285714285714286,
+    "REB": 3.5714285714285716,
+    "AST": 2.4285714285714284,
+    "STL": 0.5714285714285714,
+    "BLK": 0.0,
+    "3PM": 1.0,
+    "FG%": 0.47826087,
+    "FT%": 0.875,
+    "TO": 1.7142857142857142,
+    "FGM": 3.142857142857143,
+    "FGA": 6.571428571428571,
+    "FTM": 3.0,
+    "FTA": 3.4285714285714284,
+    "GP": 7.0
    }
   },
   {
@@ -12400,7 +12412,7 @@
    "pct": null,
    "avg": {
     "PTS": 7.857142857142857,
-    "REB": 4.714285714285714,
+    "REB": 4.857142857142857,
     "AST": 1.0,
     "STL": 0.42857142857142855,
     "BLK": 0.5714285714285714,
@@ -12432,7 +12444,7 @@
    },
    "season": {
     "PTS": 8.117647058823529,
-    "REB": 4.411764705882353,
+    "REB": 4.470588235294118,
     "AST": 1.2352941176470589,
     "STL": 0.5294117647058824,
     "BLK": 0.9411764705882353,
@@ -13191,7 +13203,7 @@
    "avg": {
     "PTS": 14.833333333333334,
     "REB": 4.833333333333333,
-    "AST": 4.333333333333333,
+    "AST": 4.166666666666667,
     "STL": 1.8333333333333333,
     "BLK": 0.0,
     "3PM": 1.5,
@@ -13223,7 +13235,7 @@
    "season": {
     "PTS": 12.344827586206897,
     "REB": 5.586206896551724,
-    "AST": 2.896551724137931,
+    "AST": 2.8620689655172415,
     "STL": 1.0689655172413792,
     "BLK": 0.13793103448275862,
     "3PM": 1.1724137931034482,
@@ -14713,7 +14725,7 @@
    "pct": null,
    "avg": {
     "PTS": 9.0,
-    "REB": 3.8,
+    "REB": 4.0,
     "AST": 2.8,
     "STL": 1.6,
     "BLK": 0.2,
@@ -14745,7 +14757,7 @@
    },
    "season": {
     "PTS": 6.730769230769231,
-    "REB": 4.384615384615385,
+    "REB": 4.423076923076923,
     "AST": 2.076923076923077,
     "STL": 1.2307692307692308,
     "BLK": 0.5384615384615384,
@@ -18355,20 +18367,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 8.428571428571429,
-    "REB": 2.0,
-    "AST": 1.7142857142857142,
-    "STL": 2.0,
-    "BLK": 0.14285714285714285,
-    "3PM": 0.8571428571428571,
-    "FG%": 0.5,
-    "FT%": 0.77777778,
-    "TO": 1.1428571428571428,
-    "FGM": 3.2857142857142856,
-    "FGA": 6.571428571428571,
-    "FTM": 1.0,
-    "FTA": 1.2857142857142858,
-    "_src": "2027_last_30"
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 0.8,
+    "FT%": 0.66666667,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {},
    "season": {
@@ -20751,20 +20763,20 @@
    "injury": "ACTIVE",
    "pct": null,
    "avg": {
-    "PTS": 10.0,
-    "REB": 2.0,
+    "PTS": 0.0,
+    "REB": 0.0,
     "AST": 0.0,
     "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 1.0,
+    "3PM": 0.0,
     "FG%": 0.66666667,
     "FT%": 0.83333333,
-    "TO": 1.0,
-    "FGM": 2.0,
-    "FGA": 3.0,
-    "FTM": 5.0,
-    "FTA": 6.0,
-    "_src": "2027_last_30"
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {},
    "season": {
@@ -21229,20 +21241,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 2.7142857142857144,
-    "REB": 1.5714285714285714,
-    "AST": 1.1428571428571428,
-    "STL": 0.42857142857142855,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.42857142857142855,
-    "FG%": 0.3,
-    "FT%": 0.66666667,
-    "TO": 0.2857142857142857,
-    "FGM": 0.8571428571428571,
-    "FGA": 2.857142857142857,
-    "FTM": 0.5714285714285714,
-    "FTA": 0.8571428571428571,
-    "_src": "2027_total"
+    "3PM": 0.0,
+    "FG%": 0.4,
+    "FT%": 0.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 8.707692307692307,
@@ -21287,20 +21299,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 5.25,
-    "REB": 2.0,
-    "AST": 1.25,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
     "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.75,
-    "FG%": 0.5,
+    "3PM": 0.0,
+    "FG%": 0.0,
     "FT%": 0.0,
-    "TO": 1.0,
-    "FGM": 2.25,
-    "FGA": 4.5,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
     "FTM": 0.0,
     "FTA": 0.0,
-    "_src": "2027_total"
+    "_src": "2027_last_15"
    },
    "proj": {},
    "season": {
@@ -22023,20 +22035,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 1.3333333333333333,
-    "REB": 1.0,
-    "AST": 1.0,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
     "STL": 0.0,
     "BLK": 0.0,
     "3PM": 0.0,
-    "FG%": 0.5,
+    "FG%": 0.0,
     "FT%": 0.0,
-    "TO": 0.6666666666666666,
-    "FGM": 0.6666666666666666,
-    "FGA": 1.3333333333333333,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
     "FTM": 0.0,
-    "FTA": 0.6666666666666666,
-    "_src": "2027_last_30"
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 5.323076923076923,
@@ -22118,6 +22130,27 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Julius Randle: Leads Nets with 24 points",
+   "link": "https://www.rotowire.com//basketball/player/julius-randle-3574",
+   "published": "Fri, 18 Dec 2026 7:28:00 PM PST",
+   "summary": "Randle logged 24 points (9-19 FG, 3-7 3Pt, 3-4 FT), nine rebounds and three assists over 37 minutes during Friday's 101-97 loss to the Magic.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Jayson Tatum: Drops 35-point double-double in win",
+   "link": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
+   "published": "Fri, 18 Dec 2026 7:28:00 PM PST",
+   "summary": "Tatum recorded 35 points (11-21 FG, 7-11 3Pt, 6-6 FT), 11 assists, six rebounds and two steals across 30 minutes in Friday's 144-129 win over the Jazz.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "AJ Dybantsa: Posts 18 points in narrow win",
+   "link": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
+   "published": "Fri, 18 Dec 2026 7:28:00 PM PST",
+   "summary": "Dybantsa contributed 18 points (5-14 FG, 3-6 3Pt, 5-6 FT), six rebounds and two assists in 36 minutes during Friday's 108-105 win over the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Trae Young: Effective despite cold shot",
    "link": "https://www.rotowire.com//basketball/player/trae-young-4369",
    "published": "Fri, 18 Dec 2026 7:26:00 PM PST",
@@ -22129,27 +22162,6 @@
    "link": "https://www.rotowire.com//basketball/player/jalen-suggs-5379",
    "published": "Fri, 18 Dec 2026 7:18:00 PM PST",
    "summary": "Suggs tallied 45 points (17-28 FG, 3-9 3Pt, 8-11 FT), seven rebounds, seven assists and two steals over 35 minutes during Friday's 101-97 win over the Nets.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Immanuel Quickley: Paces Toronto in win",
-   "link": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-   "published": "Fri, 18 Dec 2026 7:14:00 PM PST",
-   "summary": "Quickley supplied 30 points (9-19 FG, 4-12 3Pt, 8-8 FT), six assists and one rebound across 38 minutes in Friday's 115-112 win over the Warriors.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Stephen Curry: Ties season high in loss",
-   "link": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-   "published": "Fri, 18 Dec 2026 7:09:00 PM PST",
-   "summary": "Curry contributed 19 points (5-12 FG, 2-7 3Pt, 7-7 FT), seven rebounds and seven assists across 34 minutes in Friday's 115-112 loss to the Raptors.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Kyshawn George: Stuffs stat sheet in win",
-   "link": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
-   "published": "Fri, 18 Dec 2026 6:59:00 PM PST",
-   "summary": "George finished Friday's 108-105 win over the Knicks with 18 points (5-13 FG, 2-6 3Pt, 6-7 FT), six rebounds, six assists and three blocks across 34 minutes.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22510,6 +22522,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-19T03:39:12.336000",
+   "team": "Crackheads",
+   "action": "FA ADDED",
+   "player": "Quentin Grimes"
+  },
+  {
+   "date": "2026-12-19T03:39:12.336000",
+   "team": "Crackheads",
+   "action": "DROPPED",
+   "player": "Kevin Porter Jr."
+  },
   {
    "date": "2026-12-19T02:11:22.102000",
    "team": "Team Batrouni",
@@ -26097,18 +26121,6 @@
    "team": "Real Men Eat Ass(ouad)",
    "action": "DROPPED",
    "player": "Julian Champagnie"
-  },
-  {
-   "date": "2026-11-01T09:58:22.323000",
-   "team": "Momo in Six",
-   "action": "FA ADDED",
-   "player": "Neemias Queta"
-  },
-  {
-   "date": "2026-11-01T09:58:22.323000",
-   "team": "Momo in Six",
-   "action": "DROPPED",
-   "player": "Tari Eason"
   }
  ],
  "pct_hist": {},
@@ -26247,6 +26259,6 @@
   "picked_total": 6647.0,
   "direct_total": 6647.0,
   "direct_teams": 10,
-  "run_seconds": 3.4
+  "run_seconds": 4.5
  }
 }
