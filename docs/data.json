@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:42:56.770301Z",
+ "updated": "2026-12-19T08:50:38.924494Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -6115,7 +6115,7 @@
     "elig": [
      "C"
     ],
-    "slot": "C",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "NYK",
     "avg": {
@@ -6873,62 +6873,60 @@
     }
    },
    {
-    "name": "Aaron Nesmith",
-    "pos": "SF",
+    "name": "Ryan Kalkbrenner",
+    "pos": "C",
     "elig": [
-     "SG",
-     "SF"
+     "C"
     ],
-    "slot": "BE",
+    "slot": "C",
     "injury": "ACTIVE",
-    "team": "IND",
+    "team": "CHA",
     "avg": {
-     "PTS": 18.8,
-     "REB": 3.4,
-     "AST": 2.8,
-     "STL": 0.4,
-     "BLK": 0.2,
-     "3PM": 3.2,
-     "FG%": 0.56603774,
-     "FT%": 0.9,
-     "TO": 1.2,
-     "FGM": 6.0,
-     "FGA": 10.6,
-     "FTM": 3.6,
-     "FTA": 4.0,
+     "PTS": 5.333333333333333,
+     "REB": 5.833333333333333,
+     "AST": 1.1666666666666667,
+     "STL": 0.0,
+     "BLK": 1.0,
+     "3PM": 0.0,
+     "FG%": 0.72222222,
+     "FT%": 0.66666667,
+     "TO": 1.0,
+     "FGM": 2.1666666666666665,
+     "FGA": 3.0,
+     "FTM": 1.0,
+     "FTA": 1.5,
      "_src": "2027_last_15"
     },
     "proj": {
-     "PTS": 13.0625,
-     "REB": 4.09375,
-     "AST": 1.5,
-     "STL": 0.796875,
-     "BLK": 0.5,
-     "3PM": 2.09375,
-     "FG%": 0.474,
-     "FT%": 0.849,
+     "PTS": 7.6231884057971016,
+     "REB": 5.898550724637682,
+     "AST": 0.7971014492753623,
+     "STL": 0.5072463768115942,
+     "BLK": 1.5942028985507246,
+     "FG%": 0.686,
+     "FT%": 0.727,
      "TO": 1.0,
-     "FGM": 4.59375,
-     "FGA": 9.703125,
-     "FTM": 1.78125,
-     "FTA": 2.09375,
+     "FGM": 3.1594202898550723,
+     "FGA": 4.594202898550725,
+     "FTM": 1.3043478260869565,
+     "FTA": 1.7971014492753623,
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 12.541666666666666,
-     "REB": 3.5,
-     "AST": 2.3333333333333335,
-     "STL": 0.75,
-     "BLK": 0.3333333333333333,
-     "3PM": 1.75,
-     "FG%": 0.4092827,
-     "FT%": 0.84415584,
-     "TO": 1.4166666666666667,
-     "FGM": 4.041666666666667,
-     "FGA": 9.875,
-     "FTM": 2.7083333333333335,
-     "FTA": 3.2083333333333335,
-     "GP": 24.0
+     "PTS": 4.88,
+     "REB": 5.24,
+     "AST": 1.32,
+     "STL": 0.36,
+     "BLK": 1.04,
+     "3PM": 0.0,
+     "FG%": 0.69565217,
+     "FT%": 0.83870968,
+     "TO": 0.92,
+     "FGM": 1.92,
+     "FGA": 2.76,
+     "FTM": 1.04,
+     "FTA": 1.24,
+     "GP": 25.0
     }
    }
   ],
@@ -11194,6 +11192,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-19T08:45:26.233000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Ryan Kalkbrenner"
+  },
+  {
+   "date": "2026-12-19T08:45:26.233000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Aaron Nesmith"
+  },
+  {
    "date": "2026-12-19T06:23:57.396000",
    "team": "Team Batrouni",
    "action": "DROPPED",
@@ -13846,6 +13856,65 @@
     "FTM": 2.761904761904762,
     "FTA": 3.3333333333333335,
     "GP": 21.0
+   }
+  },
+  {
+   "name": "Aaron Nesmith",
+   "pos": "SF",
+   "elig": [
+    "SG",
+    "SF"
+   ],
+   "team": "IND",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 18.8,
+    "REB": 3.4,
+    "AST": 2.8,
+    "STL": 0.4,
+    "BLK": 0.2,
+    "3PM": 3.2,
+    "FG%": 0.56603774,
+    "FT%": 0.9,
+    "TO": 1.2,
+    "FGM": 6.0,
+    "FGA": 10.6,
+    "FTM": 3.6,
+    "FTA": 4.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 13.0625,
+    "REB": 4.09375,
+    "AST": 1.5,
+    "STL": 0.796875,
+    "BLK": 0.5,
+    "3PM": 2.09375,
+    "FG%": 0.474,
+    "FT%": 0.849,
+    "TO": 1.0,
+    "FGM": 4.59375,
+    "FGA": 9.703125,
+    "FTM": 1.78125,
+    "FTA": 2.09375,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 12.541666666666666,
+    "REB": 3.5,
+    "AST": 2.3333333333333335,
+    "STL": 0.75,
+    "BLK": 0.3333333333333333,
+    "3PM": 1.75,
+    "FG%": 0.4092827,
+    "FT%": 0.84415584,
+    "TO": 1.4166666666666667,
+    "FGM": 4.041666666666667,
+    "FGA": 9.875,
+    "FTM": 2.7083333333333335,
+    "FTA": 3.2083333333333335,
+    "GP": 24.0
    }
   },
   {
@@ -17554,63 +17623,6 @@
     "FTM": 0.4642857142857143,
     "FTA": 0.5357142857142857,
     "GP": 28.0
-   }
-  },
-  {
-   "name": "Ryan Kalkbrenner",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "CHA",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 5.333333333333333,
-    "REB": 5.833333333333333,
-    "AST": 1.1666666666666667,
-    "STL": 0.0,
-    "BLK": 1.0,
-    "3PM": 0.0,
-    "FG%": 0.72222222,
-    "FT%": 0.66666667,
-    "TO": 1.0,
-    "FGM": 2.1666666666666665,
-    "FGA": 3.0,
-    "FTM": 1.0,
-    "FTA": 1.5,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 7.6231884057971016,
-    "REB": 5.898550724637682,
-    "AST": 0.7971014492753623,
-    "STL": 0.5072463768115942,
-    "BLK": 1.5942028985507246,
-    "FG%": 0.686,
-    "FT%": 0.727,
-    "TO": 1.0,
-    "FGM": 3.1594202898550723,
-    "FGA": 4.594202898550725,
-    "FTM": 1.3043478260869565,
-    "FTA": 1.7971014492753623,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 4.88,
-    "REB": 5.24,
-    "AST": 1.32,
-    "STL": 0.36,
-    "BLK": 1.04,
-    "3PM": 0.0,
-    "FG%": 0.69565217,
-    "FT%": 0.83870968,
-    "TO": 0.92,
-    "FGM": 1.92,
-    "FGA": 2.76,
-    "FTM": 1.04,
-    "FTA": 1.24,
-    "GP": 25.0
    }
   },
   {
@@ -22175,6 +22187,132 @@
    "link": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
    "published": "Fri, 18 Dec 2026 8:38:00 PM PST",
    "summary": "Ball produced 28 points (11-22 FG, 2-9 3Pt, 4-4 FT), eight assists and three rebounds across 32 minutes in Friday's 131-116 loss to the Lakers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "ESPN",
+   "title": "Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
+   "link": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
+   "published": "Sat, 19 Dec 2026 01:58:20 EST",
+   "summary": "The starting five for the New York Knicks, long a source of championship strength for the franchise, was called out Friday night, after coach Mike Brown watched his club lose to the short-handed Washington Wizards 108-105."
+  },
+  {
+   "source": "ESPN",
+   "title": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
+   "link": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
+   "published": "Sat, 19 Dec 2026 01:58:20 EST",
+   "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania."
+  },
+  {
+   "source": "ESPN",
+   "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+   "link": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+   "published": "Sat, 19 Dec 2026 01:58:20 EST",
+   "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN."
+  },
+  {
+   "source": "ESPN",
+   "title": "Sources: NBA, union negotiated minimized Kawhi punishment",
+   "link": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+   "published": "Sat, 19 Dec 2026 01:58:20 EST",
+   "summary": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all."
+  },
+  {
+   "source": "ESPN",
+   "title": "Lakers' Thybulle misses second half vs. Wolves with right knee contusion",
+   "link": "https://www.espn.com/nba/story/_/id/50824076/lakers-matisse-thybulle-injures-knee-win-timberwolves",
+   "published": "Sat, 19 Dec 2026 01:58:20 EST",
+   "summary": "Lakers forward Matisse Thybulle suffered a right knee contusion and missed the second half in Friday's win over the Wolves."
+  },
+  {
+   "source": "ESPN",
+   "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
+   "link": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+   "published": "Sat, 19 Dec 2026 01:58:20 EST",
+   "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks."
+  },
+  {
+   "source": "ESPN",
+   "title": "Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'",
+   "link": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
+   "published": "Sat, 19 Dec 2026 01:58:20 EST",
+   "summary": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA to hold annual preseason game in Doha amid Europe league ambitions",
+   "link": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
+   "published": "Sat, 19 Dec 2026 01:58:20 EST",
+   "summary": "The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed European league."
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83d\udc40 Marks' trade season preview: Players, picks, deals to watch",
+   "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "published": "Sat, 19 Dec 2026 01:58:20 EST",
+   "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams."
+  },
+  {
+   "source": "ESPN",
+   "title": "Is Luka's historic dominance sustainable? Should the Lakers even want it to be?",
+   "link": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage",
+   "published": "Sat, 19 Dec 2026 00:30:10 EST",
+   "summary": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?"
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
+   "link": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+   "published": "Fri, 18 Dec 2026 08:29:36 EST",
+   "summary": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline."
+  },
+  {
+   "source": "ESPN",
+   "title": "Grades for the Nuggets-Clippers trade: How much does Aaron Gordon have left?",
+   "link": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
+   "published": "Thu, 17 Dec 2026 14:29:34 EST",
+   "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn."
+  },
+  {
+   "source": "ESPN",
+   "title": "2027 NBA draft rankings: Updated top 100 prospects",
+   "link": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
+   "published": "Thu, 17 Dec 2026 05:32:53 EST",
+   "summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?"
+  },
+  {
+   "source": "ESPN",
+   "title": "Is Jeff Teague the same coach his players hear on the podcast?",
+   "link": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
+   "published": "Thu, 17 Dec 2026 09:33:54 EST",
+   "summary": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?"
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA expansion is coming to Las Vegas and Seattle: Everything we know right now",
+   "link": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
+   "published": "Thu, 17 Dec 2026 17:43:16 EST",
+   "summary": "The NBA is expected to approve ownership groups for Las Vegas and Seattle expansion. Here's what that means for the league and cities involved."
+  },
+  {
+   "source": "ESPN",
+   "title": "How lessons learned from Luka and Wemby can help forecast Brooks and Hachimura",
+   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50820071/fantasy-basketball-usage-rate-points-player-doncic",
+   "published": "Fri, 18 Dec 2026 16:03:25 EST",
+   "summary": "Andre looks at which players turn high usage into fantasy points, and how to spot the players likely to improve."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA Power Rankings: Who is the most impactful bench player on all 30 teams?",
+   "link": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
+   "published": "Thu, 17 Dec 2026 01:43:23 EST",
+   "summary": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount."
+  },
+  {
+   "source": "ESPN",
+   "title": "Draft lottery projections: Which teams are likely to get the No. 1 pick?",
+   "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
+   "published": "Thu, 17 Dec 2026 01:43:22 EST",
+   "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details."
   }
  ],
  "games": {
@@ -22534,6 +22672,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-19T08:45:26.233000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Ryan Kalkbrenner"
+  },
+  {
+   "date": "2026-12-19T08:45:26.233000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Aaron Nesmith"
+  },
   {
    "date": "2026-12-19T06:23:57.396000",
    "team": "Team Batrouni",
@@ -26121,18 +26271,6 @@
    "team": "AllThisToBeatLeGoat",
    "action": "DROPPED",
    "player": "Isaiah Jackson"
-  },
-  {
-   "date": "2026-11-01T21:01:31.958000",
-   "team": "Momo in Six",
-   "action": "FA ADDED",
-   "player": "Christian Braun"
-  },
-  {
-   "date": "2026-11-01T21:01:31.958000",
-   "team": "Momo in Six",
-   "action": "DROPPED",
-   "player": "Neemias Queta"
   }
  ],
  "pct_hist": {},
@@ -26271,6 +26409,6 @@
   "picked_total": 9293.0,
   "direct_total": 9293.0,
   "direct_teams": 10,
-  "run_seconds": 4.1
+  "run_seconds": 3.5
  }
 }
