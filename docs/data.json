@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:40:27.373818Z",
+ "updated": "2026-12-19T03:50:30.837884Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -4419,7 +4419,7 @@
     "team": "SAC",
     "avg": {
      "PTS": 10.6,
-     "REB": 12.2,
+     "REB": 12.4,
      "AST": 2.2,
      "STL": 0.4,
      "BLK": 0.8,
@@ -4451,7 +4451,7 @@
     },
     "season": {
      "PTS": 14.12,
-     "REB": 12.96,
+     "REB": 13.0,
      "AST": 4.64,
      "STL": 0.52,
      "BLK": 0.24,
@@ -13556,7 +13556,7 @@
    "pct": null,
    "avg": {
     "PTS": 18.2,
-    "REB": 6.0,
+    "REB": 5.8,
     "AST": 2.0,
     "STL": 0.6,
     "BLK": 0.6,
@@ -13588,7 +13588,7 @@
    },
    "season": {
     "PTS": 14.791666666666666,
-    "REB": 4.708333333333333,
+    "REB": 4.666666666666667,
     "AST": 2.0833333333333335,
     "STL": 0.625,
     "BLK": 0.25,
@@ -18367,20 +18367,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
-    "STL": 0.0,
-    "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 0.8,
-    "FT%": 0.66666667,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
+    "PTS": 8.428571428571429,
+    "REB": 2.0,
+    "AST": 1.7142857142857142,
+    "STL": 2.0,
+    "BLK": 0.14285714285714285,
+    "3PM": 0.8571428571428571,
+    "FG%": 0.5,
+    "FT%": 0.77777778,
+    "TO": 1.1428571428571428,
+    "FGM": 3.2857142857142856,
+    "FGA": 6.571428571428571,
+    "FTM": 1.0,
+    "FTA": 1.2857142857142858,
+    "_src": "2027_last_30"
    },
    "proj": {},
    "season": {
@@ -20763,20 +20763,20 @@
    "injury": "ACTIVE",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
+    "PTS": 10.0,
+    "REB": 2.0,
     "AST": 0.0,
     "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.0,
+    "3PM": 1.0,
     "FG%": 0.66666667,
     "FT%": 0.83333333,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
+    "TO": 1.0,
+    "FGM": 2.0,
+    "FGA": 3.0,
+    "FTM": 5.0,
+    "FTA": 6.0,
+    "_src": "2027_last_30"
    },
    "proj": {},
    "season": {
@@ -21241,20 +21241,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
-    "STL": 0.0,
+    "PTS": 2.7142857142857144,
+    "REB": 1.5714285714285714,
+    "AST": 1.1428571428571428,
+    "STL": 0.42857142857142855,
     "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 0.4,
-    "FT%": 0.0,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
+    "3PM": 0.42857142857142855,
+    "FG%": 0.3,
+    "FT%": 0.66666667,
+    "TO": 0.2857142857142857,
+    "FGM": 0.8571428571428571,
+    "FGA": 2.857142857142857,
+    "FTM": 0.5714285714285714,
+    "FTA": 0.8571428571428571,
+    "_src": "2027_total"
    },
    "proj": {
     "PTS": 8.707692307692307,
@@ -21299,20 +21299,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
+    "PTS": 5.25,
+    "REB": 2.0,
+    "AST": 1.25,
     "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 0.0,
+    "3PM": 0.75,
+    "FG%": 0.5,
     "FT%": 0.0,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
+    "TO": 1.0,
+    "FGM": 2.25,
+    "FGA": 4.5,
     "FTM": 0.0,
     "FTA": 0.0,
-    "_src": "2027_last_15"
+    "_src": "2027_total"
    },
    "proj": {},
    "season": {
@@ -22035,20 +22035,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
+    "PTS": 1.3333333333333333,
+    "REB": 1.0,
+    "AST": 1.0,
     "STL": 0.0,
     "BLK": 0.0,
     "3PM": 0.0,
-    "FG%": 0.0,
+    "FG%": 0.5,
     "FT%": 0.0,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
+    "TO": 0.6666666666666666,
+    "FGM": 0.6666666666666666,
+    "FGA": 1.3333333333333333,
     "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
+    "FTA": 0.6666666666666666,
+    "_src": "2027_last_30"
    },
    "proj": {
     "PTS": 5.323076923076923,
@@ -22130,6 +22130,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Jalen Brunson: Spurs late rally in narrow loss",
+   "link": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+   "published": "Fri, 18 Dec 2026 7:41:00 PM PST",
+   "summary": "Brunson provided 28 points (10-22 FG, 2-7 3Pt, 6-10 FT), one rebound and four assists across 37 minutes during Friday's 108-105 loss to Washington.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Ausar Thompson: Paces Detroit in victory",
+   "link": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
+   "published": "Fri, 18 Dec 2026 7:38:00 PM PST",
+   "summary": "Thompson notched 18 points (6-9 FG, 6-8 FT), 13 rebounds, four assists and one steal across 31 minutes in Friday's 118-109 win over the Cavaliers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Julius Randle: Leads Nets with 24 points",
    "link": "https://www.rotowire.com//basketball/player/julius-randle-3574",
    "published": "Fri, 18 Dec 2026 7:28:00 PM PST",
@@ -22148,20 +22162,6 @@
    "link": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
    "published": "Fri, 18 Dec 2026 7:28:00 PM PST",
    "summary": "Dybantsa contributed 18 points (5-14 FG, 3-6 3Pt, 5-6 FT), six rebounds and two assists in 36 minutes during Friday's 108-105 win over the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Trae Young: Effective despite cold shot",
-   "link": "https://www.rotowire.com//basketball/player/trae-young-4369",
-   "published": "Fri, 18 Dec 2026 7:26:00 PM PST",
-   "summary": "Young amassed 13 points (2-13 FG, 2-8 3Pt, 7-7 FT), two rebounds, 10 assists and two steals in 33 minutes during Friday's 108-105 win over the Knicks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jalen Suggs: Drops 45 in narrow victory",
-   "link": "https://www.rotowire.com//basketball/player/jalen-suggs-5379",
-   "published": "Fri, 18 Dec 2026 7:18:00 PM PST",
-   "summary": "Suggs tallied 45 points (17-28 FG, 3-9 3Pt, 8-11 FT), seven rebounds, seven assists and two steals over 35 minutes during Friday's 101-97 win over the Nets.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26259,6 +26259,6 @@
   "picked_total": 6647.0,
   "direct_total": 6647.0,
   "direct_teams": 10,
-  "run_seconds": 4.5
+  "run_seconds": 4.8
  }
 }
