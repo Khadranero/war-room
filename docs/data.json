@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:10:27.534898Z",
+ "updated": "2026-12-20T19:20:28.079879Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -8583,7 +8583,7 @@
      "C"
     ],
     "slot": "PF",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "WAS",
     "avg": {
      "PTS": 24.0,
@@ -15899,7 +15899,7 @@
     "PG"
    ],
    "team": "TOR",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 5.333333333333333,
@@ -18813,7 +18813,7 @@
     "SG"
    ],
    "team": "WAS",
-   "injury": "DAY_TO_DAY",
+   "injury": "OUT",
    "pct": null,
    "avg": {
     "PTS": 6.333333333333333,
@@ -22114,6 +22114,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Anthony Davis: Gets green light Sunday",
+   "link": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+   "published": "Sun, 20 Dec 2026 11:14:00 AM PST",
+   "summary": "Davis (back) is available for Sunday's game against the Nets.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Scottie Barnes: To miss at least one more week",
    "link": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
    "published": "Sun, 20 Dec 2026 11:05:00 AM PST",
@@ -22139,13 +22146,6 @@
    "link": "https://www.rotowire.com//basketball/player/donte-divincenzo-4439",
    "published": "Sun, 20 Dec 2026 10:25:00 AM PST",
    "summary": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Davion Mitchell: Available Sunday",
-   "link": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
-   "published": "Sun, 20 Dec 2026 9:53:00 AM PST",
-   "summary": "Mitchell (hamstrings) is available for Sunday's game against the Kings.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26231,6 +26231,6 @@
   "picked_total": 10265.0,
   "direct_total": 10265.0,
   "direct_teams": 10,
-  "run_seconds": 4.6
+  "run_seconds": 3.0
  }
 }
