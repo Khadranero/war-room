@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:30:50.081273Z",
+ "updated": "2026-12-20T05:40:29.014884Z",
  "week": 9,
  "cats": [
   "PTS",
@@ -8466,20 +8466,20 @@
     "injury": "OUT",
     "team": "MIN",
     "avg": {
-     "PTS": 33.25,
-     "REB": 4.75,
-     "AST": 3.5,
-     "STL": 2.0,
-     "BLK": 0.75,
-     "3PM": 4.5,
-     "FG%": 0.48076923,
-     "FT%": 0.75,
-     "TO": 3.5,
-     "FGM": 12.5,
-     "FGA": 26.0,
-     "FTM": 3.75,
-     "FTA": 5.0,
-     "_src": "2027_total"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.55882353,
+     "FT%": 0.66666667,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 30.3,
@@ -8877,20 +8877,20 @@
     "injury": "OUT",
     "team": "MEM",
     "avg": {
-     "PTS": 16.0,
-     "REB": 6.0,
-     "AST": 5.0,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
      "STL": 0.0,
-     "BLK": 1.0,
+     "BLK": 0.0,
      "3PM": 0.0,
      "FG%": 1.0,
      "FT%": 1.0,
-     "TO": 3.0,
-     "FGM": 6.0,
-     "FGA": 6.0,
-     "FTM": 4.0,
-     "FTA": 4.0,
-     "_src": "2027_last_30"
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 19.171875,
@@ -10609,20 +10609,20 @@
     "injury": "OUT",
     "team": "DET",
     "avg": {
-     "PTS": 14.0,
-     "REB": 4.5,
-     "AST": 12.0,
-     "STL": 1.0,
-     "BLK": 0.5,
-     "3PM": 1.5,
-     "FG%": 0.38709677,
-     "FT%": 0.25,
-     "TO": 4.5,
-     "FGM": 6.0,
-     "FGA": 15.5,
-     "FTM": 0.5,
-     "FTA": 2.0,
-     "_src": "2027_last_30"
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.22222222,
+     "FT%": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 24.609375,
@@ -10727,20 +10727,20 @@
     "injury": "OUT",
     "team": "OKC",
     "avg": {
-     "PTS": 12.0,
-     "REB": 9.333333333333334,
-     "AST": 1.3333333333333333,
-     "STL": 0.6666666666666666,
-     "BLK": 3.0,
-     "3PM": 0.6666666666666666,
-     "FG%": 0.40740741,
+     "PTS": 0.0,
+     "REB": 0.0,
+     "AST": 0.0,
+     "STL": 0.0,
+     "BLK": 0.0,
+     "3PM": 0.0,
+     "FG%": 0.3,
      "FT%": 1.0,
-     "TO": 1.6666666666666667,
-     "FGM": 3.6666666666666665,
-     "FGA": 9.0,
-     "FTM": 4.0,
-     "FTA": 4.0,
-     "_src": "2027_total"
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "_src": "2027_last_15"
     },
     "proj": {
      "PTS": 16.51063829787234,
@@ -11042,6 +11042,18 @@
   ]
  },
  "activity": [
+  {
+   "date": "2026-12-20T05:38:33.191000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Kingston Flemings"
+  },
+  {
+   "date": "2026-12-20T05:38:33.191000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Kris Dunn"
+  },
   {
    "date": "2026-12-20T04:28:22.428000",
    "team": "Team Batrouni",
@@ -13360,6 +13372,65 @@
    }
   },
   {
+   "name": "Kingston Flemings",
+   "pos": "SG",
+   "elig": [
+    "SG",
+    "PG"
+   ],
+   "team": "ATL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 12.333333333333334,
+    "REB": 3.3333333333333335,
+    "AST": 7.333333333333333,
+    "STL": 0.8333333333333334,
+    "BLK": 0.16666666666666666,
+    "3PM": 0.8333333333333334,
+    "FG%": 0.51785714,
+    "FT%": 1.0,
+    "TO": 2.5,
+    "FGM": 4.833333333333333,
+    "FGA": 9.333333333333334,
+    "FTM": 1.8333333333333333,
+    "FTA": 1.8333333333333333,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 11.647887323943662,
+    "REB": 2.8028169014084505,
+    "AST": 3.704225352112676,
+    "STL": 1.1971830985915493,
+    "BLK": 0.5070422535211268,
+    "3PM": 1.0985915492957747,
+    "FG%": 0.432,
+    "FT%": 0.797,
+    "TO": 2.0985915492957745,
+    "FGM": 4.197183098591549,
+    "FGA": 9.704225352112676,
+    "FTM": 2.1549295774647885,
+    "FTA": 2.704225352112676,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 8.521739130434783,
+    "REB": 3.0,
+    "AST": 5.0,
+    "STL": 0.6956521739130435,
+    "BLK": 0.21739130434782608,
+    "3PM": 0.6521739130434783,
+    "FG%": 0.46666667,
+    "FT%": 0.84375,
+    "TO": 2.1739130434782608,
+    "FGM": 3.347826086956522,
+    "FGA": 7.173913043478261,
+    "FTM": 1.173913043478261,
+    "FTA": 1.391304347826087,
+    "GP": 23.0
+   }
+  },
+  {
    "name": "Draymond Green",
    "pos": "PF",
    "elig": [
@@ -13534,65 +13605,6 @@
     "FTM": 1.5217391304347827,
     "FTA": 1.8695652173913044,
     "GP": 23.0
-   }
-  },
-  {
-   "name": "Kris Dunn",
-   "pos": "PG",
-   "elig": [
-    "PG",
-    "SG"
-   ],
-   "team": "DEN",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 2.8,
-    "REB": 2.4,
-    "AST": 2.4,
-    "STL": 0.8,
-    "BLK": 0.0,
-    "3PM": 0.4,
-    "FG%": 0.26086957,
-    "FT%": 0.0,
-    "TO": 1.2,
-    "FGM": 1.2,
-    "FGA": 4.6,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 5.373333333333333,
-    "REB": 2.6,
-    "AST": 2.8,
-    "STL": 1.2,
-    "BLK": 0.2,
-    "3PM": 0.7333333333333333,
-    "FG%": 0.475,
-    "FT%": 0.739,
-    "TO": 1.0,
-    "FGM": 2.1333333333333333,
-    "FGA": 4.506666666666667,
-    "FTM": 0.37333333333333335,
-    "FTA": 0.5066666666666667,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 6.076923076923077,
-    "REB": 3.769230769230769,
-    "AST": 3.6153846153846154,
-    "STL": 1.6153846153846154,
-    "BLK": 0.38461538461538464,
-    "3PM": 0.5769230769230769,
-    "FG%": 0.43884892,
-    "FT%": 0.84,
-    "TO": 1.4615384615384615,
-    "FGM": 2.3461538461538463,
-    "FGA": 5.346153846153846,
-    "FTM": 0.8076923076923077,
-    "FTA": 0.9615384615384616,
-    "GP": 26.0
    }
   },
   {
@@ -22146,118 +22158,6 @@
    "link": "https://www.rotowire.com//basketball/player/coby-white-4801",
    "published": "Sat, 19 Dec 2026 7:20:00 PM PST",
    "summary": "White totaled 30 points (8-18 FG, 6-9 3Pt, 8-8 FT), one rebound, four assists and one steal over 36 minutes during Saturday's 119-108 overtime loss to the Trail Blazers.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
-   "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
-   "published": "Sat, 19 Dec 2026 21:46:26 EST",
-   "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA to strip Bucks of two first-round picks for Trent deal",
-   "link": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
-   "published": "Sat, 19 Dec 2026 21:44:47 EST",
-   "summary": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr., and it is stripping them of two first-round picks."
-  },
-  {
-   "source": "ESPN",
-   "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
-   "link": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
-   "published": "Sat, 19 Dec 2026 21:44:47 EST",
-   "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee."
-  },
-  {
-   "source": "ESPN",
-   "title": "Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-   "link": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
-   "published": "Sat, 19 Dec 2026 21:44:47 EST",
-   "summary": "The Knicks' starting five, long a source of championship strength for the franchise, was called out after coach Mike Brown watched his club lose to the short-handed Wizards."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Knicks coaches, staffers have now all received rings",
-   "link": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
-   "published": "Sat, 19 Dec 2026 21:44:47 EST",
-   "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN."
-  },
-  {
-   "source": "ESPN",
-   "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
-   "link": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
-   "published": "Sat, 19 Dec 2026 21:44:47 EST",
-   "summary": "The sports power couple announced the addition of two new titles to their already stacked resume: fianc\u00e9s and parents-to-be."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
-   "link": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
-   "published": "Sat, 19 Dec 2026 21:44:47 EST",
-   "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: NBA, union negotiated minimized Kawhi punishment",
-   "link": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
-   "published": "Sat, 19 Dec 2026 21:44:47 EST",
-   "summary": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all."
-  },
-  {
-   "source": "ESPN",
-   "title": "Reid wants to stay in Charlotte, says Hornets on right track",
-   "link": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets",
-   "published": "Sat, 19 Dec 2026 21:44:47 EST",
-   "summary": "Naz Reid has been at the center of rampant trade speculation in the past week, but the Hornets' veteran forward says he would prefer to stay in Charlotte."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udc40 Marks' trade season preview: Players, picks, deals to watch",
-   "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-   "published": "Sat, 19 Dec 2026 21:44:47 EST",
-   "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
-   "link": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
-   "published": "Sat, 19 Dec 2026 20:44:37 EST",
-   "summary": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline."
-  },
-  {
-   "source": "ESPN",
-   "title": "Is Luka's historic dominance sustainable? Should the Lakers even want it to be?",
-   "link": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage",
-   "published": "Sat, 19 Dec 2026 00:30:10 EST",
-   "summary": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?"
-  },
-  {
-   "source": "ESPN",
-   "title": "2027 NBA draft rankings: Updated top 100 prospects",
-   "link": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
-   "published": "Sat, 19 Dec 2026 17:27:58 EST",
-   "summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?"
-  },
-  {
-   "source": "ESPN",
-   "title": "Is Jeff Teague the same coach his players hear on the podcast?",
-   "link": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
-   "published": "Thu, 17 Dec 2026 09:33:54 EST",
-   "summary": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?"
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA expansion is coming to Las Vegas and Seattle: Everything we know right now",
-   "link": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
-   "published": "Sat, 19 Dec 2026 17:29:27 EST",
-   "summary": "The NBA is expected to approve ownership groups for Las Vegas and Seattle expansion. Here's what that means for the league and cities involved."
-  },
-  {
-   "source": "ESPN",
-   "title": "How lessons learned from Luka and Wemby can help forecast Brooks and Hachimura",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50820071/fantasy-basketball-usage-rate-points-player-doncic",
-   "published": "Sat, 19 Dec 2026 17:28:57 EST",
-   "summary": "Andre looks at which players turn high usage into fantasy points, and how to spot the players likely to improve."
   }
  ],
  "games": {
@@ -22606,6 +22506,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-20T05:38:33.191000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Kingston Flemings"
+  },
+  {
+   "date": "2026-12-20T05:38:33.191000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Kris Dunn"
+  },
   {
    "date": "2026-12-20T04:28:22.428000",
    "team": "Team Batrouni",
@@ -26193,18 +26105,6 @@
    "team": "Crackheads",
    "action": "DROPPED",
    "player": "Paul Reed"
-  },
-  {
-   "date": "2026-11-05T02:38:45.900000",
-   "team": "Murray Had a Little Lamb",
-   "action": "FA ADDED",
-   "player": "Reed Sheppard"
-  },
-  {
-   "date": "2026-11-05T02:38:45.900000",
-   "team": "Murray Had a Little Lamb",
-   "action": "DROPPED",
-   "player": "Meleek Thomas"
   }
  ],
  "pct_hist": {},
@@ -26343,6 +26243,6 @@
   "picked_total": 9293.0,
   "direct_total": 9293.0,
   "direct_teams": 10,
-  "run_seconds": 2.9
+  "run_seconds": 4.7
  }
 }
