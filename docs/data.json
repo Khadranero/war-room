@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:10:30.224071Z",
+ "updated": "2026-12-21T19:20:29.988630Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -5487,7 +5487,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "ATL",
     "avg": {
@@ -6182,6 +6182,64 @@
      "FTM": 2.2916666666666665,
      "FTA": 2.7916666666666665,
      "GP": 24.0
+    }
+   },
+   {
+    "name": "Brayden Burries",
+    "pos": "SG",
+    "elig": [
+     "SG"
+    ],
+    "slot": "UT",
+    "injury": "ACTIVE",
+    "team": "MIL",
+    "avg": {
+     "PTS": 13.285714285714286,
+     "REB": 5.0,
+     "AST": 4.142857142857143,
+     "STL": 2.0,
+     "BLK": 0.0,
+     "3PM": 1.2857142857142858,
+     "FG%": 0.41176471,
+     "FT%": 0.82352941,
+     "TO": 1.2857142857142858,
+     "FGM": 5.0,
+     "FGA": 12.142857142857142,
+     "FTM": 2.0,
+     "FTA": 2.4285714285714284,
+     "_src": "2027_last_15"
+    },
+    "proj": {
+     "PTS": 11.619718309859154,
+     "REB": 2.704225352112676,
+     "AST": 4.098591549295775,
+     "STL": 1.0985915492957747,
+     "BLK": 0.29577464788732394,
+     "3PM": 1.0704225352112675,
+     "FG%": 0.449,
+     "FT%": 0.821,
+     "TO": 2.0985915492957745,
+     "FGM": 3.9577464788732395,
+     "FGA": 8.80281690140845,
+     "FTM": 2.6338028169014085,
+     "FTA": 3.1971830985915495,
+     "_src": "2027_projected"
+    },
+    "season": {
+     "PTS": 12.066666666666666,
+     "REB": 5.6,
+     "AST": 2.9,
+     "STL": 1.1333333333333333,
+     "BLK": 0.13333333333333333,
+     "3PM": 1.1333333333333333,
+     "FG%": 0.44636678,
+     "FT%": 0.76086957,
+     "TO": 1.4,
+     "FGM": 4.3,
+     "FGA": 9.633333333333333,
+     "FTM": 2.3333333333333335,
+     "FTA": 3.066666666666667,
+     "GP": 30.0
     }
    }
   ],
@@ -8249,7 +8307,7 @@
      "SG"
     ],
     "slot": "G",
-    "injury": "DAY_TO_DAY",
+    "injury": "OUT",
     "team": "MIL",
     "avg": {
      "PTS": 17.0,
@@ -11344,6 +11402,12 @@
  },
  "activity": [
   {
+   "date": "2026-12-21T19:15:49.444000",
+   "team": "Wembelieve I can fly",
+   "action": "FA ADDED",
+   "player": "Brayden Burries"
+  },
+  {
    "date": "2026-12-21T18:16:02.731000",
    "team": "Momo in Six",
    "action": "FA ADDED",
@@ -13096,64 +13160,6 @@
     "FTM": 1.8518518518518519,
     "FTA": 2.4444444444444446,
     "GP": 27.0
-   }
-  },
-  {
-   "name": "Brayden Burries",
-   "pos": "SG",
-   "elig": [
-    "SG"
-   ],
-   "team": "MIL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 13.285714285714286,
-    "REB": 5.0,
-    "AST": 4.142857142857143,
-    "STL": 2.0,
-    "BLK": 0.0,
-    "3PM": 1.2857142857142858,
-    "FG%": 0.41176471,
-    "FT%": 0.82352941,
-    "TO": 1.2857142857142858,
-    "FGM": 5.0,
-    "FGA": 12.142857142857142,
-    "FTM": 2.0,
-    "FTA": 2.4285714285714284,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 11.619718309859154,
-    "REB": 2.704225352112676,
-    "AST": 4.098591549295775,
-    "STL": 1.0985915492957747,
-    "BLK": 0.29577464788732394,
-    "3PM": 1.0704225352112675,
-    "FG%": 0.449,
-    "FT%": 0.821,
-    "TO": 2.0985915492957745,
-    "FGM": 3.9577464788732395,
-    "FGA": 8.80281690140845,
-    "FTM": 2.6338028169014085,
-    "FTA": 3.1971830985915495,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 12.066666666666666,
-    "REB": 5.6,
-    "AST": 2.9,
-    "STL": 1.1333333333333333,
-    "BLK": 0.13333333333333333,
-    "3PM": 1.1333333333333333,
-    "FG%": 0.44636678,
-    "FT%": 0.76086957,
-    "TO": 1.4,
-    "FGM": 4.3,
-    "FGA": 9.633333333333333,
-    "FTM": 2.3333333333333335,
-    "FTA": 3.066666666666667,
-    "GP": 30.0
    }
   },
   {
@@ -22375,9 +22381,80 @@
     "FTA": 0.9090909090909091,
     "GP": 11.0
    }
+  },
+  {
+   "name": "Steven Adams",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "HOU",
+   "injury": "DAY_TO_DAY",
+   "pct": null,
+   "avg": {
+    "PTS": 4.25,
+    "REB": 6.5,
+    "AST": 0.75,
+    "STL": 0.5,
+    "BLK": 0.25,
+    "3PM": 0.0,
+    "FG%": 0.66666667,
+    "FT%": 0.625,
+    "TO": 1.0,
+    "FGM": 1.5,
+    "FGA": 2.25,
+    "FTM": 1.25,
+    "FTA": 2.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 3.2291666666666665,
+    "REB": 4.708333333333333,
+    "AST": 0.8958333333333334,
+    "STL": 0.2916666666666667,
+    "BLK": 0.3958333333333333,
+    "FG%": 0.523,
+    "FT%": 0.526,
+    "TO": 0.7083333333333334,
+    "FGM": 1.25,
+    "FGA": 2.3958333333333335,
+    "FTM": 0.7291666666666666,
+    "FTA": 1.3958333333333333,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 4.0,
+    "REB": 5.2727272727272725,
+    "AST": 1.0,
+    "STL": 0.36363636363636365,
+    "BLK": 0.2727272727272727,
+    "3PM": 0.0,
+    "FG%": 0.5483871,
+    "FT%": 0.625,
+    "TO": 0.7272727272727273,
+    "FGM": 1.5454545454545454,
+    "FGA": 2.8181818181818183,
+    "FTM": 0.9090909090909091,
+    "FTA": 1.4545454545454546,
+    "GP": 11.0
+   }
   }
  ],
  "news": [
+  {
+   "source": "RotoWire",
+   "title": "Tyler Herro: Won't play Monday",
+   "link": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
+   "published": "Mon, 21 Dec 2026 11:19:00 AM PST",
+   "summary": "Herro (back) has been ruled out for Monday's game against the Spurs.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Cameron Boozer: Upgraded to questionable Monday",
+   "link": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
+   "published": "Mon, 21 Dec 2026 11:19:00 AM PST",
+   "summary": "Boozer (ankle) is listed as questionable for Monday's game against New Orleans.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
   {
    "source": "RotoWire",
    "title": "Derik Queen: Pulls down 10 boards off bench",
@@ -22398,20 +22475,6 @@
    "link": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
    "published": "Mon, 21 Dec 2026 10:43:00 AM PST",
    "summary": "Podziemski amassed 15 points (6-12 FG, 3-9 3Pt), five rebounds, three assists and one steal in 34 minutes during Sunday's 116-101 victory over the Bucks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Day'Ron Sharpe: Unlikely to play Monday",
-   "link": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
-   "published": "Mon, 21 Dec 2026 10:28:00 AM PST",
-   "summary": "Sharpe is listed as doubtful for Monday's game against Portland due to right hip impingement.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Michael Porter: Questionable to play Monday",
-   "link": "https://www.rotowire.com//basketball/player/michael-porter-4375",
-   "published": "Mon, 21 Dec 2026 10:24:00 AM PST",
-   "summary": "Porter (illness) is questionable for Monday's game against the Grizzlies.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22883,6 +22946,12 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-21T19:15:49.444000",
+   "team": "Wembelieve I can fly",
+   "action": "FA ADDED",
+   "player": "Brayden Burries"
+  },
   {
    "date": "2026-12-21T18:16:02.731000",
    "team": "Momo in Six",
@@ -26476,12 +26545,6 @@
    "team": "Momo in Six",
    "action": "FA ADDED",
    "player": "Grayson Allen"
-  },
-  {
-   "date": "2026-11-06T01:09:34.607000",
-   "team": "Momo in Six",
-   "action": "DROPPED",
-   "player": "Matisse Thybulle"
   }
  ],
  "pct_hist": {},
@@ -26620,6 +26683,6 @@
   "picked_total": 0.0,
   "direct_total": 0.0,
   "direct_teams": 10,
-  "run_seconds": 4.8
+  "run_seconds": 4.3
  }
 }
