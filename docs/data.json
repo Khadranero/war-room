@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:20:32.938478Z",
+ "updated": "2026-12-22T17:30:37.679692Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -6765,7 +6765,7 @@
      "C"
     ],
     "slot": "PF",
-    "injury": "DAY_TO_DAY",
+    "injury": "OUT",
     "team": "HOU",
     "avg": {
      "PTS": 12.666666666666666,
@@ -22458,7 +22458,7 @@
     "C"
    ],
    "team": "HOU",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 4.666666666666667,
@@ -22555,6 +22555,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Jabari Smith: Ruled out for Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
+   "published": "Tue, 22 Dec 2026 9:28:00 AM PST",
+   "summary": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "VJ Edgecombe: Contributes across multiple categories",
    "link": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
    "published": "Tue, 22 Dec 2026 9:03:00 AM PST",
@@ -22580,13 +22587,6 @@
    "link": "https://www.rotowire.com//basketball/player/lebron-james-2344",
    "published": "Tue, 22 Dec 2026 8:38:00 AM PST",
    "summary": "James amassed 21 points (8-16 FG, 5-10 3Pt), nine assists, five rebounds and one steal over 34 minutes during Monday's 107-96 loss to the Hornets.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Tyrese Maxey: Shooting woes from downtown in loss",
-   "link": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
-   "published": "Tue, 22 Dec 2026 8:35:00 AM PST",
-   "summary": "Maxey supplied 18 points (5-15 FG, 1-7 3Pt, 7-9 FT), three assists, two blocks and one rebound across 36 minutes during Monday's 107-96 loss to the Hornets.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26767,6 +26767,6 @@
   "picked_total": 2094.0,
   "direct_total": 2094.0,
   "direct_teams": 10,
-  "run_seconds": 5.2
+  "run_seconds": 5.4
  }
 }
