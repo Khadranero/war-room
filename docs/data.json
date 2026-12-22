@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:40:34.551589Z",
+ "updated": "2026-12-22T15:50:30.750945Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -5060,7 +5060,7 @@
      "C"
     ],
     "slot": "BE",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "BKN",
     "avg": {
      "PTS": 7.571428571428571,
@@ -5707,7 +5707,7 @@
      "SF"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "BKN",
     "avg": {
      "PTS": 16.666666666666668,
@@ -6940,7 +6940,7 @@
      "PG"
     ],
     "slot": "BE",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "POR",
     "avg": {
      "PTS": 19.333333333333332,
@@ -7057,7 +7057,7 @@
      "PG"
     ],
     "slot": "BE",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "BKN",
     "avg": {
      "PTS": 20.285714285714285,
@@ -9555,7 +9555,7 @@
      "C"
     ],
     "slot": "BE",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "CHI",
     "avg": {
      "PTS": 8.166666666666666,
@@ -22555,6 +22555,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Davion Mitchell: Orchestrates offense with nine assists",
+   "link": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
+   "published": "Tue, 22 Dec 2026 7:47:00 AM PST",
+   "summary": "Mitchell ended with 14 points (6-8 FG, 1-2 3Pt, 1-2 FT), three rebounds and nine assists in 33 minutes during Monday's 128-122 victory over Chicago.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Klay Thompson: Reaches 3,000 career three-pointers",
    "link": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
    "published": "Tue, 22 Dec 2026 7:40:00 AM PST",
@@ -22580,13 +22587,6 @@
    "link": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
    "published": "Tue, 22 Dec 2026 7:19:00 AM PST",
    "summary": "Boozer (ankle) recorded 11 points (3-9 FG, 0-4 3Pt, 5-6 FT), six rebounds, two assists and one block across 20 minutes off the bench during Monday's 102-90 win over the Pelicans.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Matas Buzelis: Fills stat sheet against Miami",
-   "link": "https://www.rotowire.com//basketball/player/matas-buzelis-5938",
-   "published": "Tue, 22 Dec 2026 7:15:00 AM PST",
-   "summary": "Buzelis contributed 14 points (6-15 FG, 2-6 3Pt), eight rebounds, four assists and one steal over 31 minutes during Monday's 128-122 loss to Miami.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26767,6 +26767,6 @@
   "picked_total": 2094.0,
   "direct_total": 2094.0,
   "direct_teams": 10,
-  "run_seconds": 4.0
+  "run_seconds": 5.0
  }
 }
