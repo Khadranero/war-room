@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:30:35.891761Z",
+ "updated": "2026-12-22T22:40:42.641378Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -4655,7 +4655,7 @@
     "injury": "OUT",
     "team": "CHA",
     "avg": {
-     "PTS": 0.0,
+     "PTS": 3.0,
      "REB": 0.0,
      "AST": 0.0,
      "STL": 0.0,
@@ -4663,12 +4663,12 @@
      "3PM": 0.0,
      "FG%": 0.0,
      "FT%": 1.0,
-     "TO": 0.0,
+     "TO": 2.0,
      "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "FGA": 1.0,
+     "FTM": 3.0,
+     "FTA": 3.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 19.760563380281692,
@@ -4713,20 +4713,20 @@
     "injury": "OUT",
     "team": "POR",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
+     "PTS": 23.5,
+     "REB": 3.0,
+     "AST": 6.0,
+     "STL": 1.5,
      "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.35,
+     "3PM": 3.0,
+     "FG%": 0.31428571,
      "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "TO": 1.0,
+     "FGM": 5.5,
+     "FGA": 17.5,
+     "FTM": 9.5,
+     "FTA": 9.5,
+     "_src": "2027_last_30"
     },
     "proj": {
      "PTS": 21.661538461538463,
@@ -6473,20 +6473,20 @@
     "injury": "OUT",
     "team": "ORL",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
+     "PTS": 24.5,
+     "REB": 6.5,
+     "AST": 7.5,
+     "STL": 1.0,
      "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.54545455,
-     "FT%": 0.5,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "3PM": 1.5,
+     "FG%": 0.69565217,
+     "FT%": 0.7,
+     "TO": 4.0,
+     "FGM": 8.0,
+     "FGA": 11.5,
+     "FTM": 7.0,
+     "FTA": 10.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 23.406779661016948,
@@ -6709,20 +6709,20 @@
     "injury": "OUT",
     "team": "ATL",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.5,
-     "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 14.5,
+     "REB": 3.0714285714285716,
+     "AST": 3.857142857142857,
+     "STL": 1.1428571428571428,
+     "BLK": 0.5,
+     "3PM": 1.7857142857142858,
+     "FG%": 0.43274854,
+     "FT%": 0.88235294,
+     "TO": 1.8571428571428572,
+     "FGM": 5.285714285714286,
+     "FGA": 12.214285714285714,
+     "FTM": 2.142857142857143,
+     "FTA": 2.4285714285714284,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 19.078125,
@@ -8913,20 +8913,20 @@
     "injury": "OUT",
     "team": "MIN",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.55882353,
-     "FT%": 0.66666667,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 33.25,
+     "REB": 4.75,
+     "AST": 3.5,
+     "STL": 2.0,
+     "BLK": 0.75,
+     "3PM": 4.5,
+     "FG%": 0.48076923,
+     "FT%": 0.75,
+     "TO": 3.5,
+     "FGM": 12.5,
+     "FGA": 26.0,
+     "FTM": 3.75,
+     "FTA": 5.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 30.3,
@@ -10879,20 +10879,20 @@
     "injury": "OUT",
     "team": "MEM",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.41176471,
-     "FT%": 0.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 17.0,
+     "REB": 3.4285714285714284,
+     "AST": 4.0,
+     "STL": 1.4285714285714286,
+     "BLK": 0.2857142857142857,
+     "3PM": 1.8571428571428572,
+     "FG%": 0.40869565,
+     "FT%": 0.92307692,
+     "TO": 2.2857142857142856,
+     "FGM": 6.714285714285714,
+     "FGA": 16.428571428571427,
+     "FTM": 1.7142857142857142,
+     "FTA": 1.8571428571428572,
+     "_src": "2027_last_30"
     },
     "proj": {
      "PTS": 22.51851851851852,
@@ -10937,20 +10937,20 @@
     "injury": "OUT",
     "team": "CHI",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.71428571,
-     "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 18.9,
+     "REB": 6.2,
+     "AST": 1.9,
+     "STL": 1.8,
+     "BLK": 0.9,
+     "3PM": 2.3,
+     "FG%": 0.41975309,
+     "FT%": 0.73170732,
+     "TO": 2.7,
+     "FGM": 6.8,
+     "FGA": 16.2,
+     "FTM": 3.0,
+     "FTA": 4.1,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 19.39344262295082,
@@ -11054,20 +11054,20 @@
     "injury": "OUT",
     "team": "DET",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
+     "PTS": 5.0,
+     "REB": 4.0,
+     "AST": 15.0,
+     "STL": 1.0,
+     "BLK": 1.0,
+     "3PM": 1.0,
      "FG%": 0.22222222,
      "FT%": 0.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
+     "TO": 6.0,
+     "FGM": 2.0,
+     "FGA": 9.0,
      "FTM": 0.0,
      "FTA": 0.0,
-     "_src": "2027_last_15"
+     "_src": "2027_last_30"
     },
     "proj": {
      "PTS": 24.609375,
@@ -11172,20 +11172,20 @@
     "injury": "OUT",
     "team": "OKC",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.3,
+     "PTS": 12.0,
+     "REB": 9.333333333333334,
+     "AST": 1.3333333333333333,
+     "STL": 0.6666666666666666,
+     "BLK": 3.0,
+     "3PM": 0.6666666666666666,
+     "FG%": 0.40740741,
      "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "TO": 1.6666666666666667,
+     "FGM": 3.6666666666666665,
+     "FGA": 9.0,
+     "FTM": 4.0,
+     "FTA": 4.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 16.51063829787234,
@@ -22587,6 +22587,125 @@
    "link": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
    "published": "Tue, 22 Dec 2026 2:12:00 PM PST",
    "summary": "Brunson (wrist) is questionable for Wednesday's game against the Jazz, Ian Begley of SportsNet New York reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
+   "link": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+   "published": "Tue, 22 Dec 2026 14:40:12 EST",
+   "summary": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers."
+  },
+  {
+   "source": "ESPN",
+   "title": "Durant attorney slams Nike for 'improperly terminating a legend'",
+   "link": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
+   "published": "Tue, 22 Dec 2026 16:02:56 EST",
+   "summary": "An attorney for Kevin Durant called out Nike for \"improperly terminating a legend\" one day after the shoe company ended its lifetime deal with the Rockets star."
+  },
+  {
+   "source": "ESPN",
+   "title": "Warriors to sit Curry, Green, Horford Tuesday vs. Mavericks",
+   "link": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks",
+   "published": "Tue, 22 Dec 2026 16:02:56 EST",
+   "summary": "The Warriors will rest veterans Stephen Curry, Draymond Green and Al Horford against the Mavericks on Tuesday night on the front side of back-to-back games."
+  },
+  {
+   "source": "ESPN",
+   "title": "First overall to first in Hall? Taurasi, Rose among 1st-time Naismith candidates",
+   "link": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates",
+   "published": "Tue, 22 Dec 2026 16:02:56 EST",
+   "summary": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame."
+  },
+  {
+   "source": "ESPN",
+   "title": "Sources: LeBron expected to remove backing from youth circuit amid KD-Nike split",
+   "link": "https://www.espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit",
+   "published": "Tue, 22 Dec 2026 16:02:56 EST",
+   "summary": "LeBron James is expected to dissolve his sponsorship of a youth basketball circuit and continue with Nike amid its split with Kevin Durant, sources told ESPN."
+  },
+  {
+   "source": "ESPN",
+   "title": "Aaron Gordon vows to 'kill Denver' after post-trade debut with Clippers",
+   "link": "https://www.espn.com/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers",
+   "published": "Tue, 22 Dec 2026 16:02:56 EST",
+   "summary": "Rui Hachimura scored 23 points as the Nuggets rolled to a 126-88 win over the Clippers, as Aaron Gordon made his post-trade debut with LA."
+  },
+  {
+   "source": "ESPN",
+   "title": "Hart warns 'trades will be made' if struggling Knicks don't improve",
+   "link": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
+   "published": "Tue, 22 Dec 2026 16:02:56 EST",
+   "summary": "Josh Hart warned that if the Knicks, now a game away from .500 after falling at Cleveland on Monday, don't turn it around, \"trades will be made.\""
+  },
+  {
+   "source": "ESPN",
+   "title": "Klay 3rd to reach 3,000 career 3s, joining Splash Brother Curry and Harden",
+   "link": "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers",
+   "published": "Tue, 22 Dec 2026 16:02:56 EST",
+   "summary": "Klay Thompson made the 3,000th 3-pointer of his career Monday night, becoming the third player in NBA history to reach that number after former Warriors teammate Stephen Curry and James Harden of the Cavs."
+  },
+  {
+   "source": "ESPN",
+   "title": "DraftKings sued by California for offering daily fantasy sports contests",
+   "link": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
+   "published": "Tue, 22 Dec 2026 16:02:56 EST",
+   "summary": "California attorney general Rob Bonta on Monday announced a lawsuit against DraftKings, accusing the company of offering daily fantasy sports contests, options that constitute \"unlawful bookmaking, pool setting, and other gambling related activities.\""
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83d\udc5f Two decades of shoes: Kevin Durant's signature Nike kicks through the years",
+   "link": "https://www.espn.com/nba/story/_/id/50860515/kevin-durant-nike-signature-shoes",
+   "published": "Tue, 22 Dec 2026 16:02:56 EST",
+   "summary": "Here's a look back at the 19 signature kicks the now-concluded partnership between the star forward and Nike produced."
+  },
+  {
+   "source": "ESPN",
+   "title": "The NBA's most fearsome duo? It might be Wemby and the backboard",
+   "link": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
+   "published": "Tue, 22 Dec 2026 09:01:44 EST",
+   "summary": "San Antonio's 7-foot-4 superstar has found a new way to torment NBA defenses."
+  },
+  {
+   "source": "ESPN",
+   "title": "GTA VI came out last month; has it affected NBA production?",
+   "link": "https://www.espn.com/nba/story/_/id/50844983/grand-theft-auto-vi-affected-league-wide-performance",
+   "published": "Tue, 22 Dec 2026 15:14:21 EST",
+   "summary": "Twenty NBA teams have seen their points-per-game average drop since the open-world game was released."
+  },
+  {
+   "source": "ESPN",
+   "title": "The biggest lesson from the Bucks' salary cap scandal",
+   "link": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
+   "published": "Tue, 22 Dec 2026 17:09:46 EST",
+   "summary": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep."
+  },
+  {
+   "source": "ESPN",
+   "title": "Two lost picks, a $15M fine and the GM suspended: Why NBA was hard on Bucks",
+   "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+   "published": "Tue, 22 Dec 2026 17:09:46 EST",
+   "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr. and the Bucks."
+  },
+  {
+   "source": "ESPN",
+   "title": "AD, Embiid and Kyrie: Seven players to watch ahead of trade deadline, playoffs",
+   "link": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
+   "published": "Mon, 21 Dec 2026 20:54:35 EST",
+   "summary": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses."
+  },
+  {
+   "source": "ESPN",
+   "title": "Trade deadline: Next steps for Denver, LA and every team",
+   "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "published": "Mon, 21 Dec 2026 20:54:35 EST",
+   "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets."
+  },
+  {
+   "source": "ESPN",
+   "title": "Karabell on where Cooper Flagg will be drafted next season",
+   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50859105/fantasy-basketball-trends-nba-2026-2027",
+   "published": "Tue, 22 Dec 2026 13:12:52 EST",
+   "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy."
   }
  ],
  "games": {
@@ -26767,6 +26886,6 @@
   "picked_total": 2094.0,
   "direct_total": 2094.0,
   "direct_teams": 10,
-  "run_seconds": 5.8
+  "run_seconds": 4.0
  }
 }
