@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:50:30.750945Z",
+ "updated": "2026-12-22T16:00:41.044593Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -3170,7 +3170,7 @@
      "PG"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "LAC",
     "avg": {
      "PTS": 18.8,
@@ -4355,7 +4355,7 @@
      "SF"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "SAS",
     "avg": {
      "PTS": 14.333333333333334,
@@ -5413,7 +5413,7 @@
      "C"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "SAS",
     "avg": {
      "PTS": 33.5,
@@ -12724,7 +12724,7 @@
     "SF"
    ],
    "team": "PHO",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 22.2,
@@ -13631,7 +13631,7 @@
     "PG"
    ],
    "team": "MIN",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 19.25,
@@ -14981,7 +14981,7 @@
     "PG"
    ],
    "team": "IND",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 7.333333333333333,
@@ -16631,7 +16631,7 @@
     "C"
    ],
    "team": "LAC",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 3.8,
@@ -18030,7 +18030,7 @@
     "PF"
    ],
    "team": "DEN",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 9.25,
@@ -22555,6 +22555,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Jaden McDaniels: Scores 13 points before fouling out",
+   "link": "https://www.rotowire.com//basketball/player/jaden-mcdaniels-5221",
+   "published": "Tue, 22 Dec 2026 7:58:00 AM PST",
+   "summary": "McDaniels fouled out of Monday's 119-113 loss to Phoenix after recording 13 points (4-7 FG, 1-2 3Pt, 4-4 FT), four rebounds, one block and one steal across 32 minutes.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Davion Mitchell: Orchestrates offense with nine assists",
    "link": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
    "published": "Tue, 22 Dec 2026 7:47:00 AM PST",
@@ -22580,13 +22587,6 @@
    "link": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
    "published": "Tue, 22 Dec 2026 7:20:00 AM PST",
    "summary": "Antetokounmpo registered 24 points (7-17 FG, 1-2 3Pt, 9-12 FT), nine rebounds, four assists and one block across 29 minutes before fouling out of Monday's 128-122 win over the Bulls.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Cameron Boozer: Shooting woes in return",
-   "link": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
-   "published": "Tue, 22 Dec 2026 7:19:00 AM PST",
-   "summary": "Boozer (ankle) recorded 11 points (3-9 FG, 0-4 3Pt, 5-6 FT), six rebounds, two assists and one block across 20 minutes off the bench during Monday's 102-90 win over the Pelicans.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26767,6 +26767,6 @@
   "picked_total": 2094.0,
   "direct_total": 2094.0,
   "direct_teams": 10,
-  "run_seconds": 5.0
+  "run_seconds": 4.0
  }
 }
