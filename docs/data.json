@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:40:31.998723Z",
+ "updated": "2026-12-23T22:50:27.983076Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -3227,7 +3227,7 @@
     "elig": [
      "PF"
     ],
-    "slot": "PF",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "BKN",
     "avg": {
@@ -3462,7 +3462,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "PF",
     "injury": "ACTIVE",
     "team": "GSW",
     "avg": {
@@ -6882,7 +6882,7 @@
      "PG"
     ],
     "slot": "UT",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "NYK",
     "avg": {
      "PTS": 23.2,
@@ -7529,7 +7529,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "TOR",
     "avg": {
@@ -7880,7 +7880,7 @@
      "SG",
      "SF"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "NOP",
     "avg": {
@@ -11642,18 +11642,6 @@
    "team": "Crackheads",
    "action": "FA ADDED",
    "player": "Ryan Rollins"
-  },
-  {
-   "date": "2026-12-20T08:50:15.141000",
-   "team": "AARON VENGERS",
-   "action": "DROPPED",
-   "player": "Fred VanVleet"
-  },
-  {
-   "date": "2026-12-20T08:50:15.141000",
-   "team": "AARON VENGERS",
-   "action": "WAIVER ADDED",
-   "player": "Tyrese Haliburton"
   }
  ],
  "schedule": {
@@ -22420,6 +22408,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Jalen Brunson: Available to play",
+   "link": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+   "published": "Wed, 23 Dec 2026 2:40:00 PM PST",
+   "summary": "Brunson (wrist) is available for Wednesday's game against the Jazz, Kristian Winfield of the New York Daily News reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Domantas Sabonis: Available Wednesday",
    "link": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
    "published": "Wed, 23 Dec 2026 1:20:00 PM PST",
@@ -22445,13 +22440,6 @@
    "link": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
    "published": "Wed, 23 Dec 2026 11:08:00 AM PST",
    "summary": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jalen Duren: Ruled out for Wednesday",
-   "link": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
-   "published": "Wed, 23 Dec 2026 10:36:00 AM PST",
-   "summary": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26621,6 +26609,6 @@
   "picked_total": 2875.0,
   "direct_total": 2875.0,
   "direct_teams": 10,
-  "run_seconds": 5.4
+  "run_seconds": 4.2
  }
 }
