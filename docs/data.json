@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:30:37.639809Z",
+ "updated": "2026-12-23T23:40:33.844226Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -5412,7 +5412,7 @@
     "elig": [
      "C"
     ],
-    "slot": "IR",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
@@ -5471,7 +5471,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "CHI",
     "avg": {
@@ -6058,7 +6058,7 @@
      "PG",
      "SG"
     ],
-    "slot": "G",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "ORL",
     "avg": {
@@ -6225,64 +6225,6 @@
      "FTM": 2.28,
      "FTA": 2.76,
      "GP": 25.0
-    }
-   },
-   {
-    "name": "Brayden Burries",
-    "pos": "SG",
-    "elig": [
-     "SG"
-    ],
-    "slot": "BE",
-    "injury": "ACTIVE",
-    "team": "MIL",
-    "avg": {
-     "PTS": 14.857142857142858,
-     "REB": 5.285714285714286,
-     "AST": 3.5714285714285716,
-     "STL": 2.0,
-     "BLK": 0.0,
-     "3PM": 1.5714285714285714,
-     "FG%": 0.44186047,
-     "FT%": 0.85,
-     "TO": 1.4285714285714286,
-     "FGM": 5.428571428571429,
-     "FGA": 12.285714285714286,
-     "FTM": 2.4285714285714284,
-     "FTA": 2.857142857142857,
-     "_src": "2027_last_15"
-    },
-    "proj": {
-     "PTS": 11.619718309859154,
-     "REB": 2.704225352112676,
-     "AST": 4.098591549295775,
-     "STL": 1.0985915492957747,
-     "BLK": 0.29577464788732394,
-     "3PM": 1.0704225352112675,
-     "FG%": 0.449,
-     "FT%": 0.821,
-     "TO": 2.0985915492957745,
-     "FGM": 3.9577464788732395,
-     "FGA": 8.80281690140845,
-     "FTM": 2.6338028169014085,
-     "FTA": 3.1971830985915495,
-     "_src": "2027_projected"
-    },
-    "season": {
-     "PTS": 12.258064516129032,
-     "REB": 5.580645161290323,
-     "AST": 2.838709677419355,
-     "STL": 1.096774193548387,
-     "BLK": 0.12903225806451613,
-     "3PM": 1.1935483870967742,
-     "FG%": 0.44554455,
-     "FT%": 0.76842105,
-     "TO": 1.4193548387096775,
-     "FGM": 4.354838709677419,
-     "FGA": 9.774193548387096,
-     "FTM": 2.3548387096774195,
-     "FTA": 3.064516129032258,
-     "GP": 31.0
     }
    }
   ],
@@ -11488,6 +11430,12 @@
  },
  "activity": [
   {
+   "date": "2026-12-23T23:39:47.946000",
+   "team": "Wembelieve I can fly",
+   "action": "DROPPED",
+   "player": "Brayden Burries"
+  },
+  {
    "date": "2026-12-23T14:10:17.158000",
    "team": "Rubio Bzeit ",
    "action": "DROPPED",
@@ -11618,30 +11566,6 @@
    "team": "Khadracadabra",
    "action": "DROPPED",
    "player": "Daniss Jenkins"
-  },
-  {
-   "date": "2026-12-20T15:57:33.543000",
-   "team": "Real Men Eat Ass(ouad)",
-   "action": "DROPPED",
-   "player": "Tre Jones"
-  },
-  {
-   "date": "2026-12-20T15:57:33.543000",
-   "team": "Real Men Eat Ass(ouad)",
-   "action": "FA ADDED",
-   "player": "Brice Sensabaugh"
-  },
-  {
-   "date": "2026-12-20T14:04:36.202000",
-   "team": "Crackheads",
-   "action": "DROPPED",
-   "player": "Tobias Harris"
-  },
-  {
-   "date": "2026-12-20T14:04:36.202000",
-   "team": "Crackheads",
-   "action": "FA ADDED",
-   "player": "Ryan Rollins"
   }
  ],
  "schedule": {
@@ -12139,7 +12063,7 @@
     "C"
    ],
    "team": "TOR",
-   "injury": "DAY_TO_DAY",
+   "injury": "OUT",
    "pct": null,
    "avg": {
     "PTS": 13.2,
@@ -13281,7 +13205,7 @@
     "C"
    ],
    "team": "BOS",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 11.25,
@@ -13330,6 +13254,64 @@
     "FTM": 1.9615384615384615,
     "FTA": 3.076923076923077,
     "GP": 26.0
+   }
+  },
+  {
+   "name": "Brayden Burries",
+   "pos": "SG",
+   "elig": [
+    "SG"
+   ],
+   "team": "MIL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 14.857142857142858,
+    "REB": 5.285714285714286,
+    "AST": 3.5714285714285716,
+    "STL": 2.0,
+    "BLK": 0.0,
+    "3PM": 1.5714285714285714,
+    "FG%": 0.44186047,
+    "FT%": 0.85,
+    "TO": 1.4285714285714286,
+    "FGM": 5.428571428571429,
+    "FGA": 12.285714285714286,
+    "FTM": 2.4285714285714284,
+    "FTA": 2.857142857142857,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 11.619718309859154,
+    "REB": 2.704225352112676,
+    "AST": 4.098591549295775,
+    "STL": 1.0985915492957747,
+    "BLK": 0.29577464788732394,
+    "3PM": 1.0704225352112675,
+    "FG%": 0.449,
+    "FT%": 0.821,
+    "TO": 2.0985915492957745,
+    "FGM": 3.9577464788732395,
+    "FGA": 8.80281690140845,
+    "FTM": 2.6338028169014085,
+    "FTA": 3.1971830985915495,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 12.258064516129032,
+    "REB": 5.580645161290323,
+    "AST": 2.838709677419355,
+    "STL": 1.096774193548387,
+    "BLK": 0.12903225806451613,
+    "3PM": 1.1935483870967742,
+    "FG%": 0.44554455,
+    "FT%": 0.76842105,
+    "TO": 1.4193548387096775,
+    "FGM": 4.354838709677419,
+    "FGA": 9.774193548387096,
+    "FTM": 2.3548387096774195,
+    "FTA": 3.064516129032258,
+    "GP": 31.0
    }
   },
   {
@@ -22360,52 +22342,16 @@
     "FTA": 0.4827586206896552,
     "GP": 29.0
    }
-  },
-  {
-   "name": "Luka Garza",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "BOS",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 9.5,
-    "REB": 3.0,
-    "AST": 2.25,
-    "STL": 0.25,
-    "BLK": 1.0,
-    "3PM": 1.75,
-    "FG%": 0.53846154,
-    "FT%": 0.5,
-    "TO": 0.25,
-    "FGM": 3.5,
-    "FGA": 6.5,
-    "FTM": 0.75,
-    "FTA": 1.5,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 5.777777777777778,
-    "REB": 2.6666666666666665,
-    "AST": 1.2962962962962963,
-    "STL": 0.25925925925925924,
-    "BLK": 0.4074074074074074,
-    "3PM": 0.9259259259259259,
-    "FG%": 0.46218487,
-    "FT%": 0.6,
-    "TO": 0.48148148148148145,
-    "FGM": 2.037037037037037,
-    "FGA": 4.407407407407407,
-    "FTM": 0.7777777777777778,
-    "FTA": 1.2962962962962963,
-    "GP": 27.0
-   }
   }
  ],
  "news": [
+  {
+   "source": "RotoWire",
+   "title": "Neemias Queta: Available Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/neemias-queta-5333",
+   "published": "Wed, 23 Dec 2026 3:28:00 PM PST",
+   "summary": "Queta (knee) is available for Wednesday's game against the Trail Blazers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
   {
    "source": "RotoWire",
    "title": "Tari Eason: Available to play",
@@ -22433,13 +22379,6 @@
    "link": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
    "published": "Wed, 23 Dec 2026 1:20:00 PM PST",
    "summary": "Sabonis (thigh) is available for Wednesday's game against the Mavericks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Stephen Curry: Questionable Wednesday",
-   "link": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-   "published": "Wed, 23 Dec 2026 12:51:00 PM PST",
-   "summary": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -22872,6 +22811,12 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-23T23:39:47.946000",
+   "team": "Wembelieve I can fly",
+   "action": "DROPPED",
+   "player": "Brayden Burries"
+  },
   {
    "date": "2026-12-23T14:10:17.158000",
    "team": "Rubio Bzeit ",
@@ -26465,12 +26410,6 @@
    "team": "Crackheads",
    "action": "DROPPED",
    "player": "Mo Bamba"
-  },
-  {
-   "date": "2026-11-07T00:46:16.010000",
-   "team": "Murray Had a Little Lamb",
-   "action": "FA ADDED",
-   "player": "Kingston Flemings"
   }
  ],
  "pct_hist": {},
@@ -26609,6 +26548,6 @@
   "picked_total": 2875.0,
   "direct_total": 2875.0,
   "direct_teams": 10,
-  "run_seconds": 5.1
+  "run_seconds": 3.5
  }
 }
