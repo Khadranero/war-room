@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:40:30.249137Z",
+ "updated": "2026-12-23T13:50:30.744361Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -9966,7 +9966,7 @@
      "PF",
      "C"
     ],
-    "slot": "UT",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "NOP",
     "avg": {
@@ -10258,7 +10258,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "MIN",
     "avg": {
@@ -10315,7 +10315,7 @@
     "elig": [
      "SF"
     ],
-    "slot": "F",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "LAL",
     "avg": {
@@ -10578,7 +10578,7 @@
     "elig": [
      "SF"
     ],
-    "slot": "SF",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "DAL",
     "avg": {
@@ -11678,42 +11678,6 @@
    "team": "Crackheads",
    "action": "FA ADDED",
    "player": "Egor Demin"
-  },
-  {
-   "date": "2026-12-20T00:39:33.695000",
-   "team": "Pasta Warriors",
-   "action": "DROPPED",
-   "player": "Naji Marshall"
-  },
-  {
-   "date": "2026-12-20T00:39:33.695000",
-   "team": "Pasta Warriors",
-   "action": "FA ADDED",
-   "player": "Isaiah Joe"
-  },
-  {
-   "date": "2026-12-20T00:39:13.753000",
-   "team": "Pasta Warriors",
-   "action": "DROPPED",
-   "player": "Cameron Johnson"
-  },
-  {
-   "date": "2026-12-20T00:39:13.753000",
-   "team": "Pasta Warriors",
-   "action": "FA ADDED",
-   "player": "Saddiq Bey"
-  },
-  {
-   "date": "2026-12-20T00:12:00.218000",
-   "team": "Akumpo",
-   "action": "FA ADDED",
-   "player": "Khaman Maluach"
-  },
-  {
-   "date": "2026-12-20T00:12:00.218000",
-   "team": "Akumpo",
-   "action": "DROPPED",
-   "player": "Ryan Kalkbrenner"
   }
  ],
  "schedule": {
@@ -26696,6 +26660,6 @@
   "picked_total": 2875.0,
   "direct_total": 2875.0,
   "direct_teams": 10,
-  "run_seconds": 3.6
+  "run_seconds": 4.2
  }
 }
