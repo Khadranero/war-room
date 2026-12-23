@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:20:45.635351Z",
+ "updated": "2026-12-23T21:30:56.084060Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -16489,50 +16489,6 @@
    }
   },
   {
-   "name": "Dominick Barlow",
-   "pos": "PF",
-   "elig": [
-    "PF",
-    "C"
-   ],
-   "team": "PHL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 6.0,
-    "REB": 3.0,
-    "AST": 0.6,
-    "STL": 0.6,
-    "BLK": 0.8,
-    "3PM": 0.2,
-    "FG%": 0.63636364,
-    "FT%": 0.25,
-    "TO": 0.8,
-    "FGM": 2.8,
-    "FGA": 4.4,
-    "FTM": 0.2,
-    "FTA": 0.8,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 8.454545454545455,
-    "REB": 4.636363636363637,
-    "AST": 0.5454545454545454,
-    "STL": 0.8181818181818182,
-    "BLK": 1.0909090909090908,
-    "3PM": 0.18181818181818182,
-    "FG%": 0.65671642,
-    "FT%": 0.42857143,
-    "TO": 0.6363636363636364,
-    "FGM": 4.0,
-    "FGA": 6.090909090909091,
-    "FTM": 0.2727272727272727,
-    "FTA": 0.6363636363636364,
-    "GP": 11.0
-   }
-  },
-  {
    "name": "Isaiah Jackson",
    "pos": "PF",
    "elig": [
@@ -16588,6 +16544,50 @@
     "FTM": 0.8461538461538461,
     "FTA": 1.3846153846153846,
     "GP": 26.0
+   }
+  },
+  {
+   "name": "Dominick Barlow",
+   "pos": "PF",
+   "elig": [
+    "PF",
+    "C"
+   ],
+   "team": "PHL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 6.0,
+    "REB": 3.0,
+    "AST": 0.6,
+    "STL": 0.6,
+    "BLK": 0.8,
+    "3PM": 0.2,
+    "FG%": 0.63636364,
+    "FT%": 0.25,
+    "TO": 0.8,
+    "FGM": 2.8,
+    "FGA": 4.4,
+    "FTM": 0.2,
+    "FTA": 0.8,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 8.454545454545455,
+    "REB": 4.636363636363637,
+    "AST": 0.5454545454545454,
+    "STL": 0.8181818181818182,
+    "BLK": 1.0909090909090908,
+    "3PM": 0.18181818181818182,
+    "FG%": 0.65671642,
+    "FT%": 0.42857143,
+    "TO": 0.6363636363636364,
+    "FGM": 4.0,
+    "FGA": 6.090909090909091,
+    "FTM": 0.2727272727272727,
+    "FTA": 0.6363636363636364,
+    "GP": 11.0
    }
   },
   {
@@ -18237,6 +18237,64 @@
    }
   },
   {
+   "name": "Nikola Jovic",
+   "pos": "PF",
+   "elig": [
+    "PF"
+   ],
+   "team": "MIA",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 9.285714285714286,
+    "REB": 2.7142857142857144,
+    "AST": 2.5714285714285716,
+    "STL": 0.0,
+    "BLK": 0.14285714285714285,
+    "3PM": 2.2857142857142856,
+    "FG%": 0.61111111,
+    "FT%": 0.625,
+    "TO": 1.0,
+    "FGM": 3.142857142857143,
+    "FGA": 5.142857142857143,
+    "FTM": 0.7142857142857143,
+    "FTA": 1.1428571428571428,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 9.67605633802817,
+    "REB": 4.197183098591549,
+    "AST": 2.8028169014084505,
+    "STL": 0.704225352112676,
+    "BLK": 0.39436619718309857,
+    "3PM": 1.352112676056338,
+    "FG%": 0.386,
+    "FT%": 0.703,
+    "TO": 1.704225352112676,
+    "FGM": 3.2816901408450705,
+    "FGA": 8.507042253521126,
+    "FTM": 1.7605633802816902,
+    "FTA": 2.507042253521127,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 5.8,
+    "REB": 2.75,
+    "AST": 2.3,
+    "STL": 0.25,
+    "BLK": 0.4,
+    "3PM": 1.15,
+    "FG%": 0.46341463,
+    "FT%": 0.68,
+    "TO": 0.85,
+    "FGM": 1.9,
+    "FGA": 4.1,
+    "FTM": 0.85,
+    "FTA": 1.25,
+    "GP": 20.0
+   }
+  },
+  {
    "name": "Bub Carrington",
    "pos": "PG",
    "elig": [
@@ -18293,64 +18351,6 @@
     "FTM": 0.3333333333333333,
     "FTA": 0.375,
     "GP": 24.0
-   }
-  },
-  {
-   "name": "Nikola Jovic",
-   "pos": "PF",
-   "elig": [
-    "PF"
-   ],
-   "team": "MIA",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 9.285714285714286,
-    "REB": 2.7142857142857144,
-    "AST": 2.5714285714285716,
-    "STL": 0.0,
-    "BLK": 0.14285714285714285,
-    "3PM": 2.2857142857142856,
-    "FG%": 0.61111111,
-    "FT%": 0.625,
-    "TO": 1.0,
-    "FGM": 3.142857142857143,
-    "FGA": 5.142857142857143,
-    "FTM": 0.7142857142857143,
-    "FTA": 1.1428571428571428,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 9.67605633802817,
-    "REB": 4.197183098591549,
-    "AST": 2.8028169014084505,
-    "STL": 0.704225352112676,
-    "BLK": 0.39436619718309857,
-    "3PM": 1.352112676056338,
-    "FG%": 0.386,
-    "FT%": 0.703,
-    "TO": 1.704225352112676,
-    "FGM": 3.2816901408450705,
-    "FGA": 8.507042253521126,
-    "FTM": 1.7605633802816902,
-    "FTA": 2.507042253521127,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 5.8,
-    "REB": 2.75,
-    "AST": 2.3,
-    "STL": 0.25,
-    "BLK": 0.4,
-    "3PM": 1.15,
-    "FG%": 0.46341463,
-    "FT%": 0.68,
-    "TO": 0.85,
-    "FGM": 1.9,
-    "FGA": 4.1,
-    "FTM": 0.85,
-    "FTA": 1.25,
-    "GP": 20.0
    }
   },
   {
@@ -19025,6 +19025,50 @@
    }
   },
   {
+   "name": "Quenton Jackson",
+   "pos": "PG",
+   "elig": [
+    "PG",
+    "SG"
+   ],
+   "team": "IND",
+   "injury": "OUT",
+   "pct": null,
+   "avg": {
+    "PTS": 9.75,
+    "REB": 2.25,
+    "AST": 1.0,
+    "STL": 1.75,
+    "BLK": 0.25,
+    "3PM": 0.75,
+    "FG%": 0.53333333,
+    "FT%": 0.66666667,
+    "TO": 0.75,
+    "FGM": 4.0,
+    "FGA": 7.5,
+    "FTM": 1.0,
+    "FTA": 1.5,
+    "_src": "2027_last_30"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 9.095238095238095,
+    "REB": 3.1904761904761907,
+    "AST": 2.619047619047619,
+    "STL": 1.5238095238095237,
+    "BLK": 0.19047619047619047,
+    "3PM": 1.0,
+    "FG%": 0.47945205,
+    "FT%": 0.83333333,
+    "TO": 1.2380952380952381,
+    "FGM": 3.3333333333333335,
+    "FGA": 6.9523809523809526,
+    "FTM": 1.4285714285714286,
+    "FTA": 1.7142857142857142,
+    "GP": 21.0
+   }
+  },
+  {
    "name": "Gary Trent Jr.",
    "pos": "SG",
    "elig": [
@@ -19081,50 +19125,6 @@
     "FTM": 0.8571428571428571,
     "FTA": 1.1428571428571428,
     "GP": 14.0
-   }
-  },
-  {
-   "name": "Quenton Jackson",
-   "pos": "PG",
-   "elig": [
-    "PG",
-    "SG"
-   ],
-   "team": "IND",
-   "injury": "OUT",
-   "pct": null,
-   "avg": {
-    "PTS": 9.75,
-    "REB": 2.25,
-    "AST": 1.0,
-    "STL": 1.75,
-    "BLK": 0.25,
-    "3PM": 0.75,
-    "FG%": 0.53333333,
-    "FT%": 0.66666667,
-    "TO": 0.75,
-    "FGM": 4.0,
-    "FGA": 7.5,
-    "FTM": 1.0,
-    "FTA": 1.5,
-    "_src": "2027_last_30"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 9.095238095238095,
-    "REB": 3.1904761904761907,
-    "AST": 2.619047619047619,
-    "STL": 1.5238095238095237,
-    "BLK": 0.19047619047619047,
-    "3PM": 1.0,
-    "FG%": 0.47945205,
-    "FT%": 0.83333333,
-    "TO": 1.2380952380952381,
-    "FGM": 3.3333333333333335,
-    "FGA": 6.9523809523809526,
-    "FTM": 1.4285714285714286,
-    "FTA": 1.7142857142857142,
-    "GP": 21.0
    }
   },
   {
@@ -22420,6 +22420,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Domantas Sabonis: Available Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
+   "published": "Wed, 23 Dec 2026 1:20:00 PM PST",
+   "summary": "Sabonis (thigh) is available for Wednesday's game against the Mavericks.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Stephen Curry: Questionable Wednesday",
    "link": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
    "published": "Wed, 23 Dec 2026 12:51:00 PM PST",
@@ -22445,13 +22452,6 @@
    "link": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
    "published": "Wed, 23 Dec 2026 10:36:00 AM PST",
    "summary": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Zion Williamson: Out due to personal reasons",
-   "link": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
-   "published": "Wed, 23 Dec 2026 9:51:00 AM PST",
-   "summary": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.\n\n        Visit RotoWire.com for more analysis on this update."
   },
   {
    "source": "ESPN",
@@ -26733,6 +26733,6 @@
   "picked_total": 2875.0,
   "direct_total": 2875.0,
   "direct_teams": 10,
-  "run_seconds": 4.1
+  "run_seconds": 4.6
  }
 }
