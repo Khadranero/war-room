@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:20:44.806242Z",
+ "updated": "2026-12-24T12:30:35.410837Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -5348,61 +5348,61 @@
     }
    },
    {
-    "name": "Deandre Ayton",
+    "name": "Neemias Queta",
     "pos": "C",
     "elig": [
      "C"
     ],
     "slot": "BE",
     "injury": "ACTIVE",
-    "team": "WAS",
+    "team": "BOS",
     "avg": {
-     "PTS": 6.0,
-     "REB": 8.0,
-     "AST": 0.5,
-     "STL": 0.0,
-     "BLK": 1.0,
-     "3PM": 0.0,
-     "FG%": 0.75,
-     "FT%": 0.0,
-     "TO": 1.5,
-     "FGM": 3.0,
-     "FGA": 4.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
+     "PTS": 13.5,
+     "REB": 9.75,
+     "AST": 3.75,
+     "STL": 0.75,
+     "BLK": 1.25,
+     "3PM": 1.0,
+     "FG%": 0.55,
+     "FT%": 0.75,
+     "TO": 1.75,
+     "FGM": 5.5,
+     "FGA": 10.0,
+     "FTM": 1.5,
+     "FTA": 2.0,
      "_src": "2027_last_15"
     },
     "proj": {
-     "PTS": 11.46875,
-     "REB": 7.59375,
-     "AST": 1.0,
-     "STL": 0.59375,
-     "BLK": 0.703125,
-     "3PM": 0.03125,
-     "FG%": 0.609,
-     "FT%": 0.692,
-     "TO": 1.203125,
-     "FGM": 5.234375,
-     "FGA": 8.59375,
-     "FTM": 0.96875,
-     "FTA": 1.40625,
+     "PTS": 9.472222222222221,
+     "REB": 7.694444444444445,
+     "AST": 1.5,
+     "STL": 0.6944444444444444,
+     "BLK": 1.1944444444444444,
+     "3PM": 0.013888888888888888,
+     "FG%": 0.653,
+     "FT%": 0.706,
+     "TO": 0.9027777777777778,
+     "FGM": 3.986111111111111,
+     "FGA": 6.097222222222222,
+     "FTM": 1.4861111111111112,
+     "FTA": 2.0972222222222223,
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 3.7083333333333335,
-     "REB": 4.208333333333333,
-     "AST": 0.625,
-     "STL": 0.125,
-     "BLK": 0.3333333333333333,
-     "3PM": 0.0,
-     "FG%": 0.671875,
-     "FT%": 0.3,
-     "TO": 0.5833333333333334,
-     "FGM": 1.7916666666666667,
-     "FGA": 2.6666666666666665,
-     "FTM": 0.125,
-     "FTA": 0.4166666666666667,
-     "GP": 24.0
+     "PTS": 10.962962962962964,
+     "REB": 7.666666666666667,
+     "AST": 2.185185185185185,
+     "STL": 0.4074074074074074,
+     "BLK": 1.0740740740740742,
+     "3PM": 0.4074074074074074,
+     "FG%": 0.60621762,
+     "FT%": 0.6375,
+     "TO": 1.9259259259259258,
+     "FGM": 4.333333333333333,
+     "FGA": 7.148148148148148,
+     "FTM": 1.8888888888888888,
+     "FTA": 2.962962962962963,
+     "GP": 27.0
     }
    }
   ],
@@ -11402,6 +11402,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-24T12:23:36.943000",
+   "team": "Team Batrouni",
+   "action": "DROPPED",
+   "player": "Deandre Ayton"
+  },
+  {
+   "date": "2026-12-24T12:23:36.943000",
+   "team": "Team Batrouni",
+   "action": "FA ADDED",
+   "player": "Neemias Queta"
+  },
+  {
    "date": "2026-12-24T12:18:13.117000",
    "team": "Khadracadabra",
    "action": "FA ADDED",
@@ -13336,64 +13348,6 @@
    }
   },
   {
-   "name": "Neemias Queta",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "BOS",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 13.5,
-    "REB": 9.75,
-    "AST": 3.75,
-    "STL": 0.75,
-    "BLK": 1.25,
-    "3PM": 1.0,
-    "FG%": 0.55,
-    "FT%": 0.75,
-    "TO": 1.75,
-    "FGM": 5.5,
-    "FGA": 10.0,
-    "FTM": 1.5,
-    "FTA": 2.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 9.472222222222221,
-    "REB": 7.694444444444445,
-    "AST": 1.5,
-    "STL": 0.6944444444444444,
-    "BLK": 1.1944444444444444,
-    "3PM": 0.013888888888888888,
-    "FG%": 0.653,
-    "FT%": 0.706,
-    "TO": 0.9027777777777778,
-    "FGM": 3.986111111111111,
-    "FGA": 6.097222222222222,
-    "FTM": 1.4861111111111112,
-    "FTA": 2.0972222222222223,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 10.962962962962964,
-    "REB": 7.666666666666667,
-    "AST": 2.185185185185185,
-    "STL": 0.4074074074074074,
-    "BLK": 1.0740740740740742,
-    "3PM": 0.4074074074074074,
-    "FG%": 0.60621762,
-    "FT%": 0.6375,
-    "TO": 1.9259259259259258,
-    "FGM": 4.333333333333333,
-    "FGA": 7.148148148148148,
-    "FTM": 1.8888888888888888,
-    "FTA": 2.962962962962963,
-    "GP": 27.0
-   }
-  },
-  {
    "name": "Brayden Burries",
    "pos": "SG",
    "elig": [
@@ -15030,6 +14984,64 @@
     "FTM": 0.5,
     "FTA": 0.625,
     "GP": 16.0
+   }
+  },
+  {
+   "name": "Deandre Ayton",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "WAS",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 6.0,
+    "REB": 8.0,
+    "AST": 0.5,
+    "STL": 0.0,
+    "BLK": 1.0,
+    "3PM": 0.0,
+    "FG%": 0.75,
+    "FT%": 0.0,
+    "TO": 1.5,
+    "FGM": 3.0,
+    "FGA": 4.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 11.46875,
+    "REB": 7.59375,
+    "AST": 1.0,
+    "STL": 0.59375,
+    "BLK": 0.703125,
+    "3PM": 0.03125,
+    "FG%": 0.609,
+    "FT%": 0.692,
+    "TO": 1.203125,
+    "FGM": 5.234375,
+    "FGA": 8.59375,
+    "FTM": 0.96875,
+    "FTA": 1.40625,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 3.7083333333333335,
+    "REB": 4.208333333333333,
+    "AST": 0.625,
+    "STL": 0.125,
+    "BLK": 0.3333333333333333,
+    "3PM": 0.0,
+    "FG%": 0.671875,
+    "FT%": 0.3,
+    "TO": 0.5833333333333334,
+    "FGM": 1.7916666666666667,
+    "FGA": 2.6666666666666665,
+    "FTM": 0.125,
+    "FTA": 0.4166666666666667,
+    "GP": 24.0
    }
   },
   {
@@ -22395,6 +22407,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Jared McCain: Excels with 22 points",
+   "link": "https://www.rotowire.com//basketball/player/jared-mccain-6266",
+   "published": "Thu, 24 Dec 2026 4:18:00 AM PST",
+   "summary": "McCain contributed 22 points (9-16 FG, 4-10 3Pt), five rebounds, three assists and two steals across 34 minutes during Wednesday's 108-98 win over the Pelicans.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Shai Gilgeous-Alexander: Rallies late to notch win",
    "link": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
    "published": "Thu, 24 Dec 2026 4:16:00 AM PST",
@@ -22420,111 +22439,6 @@
    "link": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
    "published": "Wed, 23 Dec 2026 10:14:00 PM PST",
    "summary": "Acuff notched 28 points (10-24 FG, 6-13 3Pt, 2-2 FT), three rebounds, 11 assists and one block across 42 minutes during Wednesday's 117-111 loss to Dallas.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Cooper Flagg: Dishes out career-high 15 assists",
-   "link": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-   "published": "Wed, 23 Dec 2026 10:06:00 PM PST",
-   "summary": "Flagg compiled 39 points (9-18 FG, 2-6 3Pt, 19-23 FT), seven rebounds, 15 assists, one steal and one block across 38 minutes during Wednesday's 117-111 win over Sacramento.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Durant, sporting KD19s, open to reconciliation with Nike",
-   "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
-   "published": "Thu, 24 Dec 2026 07:09:35 EST",
-   "summary": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Wolves' DiVincenzo to return from torn Achilles on Christmas Day",
-   "link": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
-   "published": "Thu, 24 Dec 2026 07:09:36 EST",
-   "summary": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN."
-  },
-  {
-   "source": "ESPN",
-   "title": "Lakers sued in preemptive move by Charter, Spectrum SportsNet",
-   "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
-   "published": "Thu, 24 Dec 2026 07:09:36 EST",
-   "summary": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday."
-  },
-  {
-   "source": "ESPN",
-   "title": "LeBron dissolving interest in youth circuit: 'Nothing is changing with Nike and me'",
-   "link": "https://www.espn.com/nba/story/_/id/50870505/lebron-james-dissolving-interest-competitor-nike-programs",
-   "published": "Thu, 24 Dec 2026 07:09:36 EST",
-   "summary": "LeBron James reaffirmed his commitment to Nike on Wednesday night, announcing he is dissolving his interest in the Futures League."
-  },
-  {
-   "source": "ESPN",
-   "title": "Lakers' Doncic exits with quad contusion, status unknown for Christmas",
-   "link": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
-   "published": "Thu, 24 Dec 2026 07:09:35 EST",
-   "summary": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said."
-  },
-  {
-   "source": "ESPN",
-   "title": "Heat dancer taken off via stretcher after suffering medical emergency",
-   "link": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency",
-   "published": "Thu, 24 Dec 2026 07:09:36 EST",
-   "summary": "A Miami Heat dancer suffered a medical emergency during Wednesday's halftime performance. She is awake and alert and under evaluation, according to the team."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udc5f Two decades of shoes: Kevin Durant's signature Nike kicks through the years",
-   "link": "https://www.espn.com/nba/story/_/id/50860515/kevin-durant-nike-signature-shoes",
-   "published": "Thu, 24 Dec 2026 07:09:35 EST",
-   "summary": "Here's a look back at the 19 signature kicks the now-concluded partnership between the star forward and Nike produced."
-  },
-  {
-   "source": "ESPN",
-   "title": "'We don't get handouts like that': Why Philly's embrace of LeBron differs from L.A.'s",
-   "link": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
-   "published": "Wed, 23 Dec 2026 21:39:06 EST",
-   "summary": "Philly's embrace of LeBron James has been immediate -- a stark contrast to his lukewarm relationship to L.A."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA Power Rankings: The holiday wish list for each of the 30 teams",
-   "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
-   "published": "Wed, 23 Dec 2026 20:07:04 EST",
-   "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
-   "link": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
-   "published": "Wed, 23 Dec 2026 20:07:12 EST",
-   "summary": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers."
-  },
-  {
-   "source": "ESPN",
-   "title": "The NBA's most fearsome duo? It might be Wemby and the backboard",
-   "link": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
-   "published": "Tue, 22 Dec 2026 09:01:44 EST",
-   "summary": "San Antonio's 7-foot-4 superstar has found a new way to torment NBA defenses."
-  },
-  {
-   "source": "ESPN",
-   "title": "Out with the old: Clippers create holiday stockings out of fans' jerseys",
-   "link": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings",
-   "published": "Wed, 23 Dec 2026 09:14:00 EST",
-   "summary": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season."
-  },
-  {
-   "source": "ESPN",
-   "title": "Where to watch 2026 NBA 'Dunk the Halls' Christmas game",
-   "link": "https://www.espn.com/nba/story/_/id/50861200/where-watch-2026-nba-dunk-halls-christmas-game",
-   "published": "Tue, 22 Dec 2026 19:08:32 EST",
-   "summary": "Here's what to know about the animated showdown between the Knicks and Spurs."
-  },
-  {
-   "source": "ESPN",
-   "title": "Karabell on where Cooper Flagg will be drafted next season",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50859105/fantasy-basketball-trends-nba-2026-2027",
-   "published": "Tue, 22 Dec 2026 13:12:52 EST",
-   "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy."
   }
  ],
  "games": {
@@ -22916,6 +22830,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-24T12:23:36.943000",
+   "team": "Team Batrouni",
+   "action": "DROPPED",
+   "player": "Deandre Ayton"
+  },
+  {
+   "date": "2026-12-24T12:23:36.943000",
+   "team": "Team Batrouni",
+   "action": "FA ADDED",
+   "player": "Neemias Queta"
+  },
   {
    "date": "2026-12-24T12:18:13.117000",
    "team": "Khadracadabra",
@@ -26503,18 +26429,6 @@
    "team": "Pasta Warriors",
    "action": "FA ADDED",
    "player": "Rui Hachimura"
-  },
-  {
-   "date": "2026-11-08T06:10:03.067000",
-   "team": "Crackheads",
-   "action": "FA ADDED",
-   "player": "Naji Marshall"
-  },
-  {
-   "date": "2026-11-08T06:10:03.067000",
-   "team": "Crackheads",
-   "action": "DROPPED",
-   "player": "Aday Mara"
   }
  ],
  "pct_hist": {},
@@ -26653,6 +26567,6 @@
   "picked_total": 5770.0,
   "direct_total": 5770.0,
   "direct_teams": 10,
-  "run_seconds": 5.3
+  "run_seconds": 5.0
  }
 }
