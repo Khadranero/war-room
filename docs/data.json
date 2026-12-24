@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:00:53.247635Z",
+ "updated": "2026-12-24T00:10:32.493077Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -5883,7 +5883,7 @@
      "SF"
     ],
     "slot": "SG",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "MEM",
     "avg": {
      "PTS": 24.714285714285715,
@@ -13380,7 +13380,7 @@
     "PG"
    ],
    "team": "MIN",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 19.25,
@@ -22347,6 +22347,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Dean Wade: Starting Wednesday",
+   "link": "https://www.rotowire.com//basketball/player/dean-wade-4893",
+   "published": "Wed, 23 Dec 2026 4:07:00 PM PST",
+   "summary": "Wade will start Wednesday against the Rockets, Lachard Binkley of SI.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Ryan Kalkbrenner: Starting Wednesday",
    "link": "https://www.rotowire.com//basketball/player/ryan-kalkbrenner-6567",
    "published": "Wed, 23 Dec 2026 3:38:00 PM PST",
@@ -22372,13 +22379,6 @@
    "link": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
    "published": "Wed, 23 Dec 2026 3:02:00 PM PST",
    "summary": "Davis (back) has been ruled out for Wednesday's game against Cleveland.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jalen Brunson: Available to play",
-   "link": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-   "published": "Wed, 23 Dec 2026 2:40:00 PM PST",
-   "summary": "Brunson (wrist) is available for Wednesday's game against the Jazz, Kristian Winfield of the New York Daily News reports.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26548,6 +26548,6 @@
   "picked_total": 2875.0,
   "direct_total": 2875.0,
   "direct_teams": 10,
-  "run_seconds": 5.6
+  "run_seconds": 5.0
  }
 }
