@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:10:34.101014Z",
+ "updated": "2026-12-24T12:20:44.806242Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -7935,63 +7935,33 @@
     }
    },
    {
-    "name": "Mikal Bridges",
-    "pos": "SF",
+    "name": "Donte DiVincenzo",
+    "pos": "SG",
     "elig": [
-     "SG",
-     "SF"
+     "PG",
+     "SG"
     ],
-    "slot": "SF",
-    "injury": "ACTIVE",
-    "team": "NYK",
-    "avg": {
-     "PTS": 18.571428571428573,
-     "REB": 3.857142857142857,
-     "AST": 3.5714285714285716,
-     "STL": 1.2857142857142858,
-     "BLK": 0.5714285714285714,
-     "3PM": 3.5714285714285716,
-     "FG%": 0.47169811,
-     "FT%": 0.625,
-     "TO": 1.0,
-     "FGM": 7.142857142857143,
-     "FGA": 15.142857142857142,
-     "FTM": 0.7142857142857143,
-     "FTA": 1.1428571428571428,
-     "_src": "2027_last_15"
-    },
+    "slot": "BE",
+    "injury": "OUT",
+    "team": "MIN",
+    "avg": {},
     "proj": {
-     "PTS": 15.195121951219512,
-     "REB": 3.6951219512195124,
-     "AST": 3.6951219512195124,
-     "STL": 1.1951219512195121,
-     "BLK": 0.6951219512195121,
-     "3PM": 1.951219512195122,
-     "FG%": 0.488,
-     "FT%": 0.823,
-     "TO": 1.1951219512195121,
-     "FGM": 6.048780487804878,
-     "FGA": 12.402439024390244,
-     "FTM": 1.146341463414634,
-     "FTA": 1.4024390243902438,
+     "PTS": 10.25,
+     "REB": 3.25,
+     "AST": 3.0,
+     "STL": 1.0,
+     "BLK": 0.25,
+     "3PM": 2.5,
+     "FG%": 0.41,
+     "FT%": 0.747,
+     "TO": 1.25,
+     "FGM": 3.5,
+     "FGA": 8.25,
+     "FTM": 0.75,
+     "FTA": 1.0,
      "_src": "2027_projected"
     },
-    "season": {
-     "PTS": 11.766666666666667,
-     "REB": 3.6666666666666665,
-     "AST": 2.933333333333333,
-     "STL": 1.1,
-     "BLK": 0.5666666666666667,
-     "3PM": 1.8,
-     "FG%": 0.45283019,
-     "FT%": 0.6875,
-     "TO": 1.2666666666666666,
-     "FGM": 4.8,
-     "FGA": 10.6,
-     "FTM": 0.36666666666666664,
-     "FTA": 0.5333333333333333,
-     "GP": 30.0
-    }
+    "season": {}
    }
   ],
   "Real Men Eat Ass(ouad)": [
@@ -11432,6 +11402,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-24T12:18:13.117000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Donte DiVincenzo"
+  },
+  {
+   "date": "2026-12-24T12:18:13.117000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Mikal Bridges"
+  },
+  {
    "date": "2026-12-24T09:38:35.103000",
    "team": "Rubio Bzeit ",
    "action": "DROPPED",
@@ -11856,6 +11838,65 @@
     "FTM": 5.5,
     "FTA": 5.5,
     "GP": 2.0
+   }
+  },
+  {
+   "name": "Mikal Bridges",
+   "pos": "SF",
+   "elig": [
+    "SG",
+    "SF"
+   ],
+   "team": "NYK",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 18.571428571428573,
+    "REB": 3.857142857142857,
+    "AST": 3.5714285714285716,
+    "STL": 1.2857142857142858,
+    "BLK": 0.5714285714285714,
+    "3PM": 3.5714285714285716,
+    "FG%": 0.47169811,
+    "FT%": 0.625,
+    "TO": 1.0,
+    "FGM": 7.142857142857143,
+    "FGA": 15.142857142857142,
+    "FTM": 0.7142857142857143,
+    "FTA": 1.1428571428571428,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 15.195121951219512,
+    "REB": 3.6951219512195124,
+    "AST": 3.6951219512195124,
+    "STL": 1.1951219512195121,
+    "BLK": 0.6951219512195121,
+    "3PM": 1.951219512195122,
+    "FG%": 0.488,
+    "FT%": 0.823,
+    "TO": 1.1951219512195121,
+    "FGM": 6.048780487804878,
+    "FGA": 12.402439024390244,
+    "FTM": 1.146341463414634,
+    "FTA": 1.4024390243902438,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 11.766666666666667,
+    "REB": 3.6666666666666665,
+    "AST": 2.933333333333333,
+    "STL": 1.1,
+    "BLK": 0.5666666666666667,
+    "3PM": 1.8,
+    "FG%": 0.45283019,
+    "FT%": 0.6875,
+    "TO": 1.2666666666666666,
+    "FGM": 4.8,
+    "FGA": 10.6,
+    "FTM": 0.36666666666666664,
+    "FTA": 0.5333333333333333,
+    "GP": 30.0
    }
   },
   {
@@ -16420,35 +16461,6 @@
     "FTA": 2.4074074074074074,
     "GP": 27.0
    }
-  },
-  {
-   "name": "Donte DiVincenzo",
-   "pos": "SG",
-   "elig": [
-    "PG",
-    "SG"
-   ],
-   "team": "MIN",
-   "injury": "OUT",
-   "pct": null,
-   "avg": {},
-   "proj": {
-    "PTS": 10.25,
-    "REB": 3.25,
-    "AST": 3.0,
-    "STL": 1.0,
-    "BLK": 0.25,
-    "3PM": 2.5,
-    "FG%": 0.41,
-    "FT%": 0.747,
-    "TO": 1.25,
-    "FGM": 3.5,
-    "FGA": 8.25,
-    "FTM": 0.75,
-    "FTA": 1.0,
-    "_src": "2027_projected"
-   },
-   "season": {}
   },
   {
    "name": "Sandro Mamukelashvili",
@@ -22383,6 +22395,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Shai Gilgeous-Alexander: Rallies late to notch win",
+   "link": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
+   "published": "Thu, 24 Dec 2026 4:16:00 AM PST",
+   "summary": "Gilgeous-Alexander supplied 20 points (7-16 FG, 3-5 3Pt, 3-3 FT), four rebounds, four assists and two blocks across 35 minutes during Wednesday's 108-98 victory over the Pelicans.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Michael Porter: Shooting slump continues",
+   "link": "https://www.rotowire.com//basketball/player/michael-porter-4375",
+   "published": "Thu, 24 Dec 2026 4:08:00 AM PST",
+   "summary": "Porter chipped in 11 points (5-14 FG, 1-5 3Pt), nine rebounds and one assist across 28 minutes during Wednesday's 108-98 loss to the Thunder.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Stephen Curry: Drops 32 points with 10 boards in loss",
    "link": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
    "published": "Wed, 23 Dec 2026 10:32:00 PM PST",
@@ -22403,18 +22429,102 @@
    "summary": "Flagg compiled 39 points (9-18 FG, 2-6 3Pt, 19-23 FT), seven rebounds, 15 assists, one steal and one block across 38 minutes during Wednesday's 117-111 win over Sacramento.\n\n        Visit RotoWire.com for more analysis on this update."
   },
   {
-   "source": "RotoWire",
-   "title": "Jamal Murray: Explodes for 39 points with eight triples",
-   "link": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
-   "published": "Wed, 23 Dec 2026 9:55:00 PM PST",
-   "summary": "Murray posted 39 points (12-16 FG, 8-12 3Pt, 7-7 FT), seven rebounds, seven assists and one block across 30 minutes during Wednesday's 132-110 win over the Lakers.\n\n        Visit RotoWire.com for more analysis on this update."
+   "source": "ESPN",
+   "title": "Durant, sporting KD19s, open to reconciliation with Nike",
+   "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+   "published": "Thu, 24 Dec 2026 07:09:35 EST",
+   "summary": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him."
   },
   {
-   "source": "RotoWire",
-   "title": "Luka Doncic: May have averted major injury",
-   "link": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-   "published": "Wed, 23 Dec 2026 9:47:00 PM PST",
-   "summary": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.\n\n        Visit RotoWire.com for more analysis on this update."
+   "source": "ESPN",
+   "title": "Sources: Wolves' DiVincenzo to return from torn Achilles on Christmas Day",
+   "link": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
+   "published": "Thu, 24 Dec 2026 07:09:36 EST",
+   "summary": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN."
+  },
+  {
+   "source": "ESPN",
+   "title": "Lakers sued in preemptive move by Charter, Spectrum SportsNet",
+   "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
+   "published": "Thu, 24 Dec 2026 07:09:36 EST",
+   "summary": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday."
+  },
+  {
+   "source": "ESPN",
+   "title": "LeBron dissolving interest in youth circuit: 'Nothing is changing with Nike and me'",
+   "link": "https://www.espn.com/nba/story/_/id/50870505/lebron-james-dissolving-interest-competitor-nike-programs",
+   "published": "Thu, 24 Dec 2026 07:09:36 EST",
+   "summary": "LeBron James reaffirmed his commitment to Nike on Wednesday night, announcing he is dissolving his interest in the Futures League."
+  },
+  {
+   "source": "ESPN",
+   "title": "Lakers' Doncic exits with quad contusion, status unknown for Christmas",
+   "link": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
+   "published": "Thu, 24 Dec 2026 07:09:35 EST",
+   "summary": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said."
+  },
+  {
+   "source": "ESPN",
+   "title": "Heat dancer taken off via stretcher after suffering medical emergency",
+   "link": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency",
+   "published": "Thu, 24 Dec 2026 07:09:36 EST",
+   "summary": "A Miami Heat dancer suffered a medical emergency during Wednesday's halftime performance. She is awake and alert and under evaluation, according to the team."
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83d\udc5f Two decades of shoes: Kevin Durant's signature Nike kicks through the years",
+   "link": "https://www.espn.com/nba/story/_/id/50860515/kevin-durant-nike-signature-shoes",
+   "published": "Thu, 24 Dec 2026 07:09:35 EST",
+   "summary": "Here's a look back at the 19 signature kicks the now-concluded partnership between the star forward and Nike produced."
+  },
+  {
+   "source": "ESPN",
+   "title": "'We don't get handouts like that': Why Philly's embrace of LeBron differs from L.A.'s",
+   "link": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
+   "published": "Wed, 23 Dec 2026 21:39:06 EST",
+   "summary": "Philly's embrace of LeBron James has been immediate -- a stark contrast to his lukewarm relationship to L.A."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA Power Rankings: The holiday wish list for each of the 30 teams",
+   "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+   "published": "Wed, 23 Dec 2026 20:07:04 EST",
+   "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
+   "link": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+   "published": "Wed, 23 Dec 2026 20:07:12 EST",
+   "summary": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers."
+  },
+  {
+   "source": "ESPN",
+   "title": "The NBA's most fearsome duo? It might be Wemby and the backboard",
+   "link": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
+   "published": "Tue, 22 Dec 2026 09:01:44 EST",
+   "summary": "San Antonio's 7-foot-4 superstar has found a new way to torment NBA defenses."
+  },
+  {
+   "source": "ESPN",
+   "title": "Out with the old: Clippers create holiday stockings out of fans' jerseys",
+   "link": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings",
+   "published": "Wed, 23 Dec 2026 09:14:00 EST",
+   "summary": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season."
+  },
+  {
+   "source": "ESPN",
+   "title": "Where to watch 2026 NBA 'Dunk the Halls' Christmas game",
+   "link": "https://www.espn.com/nba/story/_/id/50861200/where-watch-2026-nba-dunk-halls-christmas-game",
+   "published": "Tue, 22 Dec 2026 19:08:32 EST",
+   "summary": "Here's what to know about the animated showdown between the Knicks and Spurs."
+  },
+  {
+   "source": "ESPN",
+   "title": "Karabell on where Cooper Flagg will be drafted next season",
+   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50859105/fantasy-basketball-trends-nba-2026-2027",
+   "published": "Tue, 22 Dec 2026 13:12:52 EST",
+   "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy."
   }
  ],
  "games": {
@@ -22806,6 +22916,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-24T12:18:13.117000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Donte DiVincenzo"
+  },
+  {
+   "date": "2026-12-24T12:18:13.117000",
+   "team": "Khadracadabra",
+   "action": "DROPPED",
+   "player": "Mikal Bridges"
+  },
   {
    "date": "2026-12-24T09:38:35.103000",
    "team": "Rubio Bzeit ",
@@ -26393,18 +26515,6 @@
    "team": "Crackheads",
    "action": "DROPPED",
    "player": "Aday Mara"
-  },
-  {
-   "date": "2026-11-07T19:09:22.991000",
-   "team": "Momo in Six",
-   "action": "FA ADDED",
-   "player": "Meleek Thomas"
-  },
-  {
-   "date": "2026-11-07T19:09:22.991000",
-   "team": "Momo in Six",
-   "action": "DROPPED",
-   "player": "Grayson Allen"
   }
  ],
  "pct_hist": {},
@@ -26543,6 +26653,6 @@
   "picked_total": 5770.0,
   "direct_total": 5770.0,
   "direct_teams": 10,
-  "run_seconds": 5.8
+  "run_seconds": 5.3
  }
 }
