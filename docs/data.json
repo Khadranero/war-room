@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:30:48.695503Z",
+ "updated": "2026-12-24T09:40:30.612723Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -3601,64 +3601,6 @@
     "season": {}
    },
    {
-    "name": "Zach Edey",
-    "pos": "C",
-    "elig": [
-     "C"
-    ],
-    "slot": "C",
-    "injury": "ACTIVE",
-    "team": "MEM",
-    "avg": {
-     "PTS": 9.375,
-     "REB": 7.25,
-     "AST": 1.375,
-     "STL": 0.375,
-     "BLK": 1.0,
-     "3PM": 0.125,
-     "FG%": 0.62222222,
-     "FT%": 0.81818182,
-     "TO": 1.375,
-     "FGM": 3.5,
-     "FGA": 5.625,
-     "FTM": 2.25,
-     "FTA": 2.75,
-     "_src": "2027_last_15"
-    },
-    "proj": {
-     "PTS": 12.725806451612904,
-     "REB": 10.806451612903226,
-     "AST": 1.1935483870967742,
-     "STL": 0.6935483870967742,
-     "BLK": 1.8064516129032258,
-     "3PM": 0.20967741935483872,
-     "FG%": 0.609,
-     "FT%": 0.751,
-     "TO": 2.096774193548387,
-     "FGM": 5.241935483870968,
-     "FGA": 8.596774193548388,
-     "FTM": 2.032258064516129,
-     "FTA": 2.693548387096774,
-     "_src": "2027_projected"
-    },
-    "season": {
-     "PTS": 8.846153846153847,
-     "REB": 7.0,
-     "AST": 1.0,
-     "STL": 0.3076923076923077,
-     "BLK": 1.0384615384615385,
-     "3PM": 0.07692307692307693,
-     "FG%": 0.59863946,
-     "FT%": 0.86666667,
-     "TO": 1.2692307692307692,
-     "FGM": 3.3846153846153846,
-     "FGA": 5.653846153846154,
-     "FTM": 2.0,
-     "FTA": 2.3076923076923075,
-     "GP": 26.0
-    }
-   },
-   {
     "name": "Daniss Jenkins",
     "pos": "PG",
     "elig": [
@@ -3699,6 +3641,65 @@
      "FTM": 2.0,
      "FTA": 2.2333333333333334,
      "GP": 30.0
+    }
+   },
+   {
+    "name": "Rui Hachimura",
+    "pos": "PF",
+    "elig": [
+     "SF",
+     "PF"
+    ],
+    "slot": "BE",
+    "injury": "ACTIVE",
+    "team": "DEN",
+    "avg": {
+     "PTS": 13.333333333333334,
+     "REB": 6.666666666666667,
+     "AST": 0.5,
+     "STL": 0.6666666666666666,
+     "BLK": 0.16666666666666666,
+     "3PM": 2.3333333333333335,
+     "FG%": 0.46153846,
+     "FT%": 0.85714286,
+     "TO": 0.6666666666666666,
+     "FGM": 5.0,
+     "FGA": 10.833333333333334,
+     "FTM": 1.0,
+     "FTA": 1.1666666666666667,
+     "_src": "2027_last_15"
+    },
+    "proj": {
+     "PTS": 13.04225352112676,
+     "REB": 3.9014084507042255,
+     "AST": 1.0,
+     "STL": 0.6056338028169014,
+     "BLK": 0.39436619718309857,
+     "3PM": 1.8028169014084507,
+     "FG%": 0.55,
+     "FT%": 0.726,
+     "TO": 0.704225352112676,
+     "FGM": 5.112676056338028,
+     "FGA": 9.295774647887324,
+     "FTM": 1.0140845070422535,
+     "FTA": 1.3943661971830985,
+     "_src": "2027_projected"
+    },
+    "season": {
+     "PTS": 14.08,
+     "REB": 6.12,
+     "AST": 1.52,
+     "STL": 0.84,
+     "BLK": 0.24,
+     "3PM": 2.28,
+     "FG%": 0.44827586,
+     "FT%": 0.7,
+     "TO": 1.2,
+     "FGM": 5.2,
+     "FGA": 11.6,
+     "FTM": 1.4,
+     "FTA": 2.0,
+     "GP": 25.0
     }
    }
   ],
@@ -11431,6 +11432,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-24T09:38:35.103000",
+   "team": "Rubio Bzeit ",
+   "action": "DROPPED",
+   "player": "Zach Edey"
+  },
+  {
+   "date": "2026-12-24T09:38:35.103000",
+   "team": "Rubio Bzeit ",
+   "action": "FA ADDED",
+   "player": "Rui Hachimura"
+  },
+  {
    "date": "2026-12-24T09:04:05.539000",
    "team": "Pasta Warriors",
    "action": "DROPPED",
@@ -11591,12 +11604,6 @@
    "team": "Wembelieve I can fly",
    "action": "FA ADDED",
    "player": "Andrew Nembhard"
-  },
-  {
-   "date": "2026-12-21T08:37:07.422000",
-   "team": "Khadracadabra",
-   "action": "FA ADDED",
-   "player": "Mikal Bridges"
   }
  ],
  "schedule": {
@@ -12260,6 +12267,64 @@
     "FTM": 2.40625,
     "FTA": 2.84375,
     "GP": 32.0
+   }
+  },
+  {
+   "name": "Zach Edey",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "MEM",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 9.375,
+    "REB": 7.25,
+    "AST": 1.375,
+    "STL": 0.375,
+    "BLK": 1.0,
+    "3PM": 0.125,
+    "FG%": 0.62222222,
+    "FT%": 0.81818182,
+    "TO": 1.375,
+    "FGM": 3.5,
+    "FGA": 5.625,
+    "FTM": 2.25,
+    "FTA": 2.75,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 12.725806451612904,
+    "REB": 10.806451612903226,
+    "AST": 1.1935483870967742,
+    "STL": 0.6935483870967742,
+    "BLK": 1.8064516129032258,
+    "3PM": 0.20967741935483872,
+    "FG%": 0.609,
+    "FT%": 0.751,
+    "TO": 2.096774193548387,
+    "FGM": 5.241935483870968,
+    "FGA": 8.596774193548388,
+    "FTM": 2.032258064516129,
+    "FTA": 2.693548387096774,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 8.846153846153847,
+    "REB": 7.0,
+    "AST": 1.0,
+    "STL": 0.3076923076923077,
+    "BLK": 1.0384615384615385,
+    "3PM": 0.07692307692307693,
+    "FG%": 0.59863946,
+    "FT%": 0.86666667,
+    "TO": 1.2692307692307692,
+    "FGM": 3.3846153846153846,
+    "FGA": 5.653846153846154,
+    "FTM": 2.0,
+    "FTA": 2.3076923076923075,
+    "GP": 26.0
    }
   },
   {
@@ -13168,65 +13233,6 @@
     "FTM": 2.5217391304347827,
     "FTA": 2.8260869565217392,
     "GP": 23.0
-   }
-  },
-  {
-   "name": "Rui Hachimura",
-   "pos": "PF",
-   "elig": [
-    "SF",
-    "PF"
-   ],
-   "team": "DEN",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 13.333333333333334,
-    "REB": 6.666666666666667,
-    "AST": 0.5,
-    "STL": 0.6666666666666666,
-    "BLK": 0.16666666666666666,
-    "3PM": 2.3333333333333335,
-    "FG%": 0.46153846,
-    "FT%": 0.85714286,
-    "TO": 0.6666666666666666,
-    "FGM": 5.0,
-    "FGA": 10.833333333333334,
-    "FTM": 1.0,
-    "FTA": 1.1666666666666667,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 13.04225352112676,
-    "REB": 3.9014084507042255,
-    "AST": 1.0,
-    "STL": 0.6056338028169014,
-    "BLK": 0.39436619718309857,
-    "3PM": 1.8028169014084507,
-    "FG%": 0.55,
-    "FT%": 0.726,
-    "TO": 0.704225352112676,
-    "FGM": 5.112676056338028,
-    "FGA": 9.295774647887324,
-    "FTM": 1.0140845070422535,
-    "FTA": 1.3943661971830985,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 14.08,
-    "REB": 6.12,
-    "AST": 1.52,
-    "STL": 0.84,
-    "BLK": 0.24,
-    "3PM": 2.28,
-    "FG%": 0.44827586,
-    "FT%": 0.7,
-    "TO": 1.2,
-    "FGM": 5.2,
-    "FGA": 11.6,
-    "FTM": 1.4,
-    "FTA": 2.0,
-    "GP": 25.0
    }
   },
   {
@@ -22409,104 +22415,6 @@
    "link": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
    "published": "Wed, 23 Dec 2026 9:47:00 PM PST",
    "summary": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Durant, sporting KD19s, open to reconciliation with Nike",
-   "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
-   "published": "Thu, 24 Dec 2026 02:54:40 EST",
-   "summary": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him."
-  },
-  {
-   "source": "ESPN",
-   "title": "Lakers sued in preemptive move by Charter, Spectrum SportsNet",
-   "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
-   "published": "Thu, 24 Dec 2026 02:54:40 EST",
-   "summary": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday."
-  },
-  {
-   "source": "ESPN",
-   "title": "Hart says Knicks all need to look in mirror as N.Y. falls to .500 and Spurs loom",
-   "link": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
-   "published": "Thu, 24 Dec 2026 02:54:40 EST",
-   "summary": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day."
-  },
-  {
-   "source": "ESPN",
-   "title": "LeBron dissolving interest in youth circuit: 'Nothing is changing with Nike and me'",
-   "link": "https://www.espn.com/nba/story/_/id/50870505/lebron-james-dissolving-interest-competitor-nike-programs",
-   "published": "Thu, 24 Dec 2026 02:54:40 EST",
-   "summary": "LeBron James reaffirmed his commitment to Nike on Wednesday night, announcing he is dissolving his interest in the Futures League."
-  },
-  {
-   "source": "ESPN",
-   "title": "Lakers' Doncic exits with quad contusion, status unknown for Christmas",
-   "link": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
-   "published": "Thu, 24 Dec 2026 02:54:40 EST",
-   "summary": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said."
-  },
-  {
-   "source": "ESPN",
-   "title": "Heat dancer taken off via stretcher after suffering medical emergency",
-   "link": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency",
-   "published": "Thu, 24 Dec 2026 02:54:40 EST",
-   "summary": "A Miami Heat dancer suffered a medical emergency during Wednesday's halftime performance. She is awake and alert and under evaluation, according to the team."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udc5f Two decades of shoes: Kevin Durant's signature Nike kicks through the years",
-   "link": "https://www.espn.com/nba/story/_/id/50860515/kevin-durant-nike-signature-shoes",
-   "published": "Thu, 24 Dec 2026 02:54:40 EST",
-   "summary": "Here's a look back at the 19 signature kicks the now-concluded partnership between the star forward and Nike produced."
-  },
-  {
-   "source": "ESPN",
-   "title": "'We don't get handouts like that': Why Philly's embrace of LeBron differs from L.A.'s",
-   "link": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
-   "published": "Wed, 23 Dec 2026 21:39:06 EST",
-   "summary": "Philly's embrace of LeBron James has been immediate -- a stark contrast to his lukewarm relationship to L.A."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA Power Rankings: The holiday wish list for each of the 30 teams",
-   "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
-   "published": "Wed, 23 Dec 2026 20:07:04 EST",
-   "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
-   "link": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
-   "published": "Wed, 23 Dec 2026 20:07:12 EST",
-   "summary": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers."
-  },
-  {
-   "source": "ESPN",
-   "title": "The NBA's most fearsome duo? It might be Wemby and the backboard",
-   "link": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
-   "published": "Tue, 22 Dec 2026 09:01:44 EST",
-   "summary": "San Antonio's 7-foot-4 superstar has found a new way to torment NBA defenses."
-  },
-  {
-   "source": "ESPN",
-   "title": "Out with the old: Clippers create holiday stockings out of fans' jerseys",
-   "link": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings",
-   "published": "Wed, 23 Dec 2026 09:14:00 EST",
-   "summary": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season."
-  },
-  {
-   "source": "ESPN",
-   "title": "Where to watch 2026 NBA 'Dunk the Halls' Christmas game",
-   "link": "https://www.espn.com/nba/story/_/id/50861200/where-watch-2026-nba-dunk-halls-christmas-game",
-   "published": "Tue, 22 Dec 2026 19:08:32 EST",
-   "summary": "Here's what to know about the animated showdown between the Knicks and Spurs."
-  },
-  {
-   "source": "ESPN",
-   "title": "Karabell on where Cooper Flagg will be drafted next season",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50859105/fantasy-basketball-trends-nba-2026-2027",
-   "published": "Tue, 22 Dec 2026 13:12:52 EST",
-   "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy."
   }
  ],
  "games": {
@@ -22898,6 +22806,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-24T09:38:35.103000",
+   "team": "Rubio Bzeit ",
+   "action": "DROPPED",
+   "player": "Zach Edey"
+  },
+  {
+   "date": "2026-12-24T09:38:35.103000",
+   "team": "Rubio Bzeit ",
+   "action": "FA ADDED",
+   "player": "Rui Hachimura"
+  },
   {
    "date": "2026-12-24T09:04:05.539000",
    "team": "Pasta Warriors",
@@ -26485,18 +26405,6 @@
    "team": "Momo in Six",
    "action": "DROPPED",
    "player": "Grayson Allen"
-  },
-  {
-   "date": "2026-11-07T09:04:23.707000",
-   "team": "AllThisToBeatLeGoat",
-   "action": "DROPPED",
-   "player": "Naji Marshall"
-  },
-  {
-   "date": "2026-11-07T09:04:23.707000",
-   "team": "Wembelieve I can fly",
-   "action": "DROPPED",
-   "player": "Naji Marshall"
   }
  ],
  "pct_hist": {},
@@ -26635,6 +26543,6 @@
   "picked_total": 5770.0,
   "direct_total": 5770.0,
   "direct_teams": 10,
-  "run_seconds": 3.0
+  "run_seconds": 3.9
  }
 }
