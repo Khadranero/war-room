@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:20:33.596666Z",
+ "updated": "2026-12-24T21:30:54.112344Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -14110,6 +14110,63 @@
    }
   },
   {
+   "name": "Mitchell Robinson",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "BOS",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 7.2,
+    "REB": 8.2,
+    "AST": 1.2,
+    "STL": 1.2,
+    "BLK": 2.4,
+    "3PM": 0.0,
+    "FG%": 0.76923077,
+    "FT%": 0.66666667,
+    "TO": 1.0,
+    "FGM": 2.0,
+    "FGA": 2.6,
+    "FTM": 3.2,
+    "FTA": 4.8,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 7.344262295081967,
+    "REB": 11.098360655737705,
+    "AST": 1.098360655737705,
+    "STL": 1.1967213114754098,
+    "BLK": 1.5081967213114753,
+    "FG%": 0.715,
+    "FT%": 0.417,
+    "TO": 0.9016393442622951,
+    "FGM": 3.2131147540983607,
+    "FGA": 4.508196721311475,
+    "FTM": 0.9180327868852459,
+    "FTA": 2.19672131147541,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 5.478260869565218,
+    "REB": 6.478260869565218,
+    "AST": 0.8260869565217391,
+    "STL": 0.7391304347826086,
+    "BLK": 1.173913043478261,
+    "3PM": 0.0,
+    "FG%": 0.69014085,
+    "FT%": 0.47457627,
+    "TO": 0.8695652173913043,
+    "FGM": 2.130434782608696,
+    "FGA": 3.0869565217391304,
+    "FTM": 1.2173913043478262,
+    "FTA": 2.5652173913043477,
+    "GP": 23.0
+   }
+  },
+  {
    "name": "Ja'Kobe Walter",
    "pos": "SG",
    "elig": [
@@ -14224,63 +14281,6 @@
     "FTM": 1.7307692307692308,
     "FTA": 2.6923076923076925,
     "GP": 26.0
-   }
-  },
-  {
-   "name": "Mitchell Robinson",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "BOS",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 7.2,
-    "REB": 8.2,
-    "AST": 1.2,
-    "STL": 1.2,
-    "BLK": 2.4,
-    "3PM": 0.0,
-    "FG%": 0.76923077,
-    "FT%": 0.66666667,
-    "TO": 1.0,
-    "FGM": 2.0,
-    "FGA": 2.6,
-    "FTM": 3.2,
-    "FTA": 4.8,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 7.344262295081967,
-    "REB": 11.098360655737705,
-    "AST": 1.098360655737705,
-    "STL": 1.1967213114754098,
-    "BLK": 1.5081967213114753,
-    "FG%": 0.715,
-    "FT%": 0.417,
-    "TO": 0.9016393442622951,
-    "FGM": 3.2131147540983607,
-    "FGA": 4.508196721311475,
-    "FTM": 0.9180327868852459,
-    "FTA": 2.19672131147541,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 5.478260869565218,
-    "REB": 6.478260869565218,
-    "AST": 0.8260869565217391,
-    "STL": 0.7391304347826086,
-    "BLK": 1.173913043478261,
-    "3PM": 0.0,
-    "FG%": 0.69014085,
-    "FT%": 0.47457627,
-    "TO": 0.8695652173913043,
-    "FGM": 2.130434782608696,
-    "FGA": 3.0869565217391304,
-    "FTM": 1.2173913043478262,
-    "FTA": 2.5652173913043477,
-    "GP": 23.0
    }
   },
   {
@@ -19055,50 +19055,6 @@
    }
   },
   {
-   "name": "Quenton Jackson",
-   "pos": "PG",
-   "elig": [
-    "PG",
-    "SG"
-   ],
-   "team": "IND",
-   "injury": "OUT",
-   "pct": null,
-   "avg": {
-    "PTS": 10.0,
-    "REB": 2.0,
-    "AST": 1.3333333333333333,
-    "STL": 2.3333333333333335,
-    "BLK": 0.3333333333333333,
-    "3PM": 0.6666666666666666,
-    "FG%": 0.57142857,
-    "FT%": 0.66666667,
-    "TO": 0.6666666666666666,
-    "FGM": 4.0,
-    "FGA": 7.0,
-    "FTM": 1.3333333333333333,
-    "FTA": 2.0,
-    "_src": "2027_last_30"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 9.095238095238095,
-    "REB": 3.1904761904761907,
-    "AST": 2.619047619047619,
-    "STL": 1.5238095238095237,
-    "BLK": 0.19047619047619047,
-    "3PM": 1.0,
-    "FG%": 0.47945205,
-    "FT%": 0.83333333,
-    "TO": 1.2380952380952381,
-    "FGM": 3.3333333333333335,
-    "FGA": 6.9523809523809526,
-    "FTM": 1.4285714285714286,
-    "FTA": 1.7142857142857142,
-    "GP": 21.0
-   }
-  },
-  {
    "name": "Julian Strawther",
    "pos": "SF",
    "elig": [
@@ -19154,6 +19110,50 @@
     "FTM": 1.25,
     "FTA": 1.5,
     "GP": 12.0
+   }
+  },
+  {
+   "name": "Quenton Jackson",
+   "pos": "PG",
+   "elig": [
+    "PG",
+    "SG"
+   ],
+   "team": "IND",
+   "injury": "OUT",
+   "pct": null,
+   "avg": {
+    "PTS": 10.0,
+    "REB": 2.0,
+    "AST": 1.3333333333333333,
+    "STL": 2.3333333333333335,
+    "BLK": 0.3333333333333333,
+    "3PM": 0.6666666666666666,
+    "FG%": 0.57142857,
+    "FT%": 0.66666667,
+    "TO": 0.6666666666666666,
+    "FGM": 4.0,
+    "FGA": 7.0,
+    "FTM": 1.3333333333333333,
+    "FTA": 2.0,
+    "_src": "2027_last_30"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 9.095238095238095,
+    "REB": 3.1904761904761907,
+    "AST": 2.619047619047619,
+    "STL": 1.5238095238095237,
+    "BLK": 0.19047619047619047,
+    "3PM": 1.0,
+    "FG%": 0.47945205,
+    "FT%": 0.83333333,
+    "TO": 1.2380952380952381,
+    "FGM": 3.3333333333333335,
+    "FGA": 6.9523809523809526,
+    "FTM": 1.4285714285714286,
+    "FTA": 1.7142857142857142,
+    "GP": 21.0
    }
   },
   {
@@ -22425,6 +22425,125 @@
    "link": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
    "published": "Thu, 24 Dec 2026 11:07:00 AM PST",
    "summary": "Podziemski notched 24 points (9-18 FG, 5-10 3Pt, 1-1 FT), five rebounds and one assist in 37 minutes during Wednesday's 114-109 loss to the Clippers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA on Christmas: What to watch in LeBron's return to L.A. and a Finals rematch",
+   "link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+   "published": "Thu, 24 Dec 2026 14:18:37 EST",
+   "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors."
+  },
+  {
+   "source": "ESPN",
+   "title": "Wolves' star guard Edwards (knee) targeting mid-to-late January return",
+   "link": "https://www.espn.com/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return",
+   "published": "Thu, 24 Dec 2026 14:51:03 EST",
+   "summary": "Timberwolves star guard Anthony Edwards has begun on-court workouts and is targeting a mid-to-late January return, according to ESPN's Shams Charania."
+  },
+  {
+   "source": "ESPN",
+   "title": "Durant, sporting KD19s, open to reconciliation with Nike",
+   "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+   "published": "Thu, 24 Dec 2026 14:51:03 EST",
+   "summary": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him."
+  },
+  {
+   "source": "ESPN",
+   "title": "Curry's flurry falls short as star still bothered by 'mysterious' injury in loss",
+   "link": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+   "published": "Thu, 24 Dec 2026 14:51:03 EST",
+   "summary": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers."
+  },
+  {
+   "source": "ESPN",
+   "title": "Lakers sued in preemptive move by Charter, Spectrum SportsNet",
+   "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
+   "published": "Thu, 24 Dec 2026 14:51:03 EST",
+   "summary": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday."
+  },
+  {
+   "source": "ESPN",
+   "title": "LeBron dissolving interest in youth circuit: 'Nothing is changing with Nike and me'",
+   "link": "https://www.espn.com/nba/story/_/id/50870505/lebron-james-dissolving-interest-competitor-nike-programs",
+   "published": "Thu, 24 Dec 2026 14:51:03 EST",
+   "summary": "LeBron James reaffirmed his commitment to Nike on Wednesday night, announcing he is dissolving his interest in the Futures League."
+  },
+  {
+   "source": "ESPN",
+   "title": "Sources: Sixers' Brown partners with ANTA to power his own brand",
+   "link": "https://www.espn.com/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741",
+   "published": "Thu, 24 Dec 2026 14:51:03 EST",
+   "summary": "Sixers star Jaylen Brown partnered with Chinese company ANTA to power his independently owned brand, 741 Performance, globally, sources told ESPN."
+  },
+  {
+   "source": "ESPN",
+   "title": "Lakers' Doncic exits with quad contusion, status unknown for Christmas",
+   "link": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
+   "published": "Thu, 24 Dec 2026 14:51:03 EST",
+   "summary": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said."
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83d\udc5f Two decades of shoes: Kevin Durant's signature Nike kicks through the years",
+   "link": "https://www.espn.com/nba/story/_/id/50860515/kevin-durant-nike-signature-shoes",
+   "published": "Thu, 24 Dec 2026 14:51:03 EST",
+   "summary": "Here's a look back at the 19 signature kicks the now-concluded partnership between the star forward and Nike produced."
+  },
+  {
+   "source": "ESPN",
+   "title": "Inside one of the fastest Achilles recoveries in NBA history",
+   "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+   "published": "Thu, 24 Dec 2026 15:58:49 EST",
+   "summary": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time."
+  },
+  {
+   "source": "ESPN",
+   "title": "'We don't get handouts like that': Why Philly's embrace of LeBron differs from L.A.'s",
+   "link": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
+   "published": "Thu, 24 Dec 2026 12:31:53 EST",
+   "summary": "Philly's embrace of LeBron James has been immediate -- a stark contrast to his lukewarm relationship to L.A."
+  },
+  {
+   "source": "ESPN",
+   "title": "The NBA's most fearsome duo? It might be Wemby and the backboard",
+   "link": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
+   "published": "Thu, 24 Dec 2026 07:51:18 EST",
+   "summary": "San Antonio's 7-foot-4 superstar has found a new way to torment NBA defenses."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA Power Rankings: The holiday wish list for each of the 30 teams",
+   "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+   "published": "Wed, 23 Dec 2026 20:07:04 EST",
+   "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings."
+  },
+  {
+   "source": "ESPN",
+   "title": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
+   "link": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+   "published": "Wed, 23 Dec 2026 20:07:12 EST",
+   "summary": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers."
+  },
+  {
+   "source": "ESPN",
+   "title": "Out with the old: Clippers create holiday stockings out of fans' jerseys",
+   "link": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings",
+   "published": "Wed, 23 Dec 2026 09:14:00 EST",
+   "summary": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season."
+  },
+  {
+   "source": "ESPN",
+   "title": "Where to watch 2026 NBA 'Dunk the Halls' Christmas game",
+   "link": "https://www.espn.com/nba/story/_/id/50861200/where-watch-2026-nba-dunk-halls-christmas-game",
+   "published": "Tue, 22 Dec 2026 19:08:32 EST",
+   "summary": "Here's what to know about the animated showdown between the Knicks and Spurs."
+  },
+  {
+   "source": "ESPN",
+   "title": "Karabell on where Cooper Flagg will be drafted next season",
+   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50859105/fantasy-basketball-trends-nba-2026-2027",
+   "published": "Tue, 22 Dec 2026 13:12:52 EST",
+   "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy."
   }
  ],
  "games": {
@@ -26553,6 +26672,6 @@
   "picked_total": 5770.0,
   "direct_total": 5770.0,
   "direct_teams": 10,
-  "run_seconds": 6.0
+  "run_seconds": 4.5
  }
 }
