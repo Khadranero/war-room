@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:50:28.191278Z",
+ "updated": "2026-12-25T08:00:40.835394Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -3169,7 +3169,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "DAY_TO_DAY",
     "team": "LAC",
     "avg": {
@@ -3650,7 +3650,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "DEN",
     "avg": {
@@ -3770,7 +3770,7 @@
      "SF",
      "PF"
     ],
-    "slot": "PF",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "NOP",
     "avg": {
@@ -3828,7 +3828,7 @@
     "elig": [
      "C"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "ATL",
     "avg": {
@@ -3887,7 +3887,7 @@
      "PG",
      "SG"
     ],
-    "slot": "G",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "TOR",
     "avg": {
@@ -4004,7 +4004,7 @@
      "SG",
      "SF"
     ],
-    "slot": "F",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "DET",
     "avg": {
@@ -4063,7 +4063,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "DEN",
     "avg": {
@@ -4179,7 +4179,7 @@
     "elig": [
      "C"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "ORL",
     "avg": {
@@ -4296,7 +4296,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "POR",
     "avg": {
@@ -4355,7 +4355,7 @@
      "SG",
      "SF"
     ],
-    "slot": "SF",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
@@ -7354,7 +7354,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "PHO",
     "avg": {
@@ -7941,7 +7941,7 @@
      "PG",
      "SG"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "OUT",
     "team": "MIN",
     "avg": {},
@@ -9821,7 +9821,7 @@
     "elig": [
      "C"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "IND",
     "avg": {
@@ -9879,7 +9879,7 @@
      "PF",
      "C"
     ],
-    "slot": "PF",
+    "slot": "UT",
     "injury": "OUT",
     "team": "NOP",
     "avg": {
@@ -10171,7 +10171,7 @@
     "elig": [
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "MIN",
     "avg": {
@@ -10493,7 +10493,7 @@
      "SF",
      "PF"
     ],
-    "slot": "UT",
+    "slot": "PF",
     "injury": "ACTIVE",
     "team": "LAL",
     "avg": {
@@ -10731,7 +10731,7 @@
      "PF",
      "C"
     ],
-    "slot": "PF",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "WAS",
     "avg": {
@@ -11288,7 +11288,7 @@
      "SF",
      "PF"
     ],
-    "slot": "BE",
+    "slot": "PF",
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
@@ -26554,7 +26554,7 @@
  "history_missing": [],
  "debug": {
   "matchup_period": 10,
-  "scoring_period": 66,
+  "scoring_period": 67,
   "variants": {
    "default": 5770.0,
    "sp": 5770.0,
@@ -26564,6 +26564,6 @@
   "picked_total": 5770.0,
   "direct_total": 5770.0,
   "direct_teams": 10,
-  "run_seconds": 4.7
+  "run_seconds": 3.7
  }
 }
