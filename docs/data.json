@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:40:29.538266Z",
+ "updated": "2026-12-26T17:50:29.061653Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -15139,7 +15139,7 @@
     "C"
    ],
    "team": "WAS",
-   "injury": "OUT",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 6.0,
@@ -16076,7 +16076,7 @@
     "SF"
    ],
    "team": "NOP",
-   "injury": "OUT",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 0.0,
@@ -21050,7 +21050,7 @@
     "PF"
    ],
    "team": "CHI",
-   "injury": "DAY_TO_DAY",
+   "injury": "OUT",
    "pct": null,
    "avg": {
     "PTS": 7.666666666666667,
@@ -22480,6 +22480,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Ja Morant: Not starting in return",
+   "link": "https://www.rotowire.com//basketball/player/ja-morant-4761",
+   "published": "Sat, 26 Dec 2026 9:41:00 AM PST",
+   "summary": "Morant won't start Saturday's game against Washington.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Caleb Wilson: Upgraded to probable",
    "link": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
    "published": "Sat, 26 Dec 2026 9:39:00 AM PST",
@@ -22505,13 +22512,6 @@
    "link": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
    "published": "Fri, 25 Dec 2026 10:22:00 PM PST",
    "summary": "Edgecombe recorded 21 points (8-12 FG, 1-3 3Pt, 4-5 FT), six rebounds, four assists, one block and two steals over 31 minutes during Friday's 126-104 win over the Lakers.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jayson Tatum: Dominates in crushing win",
-   "link": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
-   "published": "Fri, 25 Dec 2026 9:36:00 PM PST",
-   "summary": "Tatum provided 30 points (12-22 FG, 5-11 3Pt, 1-2 FT), four rebounds, nine assists, two blocks and four steals over 30 minutes during Friday's 131-85 victory over the Heat.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26622,6 +26622,6 @@
   "picked_total": 7078.0,
   "direct_total": 7078.0,
   "direct_teams": 10,
-  "run_seconds": 4.2
+  "run_seconds": 3.6
  }
 }
