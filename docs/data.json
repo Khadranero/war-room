@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:10:43.469413Z",
+ "updated": "2026-12-26T08:20:27.812111Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -3403,7 +3403,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "GSW",
     "avg": {
@@ -3644,62 +3644,62 @@
     }
    },
    {
-    "name": "Rui Hachimura",
-    "pos": "PF",
+    "name": "Aaron Nesmith",
+    "pos": "SF",
     "elig": [
-     "SF",
-     "PF"
+     "SG",
+     "SF"
     ],
-    "slot": "BE",
-    "injury": "OUT",
-    "team": "DEN",
+    "slot": "UT",
+    "injury": "ACTIVE",
+    "team": "IND",
     "avg": {
-     "PTS": 13.333333333333334,
-     "REB": 6.666666666666667,
-     "AST": 0.5,
-     "STL": 0.6666666666666666,
-     "BLK": 0.16666666666666666,
-     "3PM": 2.3333333333333335,
-     "FG%": 0.46153846,
-     "FT%": 0.85714286,
-     "TO": 0.6666666666666666,
-     "FGM": 5.0,
-     "FGA": 10.833333333333334,
-     "FTM": 1.0,
-     "FTA": 1.1666666666666667,
+     "PTS": 20.0,
+     "REB": 3.7142857142857144,
+     "AST": 2.7142857142857144,
+     "STL": 0.7142857142857143,
+     "BLK": 0.14285714285714285,
+     "3PM": 3.4285714285714284,
+     "FG%": 0.53012048,
+     "FT%": 0.84848485,
+     "TO": 1.0,
+     "FGM": 6.285714285714286,
+     "FGA": 11.857142857142858,
+     "FTM": 4.0,
+     "FTA": 4.714285714285714,
      "_src": "2027_last_15"
     },
     "proj": {
-     "PTS": 13.04225352112676,
-     "REB": 3.9014084507042255,
-     "AST": 1.0,
-     "STL": 0.6056338028169014,
-     "BLK": 0.39436619718309857,
-     "3PM": 1.8028169014084507,
-     "FG%": 0.55,
-     "FT%": 0.726,
-     "TO": 0.704225352112676,
-     "FGM": 5.112676056338028,
-     "FGA": 9.295774647887324,
-     "FTM": 1.0140845070422535,
-     "FTA": 1.3943661971830985,
+     "PTS": 13.0625,
+     "REB": 4.09375,
+     "AST": 1.5,
+     "STL": 0.796875,
+     "BLK": 0.5,
+     "3PM": 2.09375,
+     "FG%": 0.474,
+     "FT%": 0.849,
+     "TO": 1.0,
+     "FGM": 4.59375,
+     "FGA": 9.703125,
+     "FTM": 1.78125,
+     "FTA": 2.09375,
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 14.08,
-     "REB": 6.12,
-     "AST": 1.52,
-     "STL": 0.84,
-     "BLK": 0.24,
-     "3PM": 2.28,
-     "FG%": 0.44827586,
-     "FT%": 0.7,
-     "TO": 1.2,
-     "FGM": 5.2,
-     "FGA": 11.6,
-     "FTM": 1.4,
-     "FTA": 2.0,
-     "GP": 25.0
+     "PTS": 13.481481481481481,
+     "REB": 3.5185185185185186,
+     "AST": 2.4074074074074074,
+     "STL": 0.7777777777777778,
+     "BLK": 0.2962962962962963,
+     "3PM": 1.9259259259259258,
+     "FG%": 0.42391304,
+     "FT%": 0.83870968,
+     "TO": 1.3333333333333333,
+     "FGM": 4.333333333333333,
+     "FGA": 10.222222222222221,
+     "FTM": 2.888888888888889,
+     "FTA": 3.4444444444444446,
+     "GP": 27.0
     }
    }
   ],
@@ -11447,6 +11447,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-26T08:10:55.458000",
+   "team": "Rubio Bzeit ",
+   "action": "FA ADDED",
+   "player": "Aaron Nesmith"
+  },
+  {
+   "date": "2026-12-26T08:10:55.458000",
+   "team": "Rubio Bzeit ",
+   "action": "DROPPED",
+   "player": "Rui Hachimura"
+  },
+  {
    "date": "2026-12-26T07:53:57.087000",
    "team": "Akumpo",
    "action": "FA ADDED",
@@ -11661,18 +11673,6 @@
    "team": "Real Men Eat Ass(ouad)",
    "action": "FA ADDED",
    "player": "Jamison Battle"
-  },
-  {
-   "date": "2026-12-22T10:11:01.548000",
-   "team": "Rubio Bzeit ",
-   "action": "DROPPED",
-   "player": "Keaton Wagler"
-  },
-  {
-   "date": "2026-12-22T10:11:01.548000",
-   "team": "Rubio Bzeit ",
-   "action": "FA ADDED",
-   "player": "Bennett Stirtz"
   }
  ],
  "schedule": {
@@ -13246,6 +13246,65 @@
    }
   },
   {
+   "name": "Rui Hachimura",
+   "pos": "PF",
+   "elig": [
+    "SF",
+    "PF"
+   ],
+   "team": "DEN",
+   "injury": "OUT",
+   "pct": null,
+   "avg": {
+    "PTS": 13.333333333333334,
+    "REB": 6.666666666666667,
+    "AST": 0.5,
+    "STL": 0.6666666666666666,
+    "BLK": 0.16666666666666666,
+    "3PM": 2.3333333333333335,
+    "FG%": 0.46153846,
+    "FT%": 0.85714286,
+    "TO": 0.6666666666666666,
+    "FGM": 5.0,
+    "FGA": 10.833333333333334,
+    "FTM": 1.0,
+    "FTA": 1.1666666666666667,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 13.04225352112676,
+    "REB": 3.9014084507042255,
+    "AST": 1.0,
+    "STL": 0.6056338028169014,
+    "BLK": 0.39436619718309857,
+    "3PM": 1.8028169014084507,
+    "FG%": 0.55,
+    "FT%": 0.726,
+    "TO": 0.704225352112676,
+    "FGM": 5.112676056338028,
+    "FGA": 9.295774647887324,
+    "FTM": 1.0140845070422535,
+    "FTA": 1.3943661971830985,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 14.08,
+    "REB": 6.12,
+    "AST": 1.52,
+    "STL": 0.84,
+    "BLK": 0.24,
+    "3PM": 2.28,
+    "FG%": 0.44827586,
+    "FT%": 0.7,
+    "TO": 1.2,
+    "FGM": 5.2,
+    "FGA": 11.6,
+    "FTM": 1.4,
+    "FTA": 2.0,
+    "GP": 25.0
+   }
+  },
+  {
    "name": "Brayden Burries",
    "pos": "SG",
    "elig": [
@@ -13712,65 +13771,6 @@
     "FTM": 1.8,
     "FTA": 2.433333333333333,
     "GP": 30.0
-   }
-  },
-  {
-   "name": "Aaron Nesmith",
-   "pos": "SF",
-   "elig": [
-    "SG",
-    "SF"
-   ],
-   "team": "IND",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 20.0,
-    "REB": 3.7142857142857144,
-    "AST": 2.7142857142857144,
-    "STL": 0.7142857142857143,
-    "BLK": 0.14285714285714285,
-    "3PM": 3.4285714285714284,
-    "FG%": 0.53012048,
-    "FT%": 0.84848485,
-    "TO": 1.0,
-    "FGM": 6.285714285714286,
-    "FGA": 11.857142857142858,
-    "FTM": 4.0,
-    "FTA": 4.714285714285714,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 13.0625,
-    "REB": 4.09375,
-    "AST": 1.5,
-    "STL": 0.796875,
-    "BLK": 0.5,
-    "3PM": 2.09375,
-    "FG%": 0.474,
-    "FT%": 0.849,
-    "TO": 1.0,
-    "FGM": 4.59375,
-    "FGA": 9.703125,
-    "FTM": 1.78125,
-    "FTA": 2.09375,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 13.481481481481481,
-    "REB": 3.5185185185185186,
-    "AST": 2.4074074074074074,
-    "STL": 0.7777777777777778,
-    "BLK": 0.2962962962962963,
-    "3PM": 1.9259259259259258,
-    "FG%": 0.42391304,
-    "FT%": 0.83870968,
-    "TO": 1.3333333333333333,
-    "FGM": 4.333333333333333,
-    "FGA": 10.222222222222221,
-    "FTM": 2.888888888888889,
-    "FTA": 3.4444444444444446,
-    "GP": 27.0
    }
   },
   {
@@ -22500,97 +22500,6 @@
    "link": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
    "published": "Fri, 25 Dec 2026 9:27:00 PM PST",
    "summary": "Gilgeous-Alexander ended with 38 points (15-23 FG, 2-5 3Pt, 6-6 FT), four rebounds, seven assists, three steals and three blocks across 38 minutes in Friday's 114-107 victory over Minnesota.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-   "link": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-   "published": "Fri, 25 Dec 2026 22:55:21 EST",
-   "summary": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper."
-  },
-  {
-   "source": "ESPN",
-   "title": "Trent to sign with Blazers after being released by Bucks, sources say",
-   "link": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
-   "published": "Fri, 25 Dec 2026 22:55:21 EST",
-   "summary": "The Bucks released Gary Trent Jr. on Friday and Trent now intends to sign a veteran minimum deal with the Trail Blazers, sources told ESPN."
-  },
-  {
-   "source": "ESPN",
-   "title": "LeBron gets mixed reception but reflects fondly on time in L.A.",
-   "link": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
-   "published": "Fri, 25 Dec 2026 22:55:21 EST",
-   "summary": "LeBron James reflected fondly on his time in L.A. after his first game against the Lakers since departing to Philadelphia in free agency."
-  },
-  {
-   "source": "ESPN",
-   "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
-   "link": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
-   "published": "Fri, 25 Dec 2026 22:55:21 EST",
-   "summary": "Victor Wembanyama and the Spurs played with a \"special anger\" in their NBA Finals rematch, as the Frenchman powered through a physical Knicks defense for 41 points."
-  },
-  {
-   "source": "ESPN",
-   "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
-   "link": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
-   "published": "Fri, 25 Dec 2026 22:55:21 EST",
-   "summary": "Jayson Tatum scored 30 points with nine assists, and the Celtics extended their regular-season winning streak to 11 games by dismantling the Heat on Friday."
-  },
-  {
-   "source": "ESPN",
-   "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
-   "link": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
-   "published": "Fri, 25 Dec 2026 22:55:21 EST",
-   "summary": "Karl-Anthony Towns said he was 'surprised' by the timing of the Knicks' four-year, $220 million extension after the team made the shocking statement in October that it was halting talks."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: DeRozan, Nuggets exploring split amid frustration over his role",
-   "link": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
-   "published": "Fri, 25 Dec 2026 22:55:21 EST",
-   "summary": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN."
-  },
-  {
-   "source": "ESPN",
-   "title": "Durant, sporting KD19s, open to reconciliation with Nike",
-   "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
-   "published": "Fri, 25 Dec 2026 22:55:21 EST",
-   "summary": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udcc8 Power Rankings: The holiday wish list for each of the 30 teams",
-   "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
-   "published": "Fri, 25 Dec 2026 22:55:21 EST",
-   "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
-   "link": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
-   "published": "Sat, 26 Dec 2026 02:13:43 EST",
-   "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings."
-  },
-  {
-   "source": "ESPN",
-   "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
-   "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
-   "published": "Fri, 25 Dec 2026 16:27:06 EST",
-   "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks."
-  },
-  {
-   "source": "ESPN",
-   "title": "Inside one of the fastest Achilles recoveries in NBA history",
-   "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-   "published": "Sat, 26 Dec 2026 00:51:20 EST",
-   "summary": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA awards watch: Is Giannis a good long shot bet for MVP? Acuff for ROY?",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50868971/nba-awards-watch-mvp-rookie-year-2026-2027",
-   "published": "Fri, 25 Dec 2026 08:43:42 EST",
-   "summary": "Andre Snellings looks at the updated odds and explains which bets to make and which to avoid."
   }
  ],
  "games": {
@@ -22964,6 +22873,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-26T08:10:55.458000",
+   "team": "Rubio Bzeit ",
+   "action": "FA ADDED",
+   "player": "Aaron Nesmith"
+  },
+  {
+   "date": "2026-12-26T08:10:55.458000",
+   "team": "Rubio Bzeit ",
+   "action": "DROPPED",
+   "player": "Rui Hachimura"
+  },
   {
    "date": "2026-12-26T07:53:57.087000",
    "team": "Akumpo",
@@ -26551,18 +26472,6 @@
    "team": "Khadracadabra",
    "action": "DROPPED",
    "player": "Reed Sheppard"
-  },
-  {
-   "date": "2026-11-09T13:30:30.756000",
-   "team": "AARON VENGERS",
-   "action": "DROPPED",
-   "player": "Pelle Larsson"
-  },
-  {
-   "date": "2026-11-09T13:30:30.756000",
-   "team": "AARON VENGERS",
-   "action": "FA ADDED",
-   "player": "Collin Murray-Boyles"
   }
  ],
  "pct_hist": {},
@@ -26701,6 +26610,6 @@
   "picked_total": 7078.0,
   "direct_total": 7078.0,
   "direct_teams": 10,
-  "run_seconds": 2.8
+  "run_seconds": 4.0
  }
 }
