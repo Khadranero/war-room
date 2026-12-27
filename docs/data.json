@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:50:41.068517Z",
+ "updated": "2026-12-27T19:00:40.003826Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -4656,7 +4656,7 @@
     "injury": "OUT",
     "team": "CHA",
     "avg": {
-     "PTS": 0.0,
+     "PTS": 3.0,
      "REB": 0.0,
      "AST": 0.0,
      "STL": 0.0,
@@ -4664,12 +4664,12 @@
      "3PM": 0.0,
      "FG%": 0.0,
      "FT%": 1.0,
-     "TO": 0.0,
+     "TO": 2.0,
      "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "FGA": 1.0,
+     "FTM": 3.0,
+     "FTA": 3.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 19.760563380281692,
@@ -4714,20 +4714,20 @@
     "injury": "OUT",
     "team": "POR",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.35,
-     "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 20.88888888888889,
+     "REB": 3.1666666666666665,
+     "AST": 4.222222222222222,
+     "STL": 0.7222222222222222,
+     "BLK": 0.16666666666666666,
+     "3PM": 3.111111111111111,
+     "FG%": 0.39114391,
+     "FT%": 0.90756303,
+     "TO": 2.111111111111111,
+     "FGM": 5.888888888888889,
+     "FGA": 15.055555555555555,
+     "FTM": 6.0,
+     "FTA": 6.611111111111111,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 21.661538461538463,
@@ -6416,20 +6416,20 @@
     "injury": "OUT",
     "team": "ORL",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
+     "PTS": 24.5,
+     "REB": 6.5,
+     "AST": 7.5,
+     "STL": 1.0,
      "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.54545455,
-     "FT%": 0.5,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "3PM": 1.5,
+     "FG%": 0.69565217,
+     "FT%": 0.7,
+     "TO": 4.0,
+     "FGM": 8.0,
+     "FGA": 11.5,
+     "FTM": 7.0,
+     "FTA": 10.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 23.406779661016948,
@@ -6475,20 +6475,20 @@
     "injury": "OUT",
     "team": "SAS",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
+     "PTS": 13.666666666666666,
+     "REB": 4.333333333333333,
+     "AST": 5.833333333333333,
      "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.5,
-     "FT%": 0.75,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "BLK": 0.5,
+     "3PM": 1.0,
+     "FG%": 0.46153846,
+     "FT%": 0.76190476,
+     "TO": 2.3333333333333335,
+     "FGM": 5.0,
+     "FGA": 10.833333333333334,
+     "FTM": 2.6666666666666665,
+     "FTA": 3.5,
+     "_src": "2027_last_30"
     },
     "proj": {
      "PTS": 20.650793650793652,
@@ -6652,20 +6652,20 @@
     "injury": "OUT",
     "team": "ATL",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.5,
-     "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 14.5,
+     "REB": 3.0714285714285716,
+     "AST": 3.857142857142857,
+     "STL": 1.1428571428571428,
+     "BLK": 0.5,
+     "3PM": 1.7857142857142858,
+     "FG%": 0.43274854,
+     "FT%": 0.88235294,
+     "TO": 1.8571428571428572,
+     "FGM": 5.285714285714286,
+     "FGA": 12.214285714285714,
+     "FTM": 2.142857142857143,
+     "FTA": 2.4285714285714284,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 19.078125,
@@ -6708,7 +6708,7 @@
      "C"
     ],
     "slot": "PF",
-    "injury": "DAY_TO_DAY",
+    "injury": "ACTIVE",
     "team": "HOU",
     "avg": {
      "PTS": 11.8,
@@ -8869,20 +8869,20 @@
     "injury": "OUT",
     "team": "MIN",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.55882353,
-     "FT%": 0.66666667,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 33.25,
+     "REB": 4.75,
+     "AST": 3.5,
+     "STL": 2.0,
+     "BLK": 0.75,
+     "3PM": 4.5,
+     "FG%": 0.48076923,
+     "FT%": 0.75,
+     "TO": 3.5,
+     "FGM": 12.5,
+     "FGA": 26.0,
+     "FTM": 3.75,
+     "FTA": 5.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 30.3,
@@ -10837,20 +10837,20 @@
     "injury": "OUT",
     "team": "MEM",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.41176471,
-     "FT%": 0.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 14.6,
+     "REB": 3.0,
+     "AST": 3.6,
+     "STL": 0.8,
+     "BLK": 0.2,
+     "3PM": 1.0,
+     "FG%": 0.38461538,
+     "FT%": 0.88888889,
+     "TO": 2.2,
+     "FGM": 6.0,
+     "FGA": 15.6,
+     "FTM": 1.6,
+     "FTA": 1.8,
+     "_src": "2027_last_30"
     },
     "proj": {
      "PTS": 22.51851851851852,
@@ -11012,20 +11012,20 @@
     "injury": "OUT",
     "team": "DET",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.22222222,
-     "FT%": 0.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 24.2,
+     "REB": 5.066666666666666,
+     "AST": 8.333333333333334,
+     "STL": 1.3333333333333333,
+     "BLK": 0.8666666666666667,
+     "3PM": 1.9333333333333333,
+     "FG%": 0.46715328,
+     "FT%": 0.82978723,
+     "TO": 3.2666666666666666,
+     "FGM": 8.533333333333333,
+     "FGA": 18.266666666666666,
+     "FTM": 5.2,
+     "FTA": 6.266666666666667,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 24.609375,
@@ -11130,20 +11130,20 @@
     "injury": "OUT",
     "team": "OKC",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.3,
+     "PTS": 12.0,
+     "REB": 9.333333333333334,
+     "AST": 1.3333333333333333,
+     "STL": 0.6666666666666666,
+     "BLK": 3.0,
+     "3PM": 0.6666666666666666,
+     "FG%": 0.40740741,
      "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "TO": 1.6666666666666667,
+     "FGM": 3.6666666666666665,
+     "FGA": 9.0,
+     "FTM": 4.0,
+     "FTA": 4.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 16.51063829787234,
@@ -22499,6 +22499,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Dereck Lively: Practicing in G League",
+   "link": "https://www.rotowire.com//basketball/player/dereck-lively-5904",
+   "published": "Sun, 27 Dec 2026 10:55:00 AM PST",
+   "summary": "Lively (foot) was assigned to the G League's Texas Legends on Sunday.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Jabari Smith: Good to go Sunday",
+   "link": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
+   "published": "Sun, 27 Dec 2026 10:52:00 AM PST",
+   "summary": "Smith (ankle) is available for Sunday's game against the Thunder, Varun Shankar of the Houston Chronicle reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "John Collins: Ruled out Sunday",
    "link": "https://www.rotowire.com//basketball/player/john-collins-4159",
    "published": "Sun, 27 Dec 2026 10:36:00 AM PST",
@@ -22517,118 +22531,6 @@
    "link": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
    "published": "Sun, 27 Dec 2026 10:21:00 AM PST",
    "summary": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Grayson Allen: Not listed on injury report",
-   "link": "https://www.rotowire.com//basketball/player/grayson-allen-4454",
-   "published": "Sun, 27 Dec 2026 10:14:00 AM PST",
-   "summary": "Allen (knee) isn't listed on the injury report for Sunday's game against the Heat.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Naz Reid: Won't play Sunday",
-   "link": "https://www.rotowire.com//basketball/player/naz-reid-4806",
-   "published": "Sun, 27 Dec 2026 10:11:00 AM PST",
-   "summary": "Reid (knee) has been ruled out for Sunday's game against the Heat.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "The biggest lesson from the Bucks' salary cap scandal",
-   "link": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
-   "published": "Sun, 27 Dec 2026 11:54:42 EST",
-   "summary": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep."
-  },
-  {
-   "source": "ESPN",
-   "title": "Two lost picks, a $15M fine and the GM suspended: Why NBA was hard on Bucks",
-   "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
-   "published": "Sun, 27 Dec 2026 11:54:43 EST",
-   "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks."
-  },
-  {
-   "source": "ESPN",
-   "title": "Travel-weary Trent held scoreless in Blazers debut after being released by Bucks",
-   "link": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Gary Trent Jr. was held scoreless in his first game for the Trail Blazers on Saturday after being released by the Bucks."
-  },
-  {
-   "source": "ESPN",
-   "title": "Bulls' Wilson shakes off rust, adjusts to bench role in return from injury",
-   "link": "https://www.espn.com/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Bulls rookie Caleb Wilson scored eight points in his return from a broken hand, coming off the bench for what he believes was the first time since middle school."
-  },
-  {
-   "source": "ESPN",
-   "title": "Pistons' Collins exits with ankle injury, adding to team's injury woes",
-   "link": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday."
-  },
-  {
-   "source": "ESPN",
-   "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-   "link": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper."
-  },
-  {
-   "source": "ESPN",
-   "title": "LeBron gets mixed reception but reflects fondly on time in L.A.",
-   "link": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "LeBron James reflected fondly on his time in L.A. after his first game against the Lakers since departing to Philadelphia in free agency."
-  },
-  {
-   "source": "ESPN",
-   "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
-   "link": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Victor Wembanyama and the Spurs played with a \"special anger\" in their NBA Finals rematch, as the Frenchman powered through a physical Knicks defense for 41 points."
-  },
-  {
-   "source": "ESPN",
-   "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
-   "link": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Jayson Tatum scored 30 points with nine assists, and the Celtics extended their regular-season winning streak to 11 games by dismantling the Heat on Friday."
-  },
-  {
-   "source": "ESPN",
-   "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
-   "link": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Karl-Anthony Towns said he was 'surprised' by the timing of the Knicks' four-year, $220 million extension after the team made the shocking statement in October that it was halting talks."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udcc8 Power Rankings: The holiday wish list for each of the 30 teams",
-   "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
-   "link": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
-   "published": "Sun, 27 Dec 2026 11:08:54 EST",
-   "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings."
-  },
-  {
-   "source": "ESPN",
-   "title": "Inside one of the fastest Achilles recoveries in NBA history",
-   "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-   "published": "Sat, 26 Dec 2026 14:40:44 EST",
-   "summary": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA awards watch: Is Giannis a good long shot bet for MVP? Acuff for ROY?",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50868971/nba-awards-watch-mvp-rookie-year-2026-2027",
-   "published": "Sat, 26 Dec 2026 14:40:54 EST",
-   "summary": "Andre Snellings looks at the updated odds and explains which bets to make and which to avoid."
   }
  ],
  "games": {
@@ -26716,6 +26618,6 @@
   "picked_total": 8843.0,
   "direct_total": 8843.0,
   "direct_teams": 10,
-  "run_seconds": 3.8
+  "run_seconds": 5.0
  }
 }
