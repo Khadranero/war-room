@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:30:44.684904Z",
+ "updated": "2026-12-27T08:40:31.589889Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -15767,6 +15767,35 @@
    }
   },
   {
+   "name": "Shaedon Sharpe",
+   "pos": "SG",
+   "elig": [
+    "SG",
+    "SF"
+   ],
+   "team": "POR",
+   "injury": "OUT",
+   "pct": null,
+   "avg": {},
+   "proj": {
+    "PTS": 16.814814814814813,
+    "REB": 3.7037037037037037,
+    "AST": 2.2962962962962963,
+    "STL": 1.0,
+    "BLK": 0.1111111111111111,
+    "3PM": 1.7037037037037037,
+    "FG%": 0.449,
+    "FT%": 0.789,
+    "TO": 2.185185185185185,
+    "FGM": 6.296296296296297,
+    "FGA": 14.0,
+    "FTM": 2.5185185185185186,
+    "FTA": 3.185185185185185,
+    "_src": "2027_projected"
+   },
+   "season": {}
+  },
+  {
    "name": "De'Anthony Melton",
    "pos": "PG",
    "elig": [
@@ -15824,35 +15853,6 @@
     "FTA": 1.5833333333333333,
     "GP": 24.0
    }
-  },
-  {
-   "name": "Shaedon Sharpe",
-   "pos": "SG",
-   "elig": [
-    "SG",
-    "SF"
-   ],
-   "team": "POR",
-   "injury": "OUT",
-   "pct": null,
-   "avg": {},
-   "proj": {
-    "PTS": 16.814814814814813,
-    "REB": 3.7037037037037037,
-    "AST": 2.2962962962962963,
-    "STL": 1.0,
-    "BLK": 0.1111111111111111,
-    "3PM": 1.7037037037037037,
-    "FG%": 0.449,
-    "FT%": 0.789,
-    "TO": 2.185185185185185,
-    "FGM": 6.296296296296297,
-    "FGA": 14.0,
-    "FTM": 2.5185185185185186,
-    "FTA": 3.185185185185185,
-    "_src": "2027_projected"
-   },
-   "season": {}
   },
   {
    "name": "Cam Thomas",
@@ -16786,49 +16786,6 @@
    }
   },
   {
-   "name": "Bennett Stirtz",
-   "pos": "PG",
-   "elig": [
-    "PG"
-   ],
-   "team": "OKC",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 7.714285714285714,
-    "REB": 2.7142857142857144,
-    "AST": 2.5714285714285716,
-    "STL": 0.42857142857142855,
-    "BLK": 0.14285714285714285,
-    "3PM": 1.7142857142857142,
-    "FG%": 0.38,
-    "FT%": 1.0,
-    "TO": 0.7142857142857143,
-    "FGM": 2.7142857142857144,
-    "FGA": 7.142857142857143,
-    "FTM": 0.5714285714285714,
-    "FTA": 0.5714285714285714,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 8.483870967741936,
-    "REB": 1.903225806451613,
-    "AST": 1.7096774193548387,
-    "STL": 0.7419354838709677,
-    "BLK": 0.16129032258064516,
-    "3PM": 1.8709677419354838,
-    "FG%": 0.44878049,
-    "FT%": 0.875,
-    "TO": 0.4838709677419355,
-    "FGM": 2.967741935483871,
-    "FGA": 6.612903225806452,
-    "FTM": 0.6774193548387096,
-    "FTA": 0.7741935483870968,
-    "GP": 31.0
-   }
-  },
-  {
    "name": "Robert Williams III",
    "pos": "C",
    "elig": [
@@ -16887,6 +16844,93 @@
    }
   },
   {
+   "name": "Bennett Stirtz",
+   "pos": "PG",
+   "elig": [
+    "PG"
+   ],
+   "team": "OKC",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 7.714285714285714,
+    "REB": 2.7142857142857144,
+    "AST": 2.5714285714285716,
+    "STL": 0.42857142857142855,
+    "BLK": 0.14285714285714285,
+    "3PM": 1.7142857142857142,
+    "FG%": 0.38,
+    "FT%": 1.0,
+    "TO": 0.7142857142857143,
+    "FGM": 2.7142857142857144,
+    "FGA": 7.142857142857143,
+    "FTM": 0.5714285714285714,
+    "FTA": 0.5714285714285714,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 8.483870967741936,
+    "REB": 1.903225806451613,
+    "AST": 1.7096774193548387,
+    "STL": 0.7419354838709677,
+    "BLK": 0.16129032258064516,
+    "3PM": 1.8709677419354838,
+    "FG%": 0.44878049,
+    "FT%": 0.875,
+    "TO": 0.4838709677419355,
+    "FGM": 2.967741935483871,
+    "FGA": 6.612903225806452,
+    "FTM": 0.6774193548387096,
+    "FTA": 0.7741935483870968,
+    "GP": 31.0
+   }
+  },
+  {
+   "name": "Dominick Barlow",
+   "pos": "PF",
+   "elig": [
+    "PF",
+    "C"
+   ],
+   "team": "PHL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 5.333333333333333,
+    "REB": 2.5,
+    "AST": 0.16666666666666666,
+    "STL": 0.8333333333333334,
+    "BLK": 0.6666666666666666,
+    "3PM": 0.16666666666666666,
+    "FG%": 0.56,
+    "FT%": 0.5,
+    "TO": 0.6666666666666666,
+    "FGM": 2.3333333333333335,
+    "FGA": 4.166666666666667,
+    "FTM": 0.5,
+    "FTA": 1.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 8.23076923076923,
+    "REB": 4.3076923076923075,
+    "AST": 0.46153846153846156,
+    "STL": 0.9230769230769231,
+    "BLK": 1.0,
+    "3PM": 0.15384615384615385,
+    "FG%": 0.64935065,
+    "FT%": 0.55555556,
+    "TO": 0.6923076923076923,
+    "FGM": 3.8461538461538463,
+    "FGA": 5.923076923076923,
+    "FTM": 0.38461538461538464,
+    "FTA": 0.6923076923076923,
+    "GP": 13.0
+   }
+  },
+  {
    "name": "Caleb Martin",
    "pos": "SG",
    "elig": [
@@ -16942,50 +16986,6 @@
     "FTM": 0.6086956521739131,
     "FTA": 0.6521739130434783,
     "GP": 23.0
-   }
-  },
-  {
-   "name": "Dominick Barlow",
-   "pos": "PF",
-   "elig": [
-    "PF",
-    "C"
-   ],
-   "team": "PHL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 5.333333333333333,
-    "REB": 2.5,
-    "AST": 0.16666666666666666,
-    "STL": 0.8333333333333334,
-    "BLK": 0.6666666666666666,
-    "3PM": 0.16666666666666666,
-    "FG%": 0.56,
-    "FT%": 0.5,
-    "TO": 0.6666666666666666,
-    "FGM": 2.3333333333333335,
-    "FGA": 4.166666666666667,
-    "FTM": 0.5,
-    "FTA": 1.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 8.23076923076923,
-    "REB": 4.3076923076923075,
-    "AST": 0.46153846153846156,
-    "STL": 0.9230769230769231,
-    "BLK": 1.0,
-    "3PM": 0.15384615384615385,
-    "FG%": 0.64935065,
-    "FT%": 0.55555556,
-    "TO": 0.6923076923076923,
-    "FGM": 3.8461538461538463,
-    "FGA": 5.923076923076923,
-    "FTM": 0.38461538461538464,
-    "FTA": 0.6923076923076923,
-    "GP": 13.0
    }
   },
   {
@@ -18113,6 +18113,49 @@
    }
   },
   {
+   "name": "Baba Miller",
+   "pos": "PF",
+   "elig": [
+    "PF"
+   ],
+   "team": "LAC",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 7.714285714285714,
+    "REB": 5.285714285714286,
+    "AST": 2.0,
+    "STL": 0.5714285714285714,
+    "BLK": 1.0,
+    "3PM": 0.42857142857142855,
+    "FG%": 0.47727273,
+    "FT%": 0.69230769,
+    "TO": 1.5714285714285714,
+    "FGM": 3.0,
+    "FGA": 6.285714285714286,
+    "FTM": 1.2857142857142858,
+    "FTA": 1.8571428571428572,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 5.2,
+    "REB": 2.88,
+    "AST": 1.12,
+    "STL": 0.4,
+    "BLK": 0.68,
+    "3PM": 0.28,
+    "FG%": 0.52380952,
+    "FT%": 0.74468085,
+    "TO": 1.04,
+    "FGM": 1.76,
+    "FGA": 3.36,
+    "FTM": 1.4,
+    "FTA": 1.88,
+    "GP": 25.0
+   }
+  },
+  {
    "name": "Trevon Brazile",
    "pos": "SF",
    "elig": [
@@ -18153,49 +18196,6 @@
     "FGA": 4.12,
     "FTM": 0.6,
     "FTA": 1.04,
-    "GP": 25.0
-   }
-  },
-  {
-   "name": "Baba Miller",
-   "pos": "PF",
-   "elig": [
-    "PF"
-   ],
-   "team": "LAC",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 7.714285714285714,
-    "REB": 5.285714285714286,
-    "AST": 2.0,
-    "STL": 0.5714285714285714,
-    "BLK": 1.0,
-    "3PM": 0.42857142857142855,
-    "FG%": 0.47727273,
-    "FT%": 0.69230769,
-    "TO": 1.5714285714285714,
-    "FGM": 3.0,
-    "FGA": 6.285714285714286,
-    "FTM": 1.2857142857142858,
-    "FTA": 1.8571428571428572,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 5.2,
-    "REB": 2.88,
-    "AST": 1.12,
-    "STL": 0.4,
-    "BLK": 0.68,
-    "3PM": 0.28,
-    "FG%": 0.52380952,
-    "FT%": 0.74468085,
-    "TO": 1.04,
-    "FGM": 1.76,
-    "FGA": 3.36,
-    "FTM": 1.4,
-    "FTA": 1.88,
     "GP": 25.0
    }
   },
@@ -19149,49 +19149,6 @@
    }
   },
   {
-   "name": "Jamison Battle",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "TOR",
-   "injury": "DAY_TO_DAY",
-   "pct": null,
-   "avg": {
-    "PTS": 10.75,
-    "REB": 6.0,
-    "AST": 1.0,
-    "STL": 0.75,
-    "BLK": 0.0,
-    "3PM": 2.0,
-    "FG%": 0.41176471,
-    "FT%": 0.875,
-    "TO": 0.5,
-    "FGM": 3.5,
-    "FGA": 8.5,
-    "FTM": 1.75,
-    "FTA": 2.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 9.814814814814815,
-    "REB": 3.074074074074074,
-    "AST": 0.48148148148148145,
-    "STL": 0.5185185185185185,
-    "BLK": 0.037037037037037035,
-    "3PM": 2.1481481481481484,
-    "FG%": 0.48186528,
-    "FT%": 0.84,
-    "TO": 0.5185185185185185,
-    "FGM": 3.4444444444444446,
-    "FGA": 7.148148148148148,
-    "FTM": 0.7777777777777778,
-    "FTA": 0.9259259259259259,
-    "GP": 27.0
-   }
-  },
-  {
    "name": "Sidy Cissoko",
    "pos": "SG",
    "elig": [
@@ -19247,6 +19204,49 @@
     "FTM": 1.4193548387096775,
     "FTA": 1.903225806451613,
     "GP": 31.0
+   }
+  },
+  {
+   "name": "Jamison Battle",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "TOR",
+   "injury": "DAY_TO_DAY",
+   "pct": null,
+   "avg": {
+    "PTS": 10.75,
+    "REB": 6.0,
+    "AST": 1.0,
+    "STL": 0.75,
+    "BLK": 0.0,
+    "3PM": 2.0,
+    "FG%": 0.41176471,
+    "FT%": 0.875,
+    "TO": 0.5,
+    "FGM": 3.5,
+    "FGA": 8.5,
+    "FTM": 1.75,
+    "FTA": 2.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 9.814814814814815,
+    "REB": 3.074074074074074,
+    "AST": 0.48148148148148145,
+    "STL": 0.5185185185185185,
+    "BLK": 0.037037037037037035,
+    "3PM": 2.1481481481481484,
+    "FG%": 0.48186528,
+    "FT%": 0.84,
+    "TO": 0.5185185185185185,
+    "FGM": 3.4444444444444446,
+    "FGA": 7.148148148148148,
+    "FTM": 0.7777777777777778,
+    "FTA": 0.9259259259259259,
+    "GP": 27.0
    }
   },
   {
@@ -19730,6 +19730,49 @@
    }
   },
   {
+   "name": "Will Riley",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "WAS",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 10.375,
+    "REB": 2.5,
+    "AST": 1.25,
+    "STL": 1.25,
+    "BLK": 0.625,
+    "3PM": 1.5,
+    "FG%": 0.56896552,
+    "FT%": 0.625,
+    "TO": 0.75,
+    "FGM": 4.125,
+    "FGA": 7.25,
+    "FTM": 0.625,
+    "FTA": 1.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 5.413793103448276,
+    "REB": 1.4827586206896552,
+    "AST": 0.6896551724137931,
+    "STL": 0.4827586206896552,
+    "BLK": 0.20689655172413793,
+    "3PM": 0.6896551724137931,
+    "FG%": 0.50420168,
+    "FT%": 0.65384615,
+    "TO": 0.4482758620689655,
+    "FGM": 2.0689655172413794,
+    "FGA": 4.103448275862069,
+    "FTM": 0.5862068965517241,
+    "FTA": 0.896551724137931,
+    "GP": 29.0
+   }
+  },
+  {
    "name": "Luke Kennard",
    "pos": "SG",
    "elig": [
@@ -19785,49 +19828,6 @@
     "FTM": 0.32,
     "FTA": 0.44,
     "GP": 25.0
-   }
-  },
-  {
-   "name": "Will Riley",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "WAS",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 10.375,
-    "REB": 2.5,
-    "AST": 1.25,
-    "STL": 1.25,
-    "BLK": 0.625,
-    "3PM": 1.5,
-    "FG%": 0.56896552,
-    "FT%": 0.625,
-    "TO": 0.75,
-    "FGM": 4.125,
-    "FGA": 7.25,
-    "FTM": 0.625,
-    "FTA": 1.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 5.413793103448276,
-    "REB": 1.4827586206896552,
-    "AST": 0.6896551724137931,
-    "STL": 0.4827586206896552,
-    "BLK": 0.20689655172413793,
-    "3PM": 0.6896551724137931,
-    "FG%": 0.50420168,
-    "FT%": 0.65384615,
-    "TO": 0.4482758620689655,
-    "FGM": 2.0689655172413794,
-    "FGA": 4.103448275862069,
-    "FTM": 0.5862068965517241,
-    "FTA": 0.896551724137931,
-    "GP": 29.0
    }
   },
   {
@@ -19946,49 +19946,6 @@
    }
   },
   {
-   "name": "Christian Anderson",
-   "pos": "PG",
-   "elig": [
-    "PG"
-   ],
-   "team": "CHA",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 8.625,
-    "REB": 2.75,
-    "AST": 2.25,
-    "STL": 0.375,
-    "BLK": 0.125,
-    "3PM": 2.25,
-    "FG%": 0.46296296,
-    "FT%": 0.5,
-    "TO": 1.0,
-    "FGM": 3.125,
-    "FGA": 6.75,
-    "FTM": 0.125,
-    "FTA": 0.25,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 6.9655172413793105,
-    "REB": 1.9310344827586208,
-    "AST": 2.3793103448275863,
-    "STL": 0.4482758620689655,
-    "BLK": 0.20689655172413793,
-    "3PM": 1.4827586206896552,
-    "FG%": 0.43786982,
-    "FT%": 0.91666667,
-    "TO": 1.3103448275862069,
-    "FGM": 2.5517241379310347,
-    "FGA": 5.827586206896552,
-    "FTM": 0.3793103448275862,
-    "FTA": 0.41379310344827586,
-    "GP": 29.0
-   }
-  },
-  {
    "name": "Tacko Fall",
    "pos": "C",
    "elig": [
@@ -20029,6 +19986,49 @@
     "FTM": 0.3076923076923077,
     "FTA": 0.46153846153846156,
     "GP": 13.0
+   }
+  },
+  {
+   "name": "Christian Anderson",
+   "pos": "PG",
+   "elig": [
+    "PG"
+   ],
+   "team": "CHA",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 8.625,
+    "REB": 2.75,
+    "AST": 2.25,
+    "STL": 0.375,
+    "BLK": 0.125,
+    "3PM": 2.25,
+    "FG%": 0.46296296,
+    "FT%": 0.5,
+    "TO": 1.0,
+    "FGM": 3.125,
+    "FGA": 6.75,
+    "FTM": 0.125,
+    "FTA": 0.25,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 6.9655172413793105,
+    "REB": 1.9310344827586208,
+    "AST": 2.3793103448275863,
+    "STL": 0.4482758620689655,
+    "BLK": 0.20689655172413793,
+    "3PM": 1.4827586206896552,
+    "FG%": 0.43786982,
+    "FT%": 0.91666667,
+    "TO": 1.3103448275862069,
+    "FGM": 2.5517241379310347,
+    "FGA": 5.827586206896552,
+    "FTM": 0.3793103448275862,
+    "FTA": 0.41379310344827586,
+    "GP": 29.0
    }
   },
   {
@@ -21078,64 +21078,6 @@
    }
   },
   {
-   "name": "Goga Bitadze",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "ORL",
-   "injury": "OUT",
-   "pct": null,
-   "avg": {
-    "PTS": 9.2,
-    "REB": 10.2,
-    "AST": 1.6,
-    "STL": 0.2,
-    "BLK": 1.2,
-    "3PM": 0.0,
-    "FG%": 0.64516129,
-    "FT%": 0.75,
-    "TO": 1.0,
-    "FGM": 4.0,
-    "FGA": 6.2,
-    "FTM": 1.2,
-    "FTA": 1.6,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 5.030769230769231,
-    "REB": 4.3076923076923075,
-    "AST": 1.2,
-    "STL": 0.5076923076923077,
-    "BLK": 0.9076923076923077,
-    "3PM": 0.03076923076923077,
-    "FG%": 0.659,
-    "FT%": 0.695,
-    "TO": 0.6,
-    "FGM": 2.046153846153846,
-    "FGA": 3.1076923076923078,
-    "FTM": 0.9076923076923077,
-    "FTA": 1.3076923076923077,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 5.68,
-    "REB": 6.08,
-    "AST": 0.92,
-    "STL": 0.28,
-    "BLK": 1.08,
-    "3PM": 0.0,
-    "FG%": 0.62765957,
-    "FT%": 0.63157895,
-    "TO": 0.8,
-    "FGM": 2.36,
-    "FGA": 3.76,
-    "FTM": 0.96,
-    "FTA": 1.52,
-    "GP": 25.0
-   }
-  },
-  {
    "name": "Patrick Williams",
    "pos": "PF",
    "elig": [
@@ -21191,6 +21133,64 @@
     "FTM": 0.5,
     "FTA": 0.5454545454545454,
     "GP": 22.0
+   }
+  },
+  {
+   "name": "Goga Bitadze",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "ORL",
+   "injury": "OUT",
+   "pct": null,
+   "avg": {
+    "PTS": 9.2,
+    "REB": 10.2,
+    "AST": 1.6,
+    "STL": 0.2,
+    "BLK": 1.2,
+    "3PM": 0.0,
+    "FG%": 0.64516129,
+    "FT%": 0.75,
+    "TO": 1.0,
+    "FGM": 4.0,
+    "FGA": 6.2,
+    "FTM": 1.2,
+    "FTA": 1.6,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 5.030769230769231,
+    "REB": 4.3076923076923075,
+    "AST": 1.2,
+    "STL": 0.5076923076923077,
+    "BLK": 0.9076923076923077,
+    "3PM": 0.03076923076923077,
+    "FG%": 0.659,
+    "FT%": 0.695,
+    "TO": 0.6,
+    "FGM": 2.046153846153846,
+    "FGA": 3.1076923076923078,
+    "FTM": 0.9076923076923077,
+    "FTA": 1.3076923076923077,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 5.68,
+    "REB": 6.08,
+    "AST": 0.92,
+    "STL": 0.28,
+    "BLK": 1.08,
+    "3PM": 0.0,
+    "FG%": 0.62765957,
+    "FT%": 0.63157895,
+    "TO": 0.8,
+    "FGM": 2.36,
+    "FGA": 3.76,
+    "FTM": 0.96,
+    "FTA": 1.52,
+    "GP": 25.0
    }
   },
   {
@@ -22531,97 +22531,6 @@
    "link": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
    "published": "Sat, 26 Dec 2026 11:13:00 PM PST",
    "summary": "Murray posted nine points (4-11 FG, 1-4 3Pt), one assist and two steals over 22 minutes during Saturday's 117-109 loss to Dallas.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Travel-weary Trent held scoreless in Blazers debut after being released by Bucks",
-   "link": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Gary Trent Jr. was held scoreless in his first game for the Trail Blazers on Saturday after being released by the Bucks."
-  },
-  {
-   "source": "ESPN",
-   "title": "Bulls' Wilson shakes off rust, adjusts to bench role in return from injury",
-   "link": "https://www.espn.com/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Bulls rookie Caleb Wilson scored eight points in his return from a broken hand, coming off the bench for what he believes was the first time since middle school."
-  },
-  {
-   "source": "ESPN",
-   "title": "Pistons' Collins exits with ankle injury, adding to team's injury woes",
-   "link": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday."
-  },
-  {
-   "source": "ESPN",
-   "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-   "link": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper."
-  },
-  {
-   "source": "ESPN",
-   "title": "LeBron gets mixed reception but reflects fondly on time in L.A.",
-   "link": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "LeBron James reflected fondly on his time in L.A. after his first game against the Lakers since departing to Philadelphia in free agency."
-  },
-  {
-   "source": "ESPN",
-   "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
-   "link": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Victor Wembanyama and the Spurs played with a \"special anger\" in their NBA Finals rematch, as the Frenchman powered through a physical Knicks defense for 41 points."
-  },
-  {
-   "source": "ESPN",
-   "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
-   "link": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Jayson Tatum scored 30 points with nine assists, and the Celtics extended their regular-season winning streak to 11 games by dismantling the Heat on Friday."
-  },
-  {
-   "source": "ESPN",
-   "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
-   "link": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "Karl-Anthony Towns said he was 'surprised' by the timing of the Knicks' four-year, $220 million extension after the team made the shocking statement in October that it was halting talks."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udcc8 Power Rankings: The holiday wish list for each of the 30 teams",
-   "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
-   "published": "Sun, 27 Dec 2026 01:54:26 EST",
-   "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings."
-  },
-  {
-   "source": "ESPN",
-   "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
-   "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
-   "published": "Sat, 26 Dec 2026 14:40:21 EST",
-   "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
-   "link": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
-   "published": "Sat, 26 Dec 2026 16:15:34 EST",
-   "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings."
-  },
-  {
-   "source": "ESPN",
-   "title": "Inside one of the fastest Achilles recoveries in NBA history",
-   "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-   "published": "Sat, 26 Dec 2026 14:40:44 EST",
-   "summary": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA awards watch: Is Giannis a good long shot bet for MVP? Acuff for ROY?",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50868971/nba-awards-watch-mvp-rookie-year-2026-2027",
-   "published": "Sat, 26 Dec 2026 14:40:54 EST",
-   "summary": "Andre Snellings looks at the updated odds and explains which bets to make and which to avoid."
   }
  ],
  "games": {
@@ -26709,6 +26618,6 @@
   "picked_total": 8843.0,
   "direct_total": 8843.0,
   "direct_teams": 10,
-  "run_seconds": 3.8
+  "run_seconds": 4.9
  }
 }
