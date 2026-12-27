@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:10:30.198103Z",
+ "updated": "2026-12-27T06:20:28.248158Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -6475,20 +6475,20 @@
     "injury": "OUT",
     "team": "SAS",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
+     "PTS": 13.666666666666666,
+     "REB": 4.333333333333333,
+     "AST": 5.833333333333333,
      "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.5,
-     "FT%": 0.75,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "BLK": 0.5,
+     "3PM": 1.0,
+     "FG%": 0.46153846,
+     "FT%": 0.76190476,
+     "TO": 2.3333333333333335,
+     "FGM": 5.0,
+     "FGA": 10.833333333333334,
+     "FTM": 2.6666666666666665,
+     "FTA": 3.5,
+     "_src": "2027_last_30"
     },
     "proj": {
      "PTS": 20.650793650793652,
@@ -8869,20 +8869,20 @@
     "injury": "OUT",
     "team": "MIN",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.55882353,
-     "FT%": 0.66666667,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "PTS": 33.25,
+     "REB": 4.75,
+     "AST": 3.5,
+     "STL": 2.0,
+     "BLK": 0.75,
+     "3PM": 4.5,
+     "FG%": 0.48076923,
+     "FT%": 0.75,
+     "TO": 3.5,
+     "FGM": 12.5,
+     "FGA": 26.0,
+     "FTM": 3.75,
+     "FTA": 5.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 30.3,
@@ -11130,20 +11130,20 @@
     "injury": "OUT",
     "team": "OKC",
     "avg": {
-     "PTS": 0.0,
-     "REB": 0.0,
-     "AST": 0.0,
-     "STL": 0.0,
-     "BLK": 0.0,
-     "3PM": 0.0,
-     "FG%": 0.3,
+     "PTS": 12.0,
+     "REB": 9.333333333333334,
+     "AST": 1.3333333333333333,
+     "STL": 0.6666666666666666,
+     "BLK": 3.0,
+     "3PM": 0.6666666666666666,
+     "FG%": 0.40740741,
      "FT%": 1.0,
-     "TO": 0.0,
-     "FGM": 0.0,
-     "FGA": 0.0,
-     "FTM": 0.0,
-     "FTA": 0.0,
-     "_src": "2027_last_15"
+     "TO": 1.6666666666666667,
+     "FGM": 3.6666666666666665,
+     "FGA": 9.0,
+     "FTM": 4.0,
+     "FTA": 4.0,
+     "_src": "2027_total"
     },
     "proj": {
      "PTS": 16.51063829787234,
@@ -20405,20 +20405,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 7.25,
-    "REB": 7.5,
-    "AST": 1.25,
-    "STL": 0.5,
-    "BLK": 0.5,
-    "3PM": 0.5,
-    "FG%": 0.6,
-    "FT%": 1.0,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 1.0,
+    "FT%": 0.0,
     "TO": 0.0,
-    "FGM": 3.0,
-    "FGA": 5.0,
-    "FTM": 0.75,
-    "FTA": 0.75,
-    "_src": "2027_total"
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {},
    "season": {
@@ -21507,20 +21507,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 2.7142857142857144,
-    "REB": 1.5714285714285714,
-    "AST": 1.1428571428571428,
-    "STL": 0.42857142857142855,
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
     "BLK": 0.0,
-    "3PM": 0.42857142857142855,
-    "FG%": 0.3,
-    "FT%": 0.66666667,
-    "TO": 0.2857142857142857,
-    "FGM": 0.8571428571428571,
-    "FGA": 2.857142857142857,
-    "FTM": 0.5714285714285714,
-    "FTA": 0.8571428571428571,
-    "_src": "2027_total"
+    "3PM": 0.0,
+    "FG%": 0.4,
+    "FT%": 0.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 8.707692307692307,
@@ -22499,6 +22499,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Brandon Ingram: Leads Clippers with 19 points",
+   "link": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
+   "published": "Sat, 26 Dec 2026 10:11:00 PM PST",
+   "summary": "Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Cedric Coward: Solid all-around showing Saturday",
    "link": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
    "published": "Sat, 26 Dec 2026 10:10:00 PM PST",
@@ -22524,13 +22531,6 @@
    "link": "https://www.rotowire.com//basketball/player/norman-powell-3726",
    "published": "Sat, 26 Dec 2026 9:37:00 PM PST",
    "summary": "Powell registered 21 points (9-17 FG, 1-4 3Pt, 2-3 FT), one rebound, one steal and one block in 31 minutes during Saturday's 115-106 loss to Detroit.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Desmond Bane: Continues impressive scoring stretch",
-   "link": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
-   "published": "Sat, 26 Dec 2026 9:24:00 PM PST",
-   "summary": "Bane racked up 29 points (9-16 FG, 3-9 3Pt, 8-8 FT), two rebounds, six assists and one block in 38 minutes during Saturday's 94-84 win over Toronto.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26618,6 +26618,6 @@
   "picked_total": 7078.0,
   "direct_total": 7078.0,
   "direct_teams": 10,
-  "run_seconds": 3.9
+  "run_seconds": 4.3
  }
 }
