@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:30:34.939547Z",
+ "updated": "2026-12-28T04:40:33.473365Z",
  "week": 10,
  "cats": [
   "PTS",
@@ -2995,7 +2995,7 @@
      "PG"
     ],
     "slot": "UT",
-    "injury": "ACTIVE",
+    "injury": "OUT",
     "team": "GSW",
     "avg": {
      "PTS": 27.428571428571427,
@@ -11902,20 +11902,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
-    "AST": 0.0,
-    "STL": 0.0,
-    "BLK": 0.0,
-    "3PM": 0.0,
-    "FG%": 0.35,
-    "FT%": 0.0,
-    "TO": 0.0,
-    "FGM": 0.0,
-    "FGA": 0.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
+    "PTS": 19.5,
+    "REB": 7.5,
+    "AST": 1.5,
+    "STL": 3.5,
+    "BLK": 0.5,
+    "3PM": 2.0,
+    "FG%": 0.32432432,
+    "FT%": 1.0,
+    "TO": 2.0,
+    "FGM": 6.0,
+    "FGA": 18.5,
+    "FTM": 5.5,
+    "FTA": 5.5,
+    "_src": "2027_total"
    },
    "proj": {
     "PTS": 25.055555555555557,
@@ -16043,10 +16043,10 @@
     "FT%": 0.0,
     "TO": 0.0,
     "FGM": 0.0,
-    "FGA": 0.0,
+    "FGA": 1.0,
     "FTM": 0.0,
     "FTA": 0.0,
-    "_src": "2027_last_15"
+    "_src": "2027_last_30"
    },
    "proj": {
     "PTS": 16.529411764705884,
@@ -19001,7 +19001,7 @@
     "C"
    ],
    "team": "GSW",
-   "injury": "ACTIVE",
+   "injury": "OUT",
    "pct": null,
    "avg": {
     "PTS": 4.5,
@@ -22152,8 +22152,8 @@
    "injury": "ACTIVE",
    "pct": null,
    "avg": {
-    "PTS": 0.0,
-    "REB": 0.0,
+    "PTS": 0.5,
+    "REB": 1.5,
     "AST": 0.0,
     "STL": 0.0,
     "BLK": 0.0,
@@ -22162,10 +22162,10 @@
     "FT%": 0.5,
     "TO": 0.0,
     "FGM": 0.0,
-    "FGA": 0.0,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
+    "FGA": 1.0,
+    "FTM": 0.5,
+    "FTA": 1.0,
+    "_src": "2027_last_30"
    },
    "proj": {},
    "season": {
@@ -22507,6 +22507,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Stephen Curry: Suffers knee hyperextension",
+   "link": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+   "published": "Sun, 27 Dec 2026 8:32:00 PM PST",
+   "summary": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Ausar Thompson: Flirts with triple-double",
    "link": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
    "published": "Sun, 27 Dec 2026 7:41:00 PM PST",
@@ -22532,13 +22539,6 @@
    "link": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
    "published": "Sun, 27 Dec 2026 7:21:00 PM PST",
    "summary": "Miller recorded 33 points (10-20 FG, 4-10 3Pt, 9-9 FT), five rebounds and four assists in 36 minutes during Sunday's 129-123 win over the Heat.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Darius Acuff: Goes for 37 in loss",
-   "link": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
-   "published": "Sun, 27 Dec 2026 7:19:00 PM PST",
-   "summary": "Acuff recorded 37 points (13-24 FG, 4-7 3Pt, 7-8 FT), five assists and one steal in 36 minutes during Sunday's 122-117 loss to the Jazz.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26594,6 +26594,6 @@
   "picked_total": 8843.0,
   "direct_total": 8843.0,
   "direct_teams": 10,
-  "run_seconds": 4.7
+  "run_seconds": 5.5
  }
 }
