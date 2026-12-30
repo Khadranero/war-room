@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:50:31.702294Z",
+ "updated": "2026-12-30T11:00:43.677770Z",
  "week": 11,
  "cats": [
   "PTS",
@@ -3219,7 +3219,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "BE",
+    "slot": "IR",
     "injury": "OUT",
     "team": "GSW",
     "avg": {
@@ -3804,7 +3804,7 @@
     "elig": [
      "C"
     ],
-    "slot": "IR",
+    "slot": "BE",
     "injury": "OUT",
     "team": "DAL",
     "avg": {},
@@ -7275,60 +7275,61 @@
     }
    },
    {
-    "name": "Ryan Kalkbrenner",
-    "pos": "C",
+    "name": "Isaiah Joe",
+    "pos": "SG",
     "elig": [
-     "C"
+     "SG"
     ],
     "slot": "UT",
     "injury": "ACTIVE",
-    "team": "CHA",
+    "team": "DET",
     "avg": {
-     "PTS": 6.875,
-     "REB": 7.125,
-     "AST": 2.125,
-     "STL": 0.25,
-     "BLK": 1.375,
-     "3PM": 0.125,
-     "FG%": 0.68571429,
-     "FT%": 0.66666667,
-     "TO": 1.0,
-     "FGM": 3.0,
-     "FGA": 4.375,
-     "FTM": 0.75,
-     "FTA": 1.125,
+     "PTS": 15.166666666666666,
+     "REB": 1.6666666666666667,
+     "AST": 3.3333333333333335,
+     "STL": 1.0,
+     "BLK": 0.0,
+     "3PM": 2.8333333333333335,
+     "FG%": 0.42028986,
+     "FT%": 1.0,
+     "TO": 1.5,
+     "FGM": 4.833333333333333,
+     "FGA": 11.5,
+     "FTM": 2.6666666666666665,
+     "FTA": 2.6666666666666665,
      "_src": "2027_last_15"
     },
     "proj": {
-     "PTS": 7.6231884057971016,
-     "REB": 5.898550724637682,
-     "AST": 0.7971014492753623,
-     "STL": 0.5072463768115942,
-     "BLK": 1.5942028985507246,
-     "FG%": 0.686,
-     "FT%": 0.727,
-     "TO": 1.0,
-     "FGM": 3.1594202898550723,
-     "FGA": 4.594202898550725,
-     "FTM": 1.3043478260869565,
-     "FTA": 1.7971014492753623,
+     "PTS": 10.75,
+     "REB": 2.5,
+     "AST": 1.4027777777777777,
+     "STL": 0.6944444444444444,
+     "BLK": 0.19444444444444445,
+     "3PM": 2.5277777777777777,
+     "FG%": 0.453,
+     "FT%": 0.888,
+     "TO": 0.5972222222222222,
+     "FGM": 3.4444444444444446,
+     "FGA": 7.597222222222222,
+     "FTM": 1.3333333333333333,
+     "FTA": 1.5,
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 4.967741935483871,
-     "REB": 5.32258064516129,
-     "AST": 1.5806451612903225,
-     "STL": 0.3548387096774194,
-     "BLK": 1.1612903225806452,
-     "3PM": 0.03225806451612903,
-     "FG%": 0.67391304,
-     "FT%": 0.82857143,
-     "TO": 0.9354838709677419,
-     "FGM": 2.0,
-     "FGA": 2.967741935483871,
-     "FTM": 0.9354838709677419,
-     "FTA": 1.1290322580645162,
-     "GP": 31.0
+     "PTS": 14.476190476190476,
+     "REB": 2.2857142857142856,
+     "AST": 3.0952380952380953,
+     "STL": 1.3333333333333333,
+     "BLK": 0.19047619047619047,
+     "3PM": 2.857142857142857,
+     "FG%": 0.43171806,
+     "FT%": 0.87272727,
+     "TO": 1.2380952380952381,
+     "FGM": 4.666666666666667,
+     "FGA": 10.80952380952381,
+     "FTM": 2.2857142857142856,
+     "FTA": 2.619047619047619,
+     "GP": 21.0
     }
    }
   ],
@@ -11683,6 +11684,18 @@
  },
  "activity": [
   {
+   "date": "2026-12-30T10:55:03.504000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Ryan Kalkbrenner"
+  },
+  {
+   "date": "2026-12-30T10:55:03.504000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Isaiah Joe"
+  },
+  {
    "date": "2026-12-29T21:59:43.493000",
    "team": "Wembelieve I can fly",
    "action": "FA ADDED",
@@ -11861,18 +11874,6 @@
    "team": "Khadracadabra",
    "action": "DROPPED",
    "player": "Donte DiVincenzo"
-  },
-  {
-   "date": "2026-12-26T19:43:29.307000",
-   "team": "Pasta Warriors",
-   "action": "DROPPED",
-   "player": "Saddiq Bey"
-  },
-  {
-   "date": "2026-12-26T19:43:29.307000",
-   "team": "Pasta Warriors",
-   "action": "FA ADDED",
-   "player": "Fred VanVleet"
   }
  ],
  "schedule": {
@@ -13502,64 +13503,6 @@
     "FTM": 2.588235294117647,
     "FTA": 3.3529411764705883,
     "GP": 34.0
-   }
-  },
-  {
-   "name": "Isaiah Joe",
-   "pos": "SG",
-   "elig": [
-    "SG"
-   ],
-   "team": "DET",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 15.166666666666666,
-    "REB": 1.6666666666666667,
-    "AST": 3.3333333333333335,
-    "STL": 1.0,
-    "BLK": 0.0,
-    "3PM": 2.8333333333333335,
-    "FG%": 0.42028986,
-    "FT%": 1.0,
-    "TO": 1.5,
-    "FGM": 4.833333333333333,
-    "FGA": 11.5,
-    "FTM": 2.6666666666666665,
-    "FTA": 2.6666666666666665,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 10.75,
-    "REB": 2.5,
-    "AST": 1.4027777777777777,
-    "STL": 0.6944444444444444,
-    "BLK": 0.19444444444444445,
-    "3PM": 2.5277777777777777,
-    "FG%": 0.453,
-    "FT%": 0.888,
-    "TO": 0.5972222222222222,
-    "FGM": 3.4444444444444446,
-    "FGA": 7.597222222222222,
-    "FTM": 1.3333333333333333,
-    "FTA": 1.5,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 14.476190476190476,
-    "REB": 2.2857142857142856,
-    "AST": 3.0952380952380953,
-    "STL": 1.3333333333333333,
-    "BLK": 0.19047619047619047,
-    "3PM": 2.857142857142857,
-    "FG%": 0.43171806,
-    "FT%": 0.87272727,
-    "TO": 1.2380952380952381,
-    "FGM": 4.666666666666667,
-    "FGA": 10.80952380952381,
-    "FTM": 2.2857142857142856,
-    "FTA": 2.619047619047619,
-    "GP": 21.0
    }
   },
   {
@@ -17071,6 +17014,63 @@
     "FTM": 0.5357142857142857,
     "FTA": 0.7142857142857143,
     "GP": 28.0
+   }
+  },
+  {
+   "name": "Ryan Kalkbrenner",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "CHA",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 6.875,
+    "REB": 7.125,
+    "AST": 2.125,
+    "STL": 0.25,
+    "BLK": 1.375,
+    "3PM": 0.125,
+    "FG%": 0.68571429,
+    "FT%": 0.66666667,
+    "TO": 1.0,
+    "FGM": 3.0,
+    "FGA": 4.375,
+    "FTM": 0.75,
+    "FTA": 1.125,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 7.6231884057971016,
+    "REB": 5.898550724637682,
+    "AST": 0.7971014492753623,
+    "STL": 0.5072463768115942,
+    "BLK": 1.5942028985507246,
+    "FG%": 0.686,
+    "FT%": 0.727,
+    "TO": 1.0,
+    "FGM": 3.1594202898550723,
+    "FGA": 4.594202898550725,
+    "FTM": 1.3043478260869565,
+    "FTA": 1.7971014492753623,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 4.967741935483871,
+    "REB": 5.32258064516129,
+    "AST": 1.5806451612903225,
+    "STL": 0.3548387096774194,
+    "BLK": 1.1612903225806452,
+    "3PM": 0.03225806451612903,
+    "FG%": 0.67391304,
+    "FT%": 0.82857143,
+    "TO": 0.9354838709677419,
+    "FGM": 2.0,
+    "FGA": 2.967741935483871,
+    "FTM": 0.9354838709677419,
+    "FTA": 1.1290322580645162,
+    "GP": 31.0
    }
   },
   {
@@ -22656,6 +22656,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Brandon Miller: Pours in 18 points in blowout",
+   "link": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+   "published": "Wed, 30 Dec 2026 2:59:00 AM PST",
+   "summary": "Miller closed with 18 points (6-13 FG, 2-7 3Pt, 4-4 FT), seven rebounds, four assists and one block across 26 minutes during Tuesday's 102-79 victory over the Magic.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Jalen Suggs: Tepid night in defeat",
+   "link": "https://www.rotowire.com//basketball/player/jalen-suggs-5379",
+   "published": "Wed, 30 Dec 2026 2:53:00 AM PST",
+   "summary": "Suggs accumulated 10 points (4-11 FG, 0-3 3Pt, 2-4 FT), three rebounds, three assists and three steals across 32 minutes during Tuesday's 102-79 loss to the Hornets.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Brandon Ingram: Struggles with shot in loss",
    "link": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
    "published": "Tue, 29 Dec 2026 11:15:00 PM PST",
@@ -22674,20 +22688,6 @@
    "link": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
    "published": "Tue, 29 Dec 2026 10:31:00 PM PST",
    "summary": "Doncic dropped 40 points (13-26 FG, 6-16 3Pt, 8-10 FT), three rebounds, 10 assists and two steals across 35 minutes during Tuesday's 131-113 win over the Rockets.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "LeBron James: Records triple-double in return",
-   "link": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-   "published": "Tue, 29 Dec 2026 9:53:00 PM PST",
-   "summary": "James compiled 16 points (6-10 FG, 3-6 3Pt, 1-5 FT), 10 rebounds, 11 assists and three steals across 23 minutes during Tuesday's 128-85 win over the Kings.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Julius Randle: Leads Nets in scoring Tuesday",
-   "link": "https://www.rotowire.com//basketball/player/julius-randle-3574",
-   "published": "Tue, 29 Dec 2026 9:42:00 PM PST",
-   "summary": "Randle notched 26 points (10-20 FG, 3-5 3Pt, 3-5 FT), six rebounds, four assists and two steals across 35 minutes during Tuesday's 132-118 loss to Portland.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -23125,6 +23125,18 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-30T10:55:03.504000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Ryan Kalkbrenner"
+  },
+  {
+   "date": "2026-12-30T10:55:03.504000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Isaiah Joe"
+  },
   {
    "date": "2026-12-29T21:59:43.493000",
    "team": "Wembelieve I can fly",
@@ -26712,18 +26724,6 @@
    "team": "Momo in Six",
    "action": "TRADED",
    "player": "Rudy Gobert"
-  },
-  {
-   "date": "2026-11-09T17:18:02.096000",
-   "team": "Momo in Six",
-   "action": "TRADED",
-   "player": "Desmond Bane"
-  },
-  {
-   "date": "2026-11-09T17:18:02.096000",
-   "team": "Murray Had a Little Lamb",
-   "action": "TRADED",
-   "player": "Jamal Murray"
   }
  ],
  "pct_hist": {},
@@ -26862,6 +26862,6 @@
   "picked_total": 3100.0,
   "direct_total": 3100.0,
   "direct_teams": 10,
-  "run_seconds": 5.6
+  "run_seconds": 4.6
  }
 }
