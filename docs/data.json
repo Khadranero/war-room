@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:40:33.670470Z",
+ "updated": "2026-12-31T05:50:28.736314Z",
  "week": 11,
  "cats": [
   "PTS",
@@ -3220,7 +3220,7 @@
      "PG"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "GSW",
     "avg": {
      "PTS": 25.6,
@@ -4639,7 +4639,7 @@
      "PF"
     ],
     "slot": "UT",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "HOU",
     "avg": {
      "PTS": 13.2,
@@ -9279,7 +9279,7 @@
      "C"
     ],
     "slot": "F",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "GSW",
     "avg": {
      "PTS": 22.75,
@@ -11304,7 +11304,7 @@
      "PF"
     ],
     "slot": "SF",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "HOU",
     "avg": {
      "PTS": 19.666666666666668,
@@ -12211,7 +12211,7 @@
     "SG"
    ],
    "team": "HOU",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 10.0,
@@ -15940,7 +15940,7 @@
     "REB": 7.555555555555555,
     "AST": 1.7777777777777777,
     "STL": 0.2222222222222222,
-    "BLK": 0.6666666666666666,
+    "BLK": 0.7777777777777778,
     "3PM": 0.0,
     "FG%": 0.54385965,
     "FT%": 0.75,
@@ -15971,7 +15971,7 @@
     "REB": 6.875,
     "AST": 1.1875,
     "STL": 0.375,
-    "BLK": 0.78125,
+    "BLK": 0.8125,
     "3PM": 0.0,
     "FG%": 0.62944162,
     "FT%": 0.73214286,
@@ -18416,7 +18416,7 @@
     "PTS": 9.285714285714286,
     "REB": 2.2857142857142856,
     "AST": 2.7142857142857144,
-    "STL": 1.2857142857142858,
+    "STL": 1.1428571428571428,
     "BLK": 0.5714285714285714,
     "3PM": 2.0,
     "FG%": 0.41176471,
@@ -18448,7 +18448,7 @@
     "PTS": 7.333333333333333,
     "REB": 2.5925925925925926,
     "AST": 2.814814814814815,
-    "STL": 0.8888888888888888,
+    "STL": 0.8518518518518519,
     "BLK": 0.4444444444444444,
     "3PM": 1.3333333333333333,
     "FG%": 0.36111111,
@@ -21866,7 +21866,7 @@
     "SG"
    ],
    "team": "GSW",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 6.875,
@@ -22760,6 +22760,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Brandin Podziemski: Scores team-high 26 points prior to exit",
+   "link": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
+   "published": "Wed, 30 Dec 2026 9:41:00 PM PST",
+   "summary": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Keyonte George: Double-doubles again despite loss",
    "link": "https://www.rotowire.com//basketball/player/keyonte-george-5899",
    "published": "Wed, 30 Dec 2026 9:33:00 PM PST",
@@ -22785,13 +22792,6 @@
    "link": "https://www.rotowire.com//basketball/player/miles-bridges-4383",
    "published": "Wed, 30 Dec 2026 9:14:00 PM PST",
    "summary": "Bridges ended Wednesday's 123-117 win over Philadelphia with 33 points (11-14 FG, 6-8 3Pt, 5-6 FT), six rebounds, six assists and three steals across 40 minutes.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jaylen Brown: Erupts for season-high 36 points",
-   "link": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
-   "published": "Wed, 30 Dec 2026 8:54:00 PM PST",
-   "summary": "Brown amassed 36 points (14-22 FG, 3-7 3Pt, 5-8 FT), seven rebounds, three assists, three steals and one block across 37 minutes during Wednesday's 123-117 loss to the Suns.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26944,6 +26944,6 @@
   "picked_total": 3100.0,
   "direct_total": 3100.0,
   "direct_teams": 10,
-  "run_seconds": 6.1
+  "run_seconds": 4.5
  }
 }
