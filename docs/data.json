@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:50:29.042261Z",
+ "updated": "2026-12-31T14:00:41.979096Z",
  "week": 11,
  "cats": [
   "PTS",
@@ -9219,7 +9219,7 @@
      "PG",
      "SG"
     ],
-    "slot": "PG",
+    "slot": "G",
     "injury": "ACTIVE",
     "team": "PHL",
     "avg": {
@@ -9278,7 +9278,7 @@
      "PF",
      "C"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "DAY_TO_DAY",
     "team": "GSW",
     "avg": {
@@ -9337,7 +9337,7 @@
      "PG",
      "SG"
     ],
-    "slot": "SG",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "BOS",
     "avg": {
@@ -9396,7 +9396,7 @@
      "PF",
      "C"
     ],
-    "slot": "F",
+    "slot": "PF",
     "injury": "ACTIVE",
     "team": "CHA",
     "avg": {
@@ -9455,7 +9455,7 @@
      "PG",
      "SG"
     ],
-    "slot": "G",
+    "slot": "PG",
     "injury": "ACTIVE",
     "team": "ATL",
     "avg": {
@@ -9513,7 +9513,7 @@
     "elig": [
      "C"
     ],
-    "slot": "C",
+    "slot": "BE",
     "injury": "DAY_TO_DAY",
     "team": "PHL",
     "avg": {
@@ -9630,7 +9630,7 @@
      "SF",
      "PF"
     ],
-    "slot": "SF",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "PHO",
     "avg": {
@@ -9747,7 +9747,7 @@
     "elig": [
      "C"
     ],
-    "slot": "UT",
+    "slot": "C",
     "injury": "ACTIVE",
     "team": "OKC",
     "avg": {
@@ -9805,7 +9805,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "SG",
     "injury": "ACTIVE",
     "team": "OKC",
     "avg": {
@@ -9923,7 +9923,7 @@
      "SF",
      "PF"
     ],
-    "slot": "UT",
+    "slot": "SF",
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
@@ -9982,7 +9982,7 @@
      "SF",
      "PF"
     ],
-    "slot": "PF",
+    "slot": "UT",
     "injury": "DAY_TO_DAY",
     "team": "NOP",
     "avg": {
@@ -11954,12 +11954,6 @@
    "team": "Rubio Bzeit ",
    "action": "DROPPED",
    "player": "Aaron Nesmith"
-  },
-  {
-   "date": "2026-12-28T03:33:54.809000",
-   "team": "Khadracadabra",
-   "action": "DROPPED",
-   "player": "Ryan Rollins"
   }
  ],
  "schedule": {
@@ -26927,6 +26921,6 @@
   "picked_total": 4547.0,
   "direct_total": 4547.0,
   "direct_teams": 10,
-  "run_seconds": 5.1
+  "run_seconds": 5.4
  }
 }
