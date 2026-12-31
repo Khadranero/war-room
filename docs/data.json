@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:10:25.839979Z",
+ "updated": "2026-12-31T19:20:26.645252Z",
  "week": 11,
  "cats": [
   "PTS",
@@ -10135,7 +10135,7 @@
      "C"
     ],
     "slot": "UT",
-    "injury": "ACTIVE",
+    "injury": "DAY_TO_DAY",
     "team": "LAL",
     "avg": {
      "PTS": 9.75,
@@ -10250,7 +10250,7 @@
      "PF",
      "C"
     ],
-    "slot": "F",
+    "slot": "BE",
     "injury": "OUT",
     "team": "NOP",
     "avg": {
@@ -10309,7 +10309,7 @@
      "SG",
      "SF"
     ],
-    "slot": "BE",
+    "slot": "F",
     "injury": "OUT",
     "team": "MIL",
     "avg": {
@@ -11987,18 +11987,6 @@
    "team": "Khadracadabra",
    "action": "FA ADDED",
    "player": "Payton Pritchard"
-  },
-  {
-   "date": "2026-12-28T09:52:20.203000",
-   "team": "Pasta Warriors",
-   "action": "FA ADDED",
-   "player": "Cameron Johnson"
-  },
-  {
-   "date": "2026-12-28T09:52:20.203000",
-   "team": "Pasta Warriors",
-   "action": "DROPPED",
-   "player": "Luguentz Dort"
   }
  ],
  "schedule": {
@@ -18837,7 +18825,7 @@
     "PF"
    ],
    "team": "NOP",
-   "injury": "ACTIVE",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 3.5,
@@ -21464,7 +21452,7 @@
     "C"
    ],
    "team": "ATL",
-   "injury": "ACTIVE",
+   "injury": "OUT",
    "pct": null,
    "avg": {
     "PTS": 6.428571428571429,
@@ -21551,7 +21539,7 @@
     "SF"
    ],
    "team": "LAL",
-   "injury": "DAY_TO_DAY",
+   "injury": "ACTIVE",
    "pct": null,
    "avg": {
     "PTS": 5.333333333333333,
@@ -22749,6 +22737,20 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Walker Kessler: Late addition to injury report",
+   "link": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
+   "published": "Thu, 31 Dec 2026 11:15:00 AM PST",
+   "summary": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
+   "title": "Zion Williamson: Ruled out Thursday",
+   "link": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
+   "published": "Thu, 31 Dec 2026 11:09:00 AM PST",
+   "summary": "Williamson (lower back pain) is out for Thursday's game against the Lakers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Michael Porter: Listed as questionable Thursday",
    "link": "https://www.rotowire.com//basketball/player/michael-porter-4375",
    "published": "Thu, 31 Dec 2026 11:04:00 AM PST",
@@ -22767,20 +22769,6 @@
    "link": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
    "published": "Thu, 31 Dec 2026 10:28:00 AM PST",
    "summary": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Immanuel Quickley: Iffy for Friday",
-   "link": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-   "published": "Thu, 31 Dec 2026 9:52:00 AM PST",
-   "summary": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Cooper Flagg: Expected to miss time",
-   "link": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-   "published": "Thu, 31 Dec 2026 8:07:00 AM PST",
-   "summary": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -26930,6 +26918,6 @@
   "picked_total": 4547.0,
   "direct_total": 4547.0,
   "direct_teams": 10,
-  "run_seconds": 3.6
+  "run_seconds": 4.2
  }
 }
