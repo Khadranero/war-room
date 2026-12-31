@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:50:29.056816Z",
+ "updated": "2026-12-31T16:00:36.215046Z",
  "week": 11,
  "cats": [
   "PTS",
@@ -7363,61 +7363,62 @@
     }
    },
    {
-    "name": "Isaiah Joe",
+    "name": "Kingston Flemings",
     "pos": "SG",
     "elig": [
-     "SG"
+     "SG",
+     "PG"
     ],
     "slot": "UT",
     "injury": "ACTIVE",
-    "team": "DET",
+    "team": "ATL",
     "avg": {
-     "PTS": 15.857142857142858,
-     "REB": 2.0,
-     "AST": 3.4285714285714284,
-     "STL": 1.4285714285714286,
-     "BLK": 0.0,
-     "3PM": 2.5714285714285716,
-     "FG%": 0.425,
-     "FT%": 1.0,
-     "TO": 1.5714285714285714,
-     "FGM": 4.857142857142857,
+     "PTS": 13.857142857142858,
+     "REB": 3.0,
+     "AST": 5.714285714285714,
+     "STL": 1.8571428571428572,
+     "BLK": 0.14285714285714285,
+     "3PM": 0.8571428571428571,
+     "FG%": 0.5375,
+     "FT%": 0.71428571,
+     "TO": 2.2857142857142856,
+     "FGM": 6.142857142857143,
      "FGA": 11.428571428571429,
-     "FTM": 3.5714285714285716,
-     "FTA": 3.5714285714285716,
+     "FTM": 0.7142857142857143,
+     "FTA": 1.0,
      "_src": "2027_last_15"
     },
     "proj": {
-     "PTS": 10.75,
-     "REB": 2.5,
-     "AST": 1.4027777777777777,
-     "STL": 0.6944444444444444,
-     "BLK": 0.19444444444444445,
-     "3PM": 2.5277777777777777,
-     "FG%": 0.453,
-     "FT%": 0.888,
-     "TO": 0.5972222222222222,
-     "FGM": 3.4444444444444446,
-     "FGA": 7.597222222222222,
-     "FTM": 1.3333333333333333,
-     "FTA": 1.5,
+     "PTS": 11.647887323943662,
+     "REB": 2.8028169014084505,
+     "AST": 3.704225352112676,
+     "STL": 1.1971830985915493,
+     "BLK": 0.5070422535211268,
+     "3PM": 1.0985915492957747,
+     "FG%": 0.432,
+     "FT%": 0.797,
+     "TO": 2.0985915492957745,
+     "FGM": 4.197183098591549,
+     "FGA": 9.704225352112676,
+     "FTM": 2.1549295774647885,
+     "FTA": 2.704225352112676,
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 14.727272727272727,
-     "REB": 2.3636363636363638,
-     "AST": 3.1363636363636362,
-     "STL": 1.4545454545454546,
-     "BLK": 0.18181818181818182,
-     "3PM": 2.772727272727273,
-     "FG%": 0.43277311,
-     "FT%": 0.890625,
-     "TO": 1.2727272727272727,
-     "FGM": 4.681818181818182,
-     "FGA": 10.818181818181818,
-     "FTM": 2.590909090909091,
-     "FTA": 2.909090909090909,
-     "GP": 22.0
+     "PTS": 9.357142857142858,
+     "REB": 2.9285714285714284,
+     "AST": 5.214285714285714,
+     "STL": 0.9642857142857143,
+     "BLK": 0.21428571428571427,
+     "3PM": 0.6071428571428571,
+     "FG%": 0.47767857,
+     "FT%": 0.81578947,
+     "TO": 2.107142857142857,
+     "FGM": 3.8214285714285716,
+     "FGA": 8.0,
+     "FTM": 1.1071428571428572,
+     "FTA": 1.3571428571428572,
+     "GP": 28.0
     }
    }
   ],
@@ -7723,7 +7724,7 @@
      "PG",
      "SG"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "UTA",
     "avg": {
@@ -7900,7 +7901,7 @@
      "SG",
      "SF"
     ],
-    "slot": "UT",
+    "slot": "BE",
     "injury": "ACTIVE",
     "team": "PHL",
     "avg": {
@@ -8193,7 +8194,7 @@
     "elig": [
      "PG"
     ],
-    "slot": "BE",
+    "slot": "UT",
     "injury": "ACTIVE",
     "team": "SAC",
     "avg": {
@@ -8243,6 +8244,65 @@
      "FTM": 3.5806451612903225,
      "FTA": 4.258064516129032,
      "GP": 31.0
+    }
+   },
+   {
+    "name": "Jalen Green",
+    "pos": "SG",
+    "elig": [
+     "SG",
+     "SF"
+    ],
+    "slot": "UT",
+    "injury": "ACTIVE",
+    "team": "NOP",
+    "avg": {
+     "PTS": 16.875,
+     "REB": 2.5,
+     "AST": 2.875,
+     "STL": 0.875,
+     "BLK": 0.25,
+     "3PM": 2.0,
+     "FG%": 0.41071429,
+     "FT%": 0.93103448,
+     "TO": 1.625,
+     "FGM": 5.75,
+     "FGA": 14.0,
+     "FTM": 3.375,
+     "FTA": 3.625,
+     "_src": "2027_last_15"
+    },
+    "proj": {
+     "PTS": 18.085714285714285,
+     "REB": 3.9,
+     "AST": 3.0,
+     "STL": 0.9,
+     "BLK": 0.3,
+     "3PM": 2.3285714285714287,
+     "FG%": 0.422,
+     "FT%": 0.778,
+     "TO": 2.2,
+     "FGM": 6.671428571428572,
+     "FGA": 15.8,
+     "FTM": 2.414285714285714,
+     "FTA": 3.1,
+     "_src": "2027_projected"
+    },
+    "season": {
+     "PTS": 14.125,
+     "REB": 3.34375,
+     "AST": 2.9375,
+     "STL": 0.90625,
+     "BLK": 0.375,
+     "3PM": 1.40625,
+     "FG%": 0.41457286,
+     "FT%": 0.75490196,
+     "TO": 1.96875,
+     "FGM": 5.15625,
+     "FGA": 12.4375,
+     "FTM": 2.40625,
+     "FTA": 3.1875,
+     "GP": 32.0
     }
    }
   ],
@@ -11713,6 +11773,24 @@
  },
  "activity": [
   {
+   "date": "2026-12-31T15:56:45.581000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Jalen Green"
+  },
+  {
+   "date": "2026-12-31T15:55:30.285000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Isaiah Joe"
+  },
+  {
+   "date": "2026-12-31T15:55:30.285000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Kingston Flemings"
+  },
+  {
    "date": "2026-12-31T15:27:00.520000",
    "team": "Khadracadabra",
    "action": "TRADED",
@@ -11921,18 +11999,6 @@
    "team": "Pasta Warriors",
    "action": "DROPPED",
    "player": "Luguentz Dort"
-  },
-  {
-   "date": "2026-12-28T08:35:54.387000",
-   "team": "Crackheads",
-   "action": "FA ADDED",
-   "player": "Derrick Jones Jr."
-  },
-  {
-   "date": "2026-12-28T08:35:54.387000",
-   "team": "Crackheads",
-   "action": "DROPPED",
-   "player": "John Collins"
   }
  ],
  "schedule": {
@@ -12362,65 +12428,6 @@
     "FTM": 1.5,
     "FTA": 1.8333333333333333,
     "GP": 30.0
-   }
-  },
-  {
-   "name": "Jalen Green",
-   "pos": "SG",
-   "elig": [
-    "SG",
-    "SF"
-   ],
-   "team": "NOP",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 16.875,
-    "REB": 2.5,
-    "AST": 2.875,
-    "STL": 0.875,
-    "BLK": 0.25,
-    "3PM": 2.0,
-    "FG%": 0.41071429,
-    "FT%": 0.93103448,
-    "TO": 1.625,
-    "FGM": 5.75,
-    "FGA": 14.0,
-    "FTM": 3.375,
-    "FTA": 3.625,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 18.085714285714285,
-    "REB": 3.9,
-    "AST": 3.0,
-    "STL": 0.9,
-    "BLK": 0.3,
-    "3PM": 2.3285714285714287,
-    "FG%": 0.422,
-    "FT%": 0.778,
-    "TO": 2.2,
-    "FGM": 6.671428571428572,
-    "FGA": 15.8,
-    "FTM": 2.414285714285714,
-    "FTA": 3.1,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 14.125,
-    "REB": 3.34375,
-    "AST": 2.9375,
-    "STL": 0.90625,
-    "BLK": 0.375,
-    "3PM": 1.40625,
-    "FG%": 0.41457286,
-    "FT%": 0.75490196,
-    "TO": 1.96875,
-    "FGM": 5.15625,
-    "FGA": 12.4375,
-    "FTM": 2.40625,
-    "FTA": 3.1875,
-    "GP": 32.0
    }
   },
   {
@@ -13508,6 +13515,64 @@
    }
   },
   {
+   "name": "Isaiah Joe",
+   "pos": "SG",
+   "elig": [
+    "SG"
+   ],
+   "team": "DET",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 15.857142857142858,
+    "REB": 2.0,
+    "AST": 3.4285714285714284,
+    "STL": 1.4285714285714286,
+    "BLK": 0.0,
+    "3PM": 2.5714285714285716,
+    "FG%": 0.425,
+    "FT%": 1.0,
+    "TO": 1.5714285714285714,
+    "FGM": 4.857142857142857,
+    "FGA": 11.428571428571429,
+    "FTM": 3.5714285714285716,
+    "FTA": 3.5714285714285716,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 10.75,
+    "REB": 2.5,
+    "AST": 1.4027777777777777,
+    "STL": 0.6944444444444444,
+    "BLK": 0.19444444444444445,
+    "3PM": 2.5277777777777777,
+    "FG%": 0.453,
+    "FT%": 0.888,
+    "TO": 0.5972222222222222,
+    "FGM": 3.4444444444444446,
+    "FGA": 7.597222222222222,
+    "FTM": 1.3333333333333333,
+    "FTA": 1.5,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 14.727272727272727,
+    "REB": 2.3636363636363638,
+    "AST": 3.1363636363636362,
+    "STL": 1.4545454545454546,
+    "BLK": 0.18181818181818182,
+    "3PM": 2.772727272727273,
+    "FG%": 0.43277311,
+    "FT%": 0.890625,
+    "TO": 1.2727272727272727,
+    "FGM": 4.681818181818182,
+    "FGA": 10.818181818181818,
+    "FTM": 2.590909090909091,
+    "FTA": 2.909090909090909,
+    "GP": 22.0
+   }
+  },
+  {
    "name": "Egor Demin",
    "pos": "PG",
    "elig": [
@@ -13741,65 +13806,6 @@
     "FTM": 2.4838709677419355,
     "FTA": 3.2580645161290325,
     "GP": 31.0
-   }
-  },
-  {
-   "name": "Kingston Flemings",
-   "pos": "SG",
-   "elig": [
-    "SG",
-    "PG"
-   ],
-   "team": "ATL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 13.857142857142858,
-    "REB": 3.0,
-    "AST": 5.714285714285714,
-    "STL": 1.8571428571428572,
-    "BLK": 0.14285714285714285,
-    "3PM": 0.8571428571428571,
-    "FG%": 0.5375,
-    "FT%": 0.71428571,
-    "TO": 2.2857142857142856,
-    "FGM": 6.142857142857143,
-    "FGA": 11.428571428571429,
-    "FTM": 0.7142857142857143,
-    "FTA": 1.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 11.647887323943662,
-    "REB": 2.8028169014084505,
-    "AST": 3.704225352112676,
-    "STL": 1.1971830985915493,
-    "BLK": 0.5070422535211268,
-    "3PM": 1.0985915492957747,
-    "FG%": 0.432,
-    "FT%": 0.797,
-    "TO": 2.0985915492957745,
-    "FGM": 4.197183098591549,
-    "FGA": 9.704225352112676,
-    "FTM": 2.1549295774647885,
-    "FTA": 2.704225352112676,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 9.357142857142858,
-    "REB": 2.9285714285714284,
-    "AST": 5.214285714285714,
-    "STL": 0.9642857142857143,
-    "BLK": 0.21428571428571427,
-    "3PM": 0.6071428571428571,
-    "FG%": 0.47767857,
-    "FT%": 0.81578947,
-    "TO": 2.107142857142857,
-    "FGM": 3.8214285714285716,
-    "FGA": 8.0,
-    "FTM": 1.1071428571428572,
-    "FTA": 1.3571428571428572,
-    "GP": 28.0
    }
   },
   {
@@ -22680,9 +22686,74 @@
     "FTA": 0.3333333333333333,
     "GP": 15.0
    }
+  },
+  {
+   "name": "Yang Hansen",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "POR",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 2.0,
+    "REB": 1.0,
+    "AST": 1.0,
+    "STL": 0.0,
+    "BLK": 0.3333333333333333,
+    "3PM": 0.0,
+    "FG%": 0.75,
+    "FT%": 0.0,
+    "TO": 0.3333333333333333,
+    "FGM": 1.0,
+    "FGA": 1.3333333333333333,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 5.323076923076923,
+    "REB": 2.8,
+    "AST": 0.9076923076923077,
+    "STL": 0.1076923076923077,
+    "BLK": 0.4,
+    "3PM": 0.6153846153846154,
+    "FG%": 0.421,
+    "FT%": 0.837,
+    "TO": 1.4,
+    "FGM": 1.7692307692307692,
+    "FGA": 4.2,
+    "FTM": 1.1692307692307693,
+    "FTA": 1.4,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 2.7142857142857144,
+    "REB": 2.0,
+    "AST": 0.8571428571428571,
+    "STL": 0.21428571428571427,
+    "BLK": 0.14285714285714285,
+    "3PM": 0.35714285714285715,
+    "FG%": 0.5,
+    "FT%": 0.7,
+    "TO": 0.7857142857142857,
+    "FGM": 0.9285714285714286,
+    "FGA": 1.8571428571428572,
+    "FTM": 0.5,
+    "FTA": 0.7142857142857143,
+    "GP": 14.0
+   }
   }
  ],
  "news": [
+  {
+   "source": "RotoWire",
+   "title": "Devin Booker: Drops 36 in clutch performance",
+   "link": "https://www.rotowire.com//basketball/player/devin-booker-3711",
+   "published": "Thu, 31 Dec 2026 7:48:00 AM PST",
+   "summary": "Booker logged 36 points (11-20 FG, 5-9 3Pt, 9-11 FT), one rebound, six assists and one steal across 38 minutes during Wednesday's 123-117 victory over the 76ers.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
   {
    "source": "RotoWire",
    "title": "Tyrese Maxey: Erupts for 34 points in loss",
@@ -22710,13 +22781,6 @@
    "link": "https://www.rotowire.com//basketball/player/paul-george-3114",
    "published": "Thu, 31 Dec 2026 7:22:00 AM PST",
    "summary": "George provided 25 points (9-15 FG, 4-7 3Pt, 3-3 FT), five rebounds, three assists and two steals in 33 minutes during Wednesday's 115-100 victory over the Bulls.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Collin Murray-Boyles: Posts 16/7 line in victory",
-   "link": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-   "published": "Thu, 31 Dec 2026 2:36:00 AM PST",
-   "summary": "Murray-Boyles racked up 16 points (5-10 FG, 1-1 3Pt, 5-6 FT), seven rebounds, five assists and one block in 31 minutes during Wednesday's 113-100 win over the Wizards.\n\n        Visit RotoWire.com for more analysis on this update."
   }
  ],
  "games": {
@@ -23132,6 +23196,24 @@
   }
  },
  "log": [
+  {
+   "date": "2026-12-31T15:56:45.581000",
+   "team": "Khadracadabra",
+   "action": "FA ADDED",
+   "player": "Jalen Green"
+  },
+  {
+   "date": "2026-12-31T15:55:30.285000",
+   "team": "Akumpo",
+   "action": "DROPPED",
+   "player": "Isaiah Joe"
+  },
+  {
+   "date": "2026-12-31T15:55:30.285000",
+   "team": "Akumpo",
+   "action": "FA ADDED",
+   "player": "Kingston Flemings"
+  },
   {
    "date": "2026-12-31T15:27:00.520000",
    "team": "Khadracadabra",
@@ -26713,24 +26795,6 @@
    "team": "Momo in Six",
    "action": "FA ADDED",
    "player": "Jamal Shead"
-  },
-  {
-   "date": "2026-11-09T21:52:53.501000",
-   "team": "Pasta Warriors",
-   "action": "FA ADDED",
-   "player": "Jake LaRavia"
-  },
-  {
-   "date": "2026-11-09T21:49:44.791000",
-   "team": "Real Men Eat Ass(ouad)",
-   "action": "FA ADDED",
-   "player": "Meleek Thomas"
-  },
-  {
-   "date": "2026-11-09T21:21:55.766000",
-   "team": "Wembelieve I can fly",
-   "action": "FA ADDED",
-   "player": "Spencer Jones"
   }
  ],
  "pct_hist": {},
@@ -26869,6 +26933,6 @@
   "picked_total": 4547.0,
   "direct_total": 4547.0,
   "direct_teams": 10,
-  "run_seconds": 5.2
+  "run_seconds": 3.5
  }
 }
