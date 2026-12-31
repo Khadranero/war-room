@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:20:39.683883Z",
+ "updated": "2026-12-31T13:30:40.675492Z",
  "week": 11,
  "cats": [
   "PTS",
@@ -9278,7 +9278,7 @@
      "PF",
      "C"
     ],
-    "slot": "F",
+    "slot": "BE",
     "injury": "DAY_TO_DAY",
     "team": "GSW",
     "avg": {
@@ -9396,7 +9396,7 @@
      "PF",
      "C"
     ],
-    "slot": "BE",
+    "slot": "F",
     "injury": "ACTIVE",
     "team": "CHA",
     "avg": {
@@ -17310,64 +17310,6 @@
    }
   },
   {
-   "name": "Isaiah Jackson",
-   "pos": "PF",
-   "elig": [
-    "PF",
-    "C"
-   ],
-   "team": "LAC",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 2.0,
-    "REB": 3.3333333333333335,
-    "AST": 1.0,
-    "STL": 1.3333333333333333,
-    "BLK": 0.3333333333333333,
-    "3PM": 0.0,
-    "FG%": 0.25,
-    "FT%": 0.5,
-    "TO": 0.3333333333333333,
-    "FGM": 0.6666666666666666,
-    "FGA": 2.6666666666666665,
-    "FTM": 0.6666666666666666,
-    "FTA": 1.3333333333333333,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 7.552238805970149,
-    "REB": 5.895522388059701,
-    "AST": 1.1044776119402986,
-    "STL": 0.7014925373134329,
-    "BLK": 1.0,
-    "FG%": 0.638,
-    "FT%": 0.648,
-    "TO": 1.1940298507462686,
-    "FGM": 3.0597014925373136,
-    "FGA": 4.8059701492537314,
-    "FTM": 1.4328358208955223,
-    "FTA": 2.1940298507462686,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 7.115384615384615,
-    "REB": 4.5,
-    "AST": 1.4615384615384615,
-    "STL": 1.0769230769230769,
-    "BLK": 0.8076923076923077,
-    "3PM": 0.11538461538461539,
-    "FG%": 0.60606061,
-    "FT%": 0.61111111,
-    "TO": 1.0384615384615385,
-    "FGM": 3.076923076923077,
-    "FGA": 5.076923076923077,
-    "FTM": 0.8461538461538461,
-    "FTA": 1.3846153846153846,
-    "GP": 26.0
-   }
-  },
-  {
    "name": "Kenrich Williams",
    "pos": "SF",
    "elig": [
@@ -17423,6 +17365,64 @@
     "FTM": 0.6060606060606061,
     "FTA": 0.9696969696969697,
     "GP": 33.0
+   }
+  },
+  {
+   "name": "Isaiah Jackson",
+   "pos": "PF",
+   "elig": [
+    "PF",
+    "C"
+   ],
+   "team": "LAC",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 2.0,
+    "REB": 3.3333333333333335,
+    "AST": 1.0,
+    "STL": 1.3333333333333333,
+    "BLK": 0.3333333333333333,
+    "3PM": 0.0,
+    "FG%": 0.25,
+    "FT%": 0.5,
+    "TO": 0.3333333333333333,
+    "FGM": 0.6666666666666666,
+    "FGA": 2.6666666666666665,
+    "FTM": 0.6666666666666666,
+    "FTA": 1.3333333333333333,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 7.552238805970149,
+    "REB": 5.895522388059701,
+    "AST": 1.1044776119402986,
+    "STL": 0.7014925373134329,
+    "BLK": 1.0,
+    "FG%": 0.638,
+    "FT%": 0.648,
+    "TO": 1.1940298507462686,
+    "FGM": 3.0597014925373136,
+    "FGA": 4.8059701492537314,
+    "FTM": 1.4328358208955223,
+    "FTA": 2.1940298507462686,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 7.115384615384615,
+    "REB": 4.5,
+    "AST": 1.4615384615384615,
+    "STL": 1.0769230769230769,
+    "BLK": 0.8076923076923077,
+    "3PM": 0.11538461538461539,
+    "FG%": 0.60606061,
+    "FT%": 0.61111111,
+    "TO": 1.0384615384615385,
+    "FGM": 3.076923076923077,
+    "FGA": 5.076923076923077,
+    "FTM": 0.8461538461538461,
+    "FTA": 1.3846153846153846,
+    "GP": 26.0
    }
   },
   {
@@ -18591,6 +18591,49 @@
    }
   },
   {
+   "name": "Will Riley",
+   "pos": "SF",
+   "elig": [
+    "SF"
+   ],
+   "team": "WAS",
+   "injury": "DAY_TO_DAY",
+   "pct": null,
+   "avg": {
+    "PTS": 11.142857142857142,
+    "REB": 2.857142857142857,
+    "AST": 1.5714285714285714,
+    "STL": 1.2857142857142858,
+    "BLK": 0.5714285714285714,
+    "3PM": 1.4285714285714286,
+    "FG%": 0.57407407,
+    "FT%": 0.66666667,
+    "TO": 1.0,
+    "FGM": 4.428571428571429,
+    "FGA": 7.714285714285714,
+    "FTM": 0.8571428571428571,
+    "FTA": 1.2857142857142858,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 5.433333333333334,
+    "REB": 1.5,
+    "AST": 0.7666666666666667,
+    "STL": 0.4666666666666667,
+    "BLK": 0.2,
+    "3PM": 0.7,
+    "FG%": 0.50406504,
+    "FT%": 0.66666667,
+    "TO": 0.4666666666666667,
+    "FGM": 2.066666666666667,
+    "FGA": 4.1,
+    "FTM": 0.6,
+    "FTA": 0.9,
+    "GP": 30.0
+   }
+  },
+  {
    "name": "Jaylon Tyson",
    "pos": "SG",
    "elig": [
@@ -18647,49 +18690,6 @@
     "FTM": 0.6470588235294118,
     "FTA": 0.7647058823529411,
     "GP": 17.0
-   }
-  },
-  {
-   "name": "Will Riley",
-   "pos": "SF",
-   "elig": [
-    "SF"
-   ],
-   "team": "WAS",
-   "injury": "DAY_TO_DAY",
-   "pct": null,
-   "avg": {
-    "PTS": 11.142857142857142,
-    "REB": 2.857142857142857,
-    "AST": 1.5714285714285714,
-    "STL": 1.2857142857142858,
-    "BLK": 0.5714285714285714,
-    "3PM": 1.4285714285714286,
-    "FG%": 0.57407407,
-    "FT%": 0.66666667,
-    "TO": 1.0,
-    "FGM": 4.428571428571429,
-    "FGA": 7.714285714285714,
-    "FTM": 0.8571428571428571,
-    "FTA": 1.2857142857142858,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 5.433333333333334,
-    "REB": 1.5,
-    "AST": 0.7666666666666667,
-    "STL": 0.4666666666666667,
-    "BLK": 0.2,
-    "3PM": 0.7,
-    "FG%": 0.50406504,
-    "FT%": 0.66666667,
-    "TO": 0.4666666666666667,
-    "FGM": 2.066666666666667,
-    "FGA": 4.1,
-    "FTM": 0.6,
-    "FTA": 0.9,
-    "GP": 30.0
    }
   },
   {
@@ -21452,6 +21452,49 @@
    "season": {}
   },
   {
+   "name": "Jock Landale",
+   "pos": "C",
+   "elig": [
+    "C"
+   ],
+   "team": "ATL",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 6.428571428571429,
+    "REB": 4.428571428571429,
+    "AST": 2.4285714285714284,
+    "STL": 0.7142857142857143,
+    "BLK": 0.42857142857142855,
+    "3PM": 0.2857142857142857,
+    "FG%": 0.60606061,
+    "FT%": 0.375,
+    "TO": 0.2857142857142857,
+    "FGM": 2.857142857142857,
+    "FGA": 4.714285714285714,
+    "FTM": 0.42857142857142855,
+    "FTA": 1.1428571428571428,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 7.052631578947368,
+    "REB": 4.526315789473684,
+    "AST": 1.7894736842105263,
+    "STL": 0.42105263157894735,
+    "BLK": 0.47368421052631576,
+    "3PM": 0.6842105263157895,
+    "FG%": 0.54736842,
+    "FT%": 0.60714286,
+    "TO": 0.9473684210526315,
+    "FGM": 2.736842105263158,
+    "FGA": 5.0,
+    "FTM": 0.8947368421052632,
+    "FTA": 1.4736842105263157,
+    "GP": 19.0
+   }
+  },
+  {
    "name": "Javonte Green",
    "pos": "SF",
    "elig": [
@@ -21536,49 +21579,6 @@
     "FTM": 0.36363636363636365,
     "FTA": 0.36363636363636365,
     "GP": 11.0
-   }
-  },
-  {
-   "name": "Jock Landale",
-   "pos": "C",
-   "elig": [
-    "C"
-   ],
-   "team": "ATL",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 6.428571428571429,
-    "REB": 4.428571428571429,
-    "AST": 2.4285714285714284,
-    "STL": 0.7142857142857143,
-    "BLK": 0.42857142857142855,
-    "3PM": 0.2857142857142857,
-    "FG%": 0.60606061,
-    "FT%": 0.375,
-    "TO": 0.2857142857142857,
-    "FGM": 2.857142857142857,
-    "FGA": 4.714285714285714,
-    "FTM": 0.42857142857142855,
-    "FTA": 1.1428571428571428,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 7.052631578947368,
-    "REB": 4.526315789473684,
-    "AST": 1.7894736842105263,
-    "STL": 0.42105263157894735,
-    "BLK": 0.47368421052631576,
-    "3PM": 0.6842105263157895,
-    "FG%": 0.54736842,
-    "FT%": 0.60714286,
-    "TO": 0.9473684210526315,
-    "FGM": 2.736842105263158,
-    "FGA": 5.0,
-    "FTM": 0.8947368421052632,
-    "FTA": 1.4736842105263157,
-    "GP": 19.0
    }
   },
   {
@@ -22133,6 +22133,65 @@
    }
   },
   {
+   "name": "Khris Middleton",
+   "pos": "SF",
+   "elig": [
+    "SF",
+    "PF"
+   ],
+   "team": "WAS",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 2.0,
+    "REB": 1.0,
+    "AST": 0.6,
+    "STL": 0.8,
+    "BLK": 0.0,
+    "3PM": 0.4,
+    "FG%": 0.28571429,
+    "FT%": 0.0,
+    "TO": 1.0,
+    "FGM": 0.8,
+    "FGA": 2.8,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
+   },
+   "proj": {
+    "PTS": 10.09433962264151,
+    "REB": 3.3962264150943398,
+    "AST": 3.207547169811321,
+    "STL": 0.6981132075471698,
+    "BLK": 0.20754716981132076,
+    "3PM": 1.1132075471698113,
+    "FG%": 0.459,
+    "FT%": 0.858,
+    "TO": 1.6037735849056605,
+    "FGM": 3.7169811320754715,
+    "FGA": 8.09433962264151,
+    "FTM": 1.5471698113207548,
+    "FTA": 1.7924528301886793,
+    "_src": "2027_projected"
+   },
+   "season": {
+    "PTS": 3.260869565217391,
+    "REB": 1.826086956521739,
+    "AST": 1.0,
+    "STL": 0.5652173913043478,
+    "BLK": 0.0,
+    "3PM": 0.5652173913043478,
+    "FG%": 0.4,
+    "FT%": 0.625,
+    "TO": 0.9565217391304348,
+    "FGM": 1.1304347826086956,
+    "FGA": 2.8260869565217392,
+    "FTM": 0.43478260869565216,
+    "FTA": 0.6956521739130435,
+    "GP": 23.0
+   }
+  },
+  {
    "name": "Dalton Knecht",
    "pos": "SG",
    "elig": [
@@ -22189,6 +22248,49 @@
     "FTM": 0.0,
     "FTA": 0.0,
     "GP": 10.0
+   }
+  },
+  {
+   "name": "Georges Niang",
+   "pos": "PF",
+   "elig": [
+    "PF"
+   ],
+   "team": "GSW",
+   "injury": "ACTIVE",
+   "pct": null,
+   "avg": {
+    "PTS": 6.666666666666667,
+    "REB": 2.4444444444444446,
+    "AST": 1.5555555555555556,
+    "STL": 0.2222222222222222,
+    "BLK": 0.1111111111111111,
+    "3PM": 0.8888888888888888,
+    "FG%": 0.42105263,
+    "FT%": 1.0,
+    "TO": 1.6666666666666667,
+    "FGM": 2.6666666666666665,
+    "FGA": 6.333333333333333,
+    "FTM": 0.4444444444444444,
+    "FTA": 0.4444444444444444,
+    "_src": "2027_last_15"
+   },
+   "proj": {},
+   "season": {
+    "PTS": 6.647058823529412,
+    "REB": 2.5588235294117645,
+    "AST": 1.3823529411764706,
+    "STL": 0.38235294117647056,
+    "BLK": 0.11764705882352941,
+    "3PM": 1.1470588235294117,
+    "FG%": 0.39545455,
+    "FT%": 0.72222222,
+    "TO": 1.1764705882352942,
+    "FGM": 2.5588235294117645,
+    "FGA": 6.470588235294118,
+    "FTM": 0.38235294117647056,
+    "FTA": 0.5294117647058824,
+    "GP": 34.0
    }
   },
   {
@@ -22366,65 +22468,6 @@
    }
   },
   {
-   "name": "Khris Middleton",
-   "pos": "SF",
-   "elig": [
-    "SF",
-    "PF"
-   ],
-   "team": "WAS",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 2.0,
-    "REB": 1.0,
-    "AST": 0.6,
-    "STL": 0.8,
-    "BLK": 0.0,
-    "3PM": 0.4,
-    "FG%": 0.28571429,
-    "FT%": 0.0,
-    "TO": 1.0,
-    "FGM": 0.8,
-    "FGA": 2.8,
-    "FTM": 0.0,
-    "FTA": 0.0,
-    "_src": "2027_last_15"
-   },
-   "proj": {
-    "PTS": 10.09433962264151,
-    "REB": 3.3962264150943398,
-    "AST": 3.207547169811321,
-    "STL": 0.6981132075471698,
-    "BLK": 0.20754716981132076,
-    "3PM": 1.1132075471698113,
-    "FG%": 0.459,
-    "FT%": 0.858,
-    "TO": 1.6037735849056605,
-    "FGM": 3.7169811320754715,
-    "FGA": 8.09433962264151,
-    "FTM": 1.5471698113207548,
-    "FTA": 1.7924528301886793,
-    "_src": "2027_projected"
-   },
-   "season": {
-    "PTS": 3.260869565217391,
-    "REB": 1.826086956521739,
-    "AST": 1.0,
-    "STL": 0.5652173913043478,
-    "BLK": 0.0,
-    "3PM": 0.5652173913043478,
-    "FG%": 0.4,
-    "FT%": 0.625,
-    "TO": 0.9565217391304348,
-    "FGM": 1.1304347826086956,
-    "FGA": 2.8260869565217392,
-    "FTM": 0.43478260869565216,
-    "FTA": 0.6956521739130435,
-    "GP": 23.0
-   }
-  },
-  {
    "name": "Steven Adams",
    "pos": "C",
    "elig": [
@@ -22479,49 +22522,6 @@
     "FTM": 0.9285714285714286,
     "FTA": 1.7142857142857142,
     "GP": 14.0
-   }
-  },
-  {
-   "name": "Georges Niang",
-   "pos": "PF",
-   "elig": [
-    "PF"
-   ],
-   "team": "GSW",
-   "injury": "ACTIVE",
-   "pct": null,
-   "avg": {
-    "PTS": 6.666666666666667,
-    "REB": 2.4444444444444446,
-    "AST": 1.5555555555555556,
-    "STL": 0.2222222222222222,
-    "BLK": 0.1111111111111111,
-    "3PM": 0.8888888888888888,
-    "FG%": 0.42105263,
-    "FT%": 1.0,
-    "TO": 1.6666666666666667,
-    "FGM": 2.6666666666666665,
-    "FGA": 6.333333333333333,
-    "FTM": 0.4444444444444444,
-    "FTA": 0.4444444444444444,
-    "_src": "2027_last_15"
-   },
-   "proj": {},
-   "season": {
-    "PTS": 6.647058823529412,
-    "REB": 2.5588235294117645,
-    "AST": 1.3823529411764706,
-    "STL": 0.38235294117647056,
-    "BLK": 0.11764705882352941,
-    "3PM": 1.1470588235294117,
-    "FG%": 0.39545455,
-    "FT%": 0.72222222,
-    "TO": 1.1764705882352942,
-    "FGM": 2.5588235294117645,
-    "FGA": 6.470588235294118,
-    "FTM": 0.38235294117647056,
-    "FTA": 0.5294117647058824,
-    "GP": 34.0
    }
   },
   {
@@ -22775,153 +22775,6 @@
    "link": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
    "published": "Wed, 30 Dec 2026 11:37:00 PM PST",
    "summary": "Williamson chipped in 17 points (5-15 FG, 7-13 FT), five rebounds and two steals across 32 minutes during Wednesday's 115-97 loss to the Pistons.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "AD takes over Green's locker; Warriors expect Saturday debut, sources say",
-   "link": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets",
-   "published": "Thu, 31 Dec 2026 02:27:00 EST",
-   "summary": "The Warriors expect Anthony Davis to debut Saturday against the Nets, team sources told ESPN, and Stephen Curry could also return from a knee injury."
-  },
-  {
-   "source": "ESPN",
-   "title": "'Disrespected': Knicks coach Brown restrained by team after ejection",
-   "link": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz",
-   "published": "Thu, 31 Dec 2026 02:27:00 EST",
-   "summary": "Knicks coach Mike Brown was ejected with 6:55 left in the third quarter of New York's 115-111 victory over the Jazz on Wednesday night after arguing a non-call."
-  },
-  {
-   "source": "ESPN",
-   "title": "Jaylen Brown rues Sixers' tame response to Booker's hard foul on Edgecombe",
-   "link": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe",
-   "published": "Thu, 31 Dec 2026 02:27:00 EST",
-   "summary": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully."
-  },
-  {
-   "source": "ESPN",
-   "title": "Celtics breeze past Bulls to cap second undefeated month in franchise history",
-   "link": "https://www.espn.com/nba/story/_/id/50927537/celtics-cap-perfect-december-victory-bulls",
-   "published": "Thu, 31 Dec 2026 02:27:00 EST",
-   "summary": "The Celtics capped a perfect December (12-0) by defeating the Bulls 115-100 on Wednesday night."
-  },
-  {
-   "source": "ESPN",
-   "title": "Pistons center Duren returns vs. Pelicans after 6-game absence",
-   "link": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans",
-   "published": "Thu, 31 Dec 2026 02:27:00 EST",
-   "summary": "Pistons center Jalen Duren returned from a six-game absence to play 16 minutes in Wednesday night's 115-97 win over the New Orleans Pelicans."
-  },
-  {
-   "source": "ESPN",
-   "title": "Rockets' Durant, VanVleet sit out Wednesday's loss to Warriors",
-   "link": "https://www.espn.com/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors",
-   "published": "Thu, 31 Dec 2026 02:27:00 EST",
-   "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) didn't play in Wednesday's loss to the Warriors."
-  },
-  {
-   "source": "ESPN",
-   "title": "Beasley, awaiting sentencing in sports betting case, sued over unpaid debt",
-   "link": "https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt",
-   "published": "Thu, 31 Dec 2026 02:27:00 EST",
-   "summary": "Former NBA player Malik Beasley, who is awaiting sentencing next year after pleading guilty to wire fraud conspiracy, has been sued by a sports finance company over an unpaid debt."
-  },
-  {
-   "source": "ESPN",
-   "title": "Feds: Ex-NBA player Jones sought to replace Billups as 'face' of poker scheme",
-   "link": "https://www.espn.com/nba/story/_/id/50914629/prosecutors-damon-jones-sought-chauncey-billups-role-poker-scheme",
-   "published": "Thu, 31 Dec 2026 02:27:00 EST",
-   "summary": "Damon Jones offered to replace Chauncey Billups as the celebrity \"face\" to lure wealthy players to rigged poker games, according to a federal sentencing memo."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udc40 AD-Draymond blockbuster trade sends sports world into frenzy",
-   "link": "https://www.espn.com/nba/story/_/id/50911857/anthony-davis-draymond-green-warriors-wizards-reaction",
-   "published": "Thu, 31 Dec 2026 02:27:00 EST",
-   "summary": "The NBA wasn't done delivering surprises in 2026, and its latest blockbuster trade had athletes buzzing."
-  },
-  {
-   "source": "ESPN",
-   "title": "The biggest on-court NBA trends to watch in the New Year",
-   "link": "https://www.espn.com/nba/story/_/id/50849986/nba-biggest-trends-trade-deadline-new-year",
-   "published": "Thu, 31 Dec 2026 07:26:04 EST",
-   "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race."
-  },
-  {
-   "source": "ESPN",
-   "title": "Power Rankings: Where all 30 teams stand entering 2027",
-   "link": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
-   "published": "Thu, 31 Dec 2026 07:26:03 EST",
-   "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 teams stack up this week."
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA season reset: Everything you've missed, plus awards, lottery and standings",
-   "link": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings",
-   "published": "Thu, 31 Dec 2026 02:11:15 EST",
-   "summary": "Our experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings."
-  },
-  {
-   "source": "ESPN",
-   "title": "Warriors-Wizards trade grades: Why one team gets the edge ... barely",
-   "link": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
-   "published": "Wed, 30 Dec 2026 10:54:08 EST",
-   "summary": "Breaking down the stunning blockbuster that sent Davis to the Warriors for Green, Kristaps Porzingis, Moses Moody and a 2032 first rounder."
-  },
-  {
-   "source": "ESPN",
-   "title": "The Warriors just went all-in for another title: Why they traded for AD",
-   "link": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
-   "published": "Wed, 30 Dec 2026 10:54:08 EST",
-   "summary": "Davis is headed to Golden State and Green is going to Washington. Are the Warriors much improved?"
-  },
-  {
-   "source": "ESPN",
-   "title": "Goodwill's guide to the MVP race: What coaches, execs are saying about eight players",
-   "link": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis",
-   "published": "Tue, 29 Dec 2026 09:58:22 EST",
-   "summary": "Let's evaluate the NBA's MVP race, tiering eight stars based on where they stand heading into the new year. Are Luka and Wemby separating themselves?"
-  },
-  {
-   "source": "ESPN",
-   "title": "What's wrong with the Knicks? We answered seven questions on what could be next",
-   "link": "https://www.espn.com/nba/story/_/id/50859868/knicks-biggest-questions-roster-trades",
-   "published": "Tue, 29 Dec 2026 10:19:15 EST",
-   "summary": "The Knicks have started 16-16 and struggled on both ends of the court. Do they have any flexibility to improve before the trade deadline?"
-  },
-  {
-   "source": "ESPN",
-   "title": "'SpongeBo?': Kings mistakenly give away misspelled merch to fans, issues apology",
-   "link": "https://www.espn.com/nba/story/_/id/50920834/sacramento-kings-spongebob-squarepants-spongebo",
-   "published": "Wed, 30 Dec 2026 13:16:25 EST",
-   "summary": "The Kings will issue correctly spelled merch of the giveaway to fans."
-  },
-  {
-   "source": "ESPN",
-   "title": "Points rankings: Where Anthony Davis lands after the trade",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/49960162/fantasy-basketball-points-league-rankings-2026-27-nba-season",
-   "published": "Wed, 30 Dec 2026 18:34:50 EST",
-   "summary": "Updated fantasy basketball rankings for points leagues following Tuesday's Anthony Davis trade to Golden State."
-  },
-  {
-   "source": "ESPN",
-   "title": "Fantasy basketball Category and Roto rankings: Where Davis, Sarr, Dybantsa land",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season",
-   "published": "Wed, 30 Dec 2026 18:34:50 EST",
-   "summary": "Updated fantasy basketball rankings for H2H category and roto leagues following the latest NBA moves."
-  },
-  {
-   "source": "ESPN",
-   "title": "The biggest lesson from the Bucks' salary cap scandal",
-   "link": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
-   "published": "Tue, 29 Dec 2026 09:41:53 EST",
-   "summary": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep."
-  },
-  {
-   "source": "ESPN",
-   "title": "Two lost picks, a $15M fine and the GM suspended: Why NBA was hard on Bucks",
-   "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
-   "published": "Tue, 29 Dec 2026 09:41:53 EST",
-   "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks."
   }
  ],
  "games": {
@@ -27074,6 +26927,6 @@
   "picked_total": 4547.0,
   "direct_total": 4547.0,
   "direct_teams": 10,
-  "run_seconds": 3.5
+  "run_seconds": 5.9
  }
 }
