@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:20:25.263832Z",
+ "updated": "2027-01-01T05:30:29.871674Z",
  "week": 11,
  "cats": [
   "PTS",
@@ -4026,7 +4026,7 @@
      "PF"
     ],
     "slot": "IR",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "NOP",
     "avg": {
      "PTS": 14.571428571428571,
@@ -6842,7 +6842,7 @@
      "PF"
     ],
     "slot": "PF",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "NYK",
     "avg": {
      "PTS": 14.857142857142858,
@@ -10251,7 +10251,7 @@
      "C"
     ],
     "slot": "BE",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "NOP",
     "avg": {
      "PTS": 18.714285714285715,
@@ -10718,7 +10718,7 @@
      "SG"
     ],
     "slot": "G",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "PHO",
     "avg": {
      "PTS": 11.625,
@@ -14332,7 +14332,7 @@
     "PF"
    ],
    "team": "SAC",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 11.428571428571429,
@@ -14978,7 +14978,7 @@
     "PF"
    ],
    "team": "DEN",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 8.714285714285714,
@@ -17135,7 +17135,7 @@
     "SG"
    ],
    "team": "NYK",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 9.333333333333334,
@@ -17805,7 +17805,7 @@
     "SF"
    ],
    "team": "MIA",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 9.0,
@@ -17866,20 +17866,20 @@
    "injury": "OUT",
    "pct": null,
    "avg": {
-    "PTS": 12.857142857142858,
-    "REB": 1.6428571428571428,
-    "AST": 2.7142857142857144,
-    "STL": 1.1428571428571428,
-    "BLK": 0.42857142857142855,
-    "3PM": 1.5,
-    "FG%": 0.51111111,
-    "FT%": 0.7,
-    "TO": 1.4285714285714286,
-    "FGM": 4.928571428571429,
-    "FGA": 9.642857142857142,
-    "FTM": 1.5,
-    "FTA": 2.142857142857143,
-    "_src": "2027_total"
+    "PTS": 0.0,
+    "REB": 0.0,
+    "AST": 0.0,
+    "STL": 0.0,
+    "BLK": 0.0,
+    "3PM": 0.0,
+    "FG%": 0.33333333,
+    "FT%": 0.0,
+    "TO": 0.0,
+    "FGM": 0.0,
+    "FGA": 0.0,
+    "FTM": 0.0,
+    "FTA": 0.0,
+    "_src": "2027_last_15"
    },
    "proj": {
     "PTS": 11.056338028169014,
@@ -19013,7 +19013,7 @@
     "PF"
    ],
    "team": "NOP",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 3.5,
@@ -21423,7 +21423,7 @@
     "SF"
    ],
    "team": "NYK",
-   "injury": "OUT",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 3.75,
