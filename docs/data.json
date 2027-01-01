@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:00:51.958511Z",
+ "updated": "2027-01-01T23:10:25.265760Z",
  "week": 11,
  "cats": [
   "PTS",
@@ -3281,17 +3281,17 @@
     "injury": "ACTIVE",
     "team": "WAS",
     "avg": {
-     "PTS": 15.875,
+     "PTS": 16.125,
      "REB": 3.125,
      "AST": 9.125,
      "STL": 1.25,
      "BLK": 0.0,
      "3PM": 2.375,
-     "FG%": 0.36363636,
+     "FG%": 0.37,
      "FT%": 0.9,
      "TO": 3.375,
-     "FGM": 4.5,
-     "FGA": 12.375,
+     "FGM": 4.625,
+     "FGA": 12.5,
      "FTM": 4.5,
      "FTA": 5.0,
      "_src": "2027_last_15"
@@ -3313,17 +3313,17 @@
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 17.114285714285714,
+     "PTS": 17.17142857142857,
      "REB": 2.7142857142857144,
      "AST": 8.942857142857143,
      "STL": 1.1428571428571428,
      "BLK": 0.14285714285714285,
      "3PM": 2.3142857142857145,
-     "FG%": 0.39351852,
+     "FG%": 0.39491917,
      "FT%": 0.85990338,
      "TO": 2.8285714285714287,
-     "FGM": 4.857142857142857,
-     "FGA": 12.342857142857143,
+     "FGM": 4.885714285714286,
+     "FGA": 12.371428571428572,
      "FTM": 5.085714285714285,
      "FTA": 5.914285714285715,
      "GP": 35.0
@@ -5607,7 +5607,7 @@
      "SG"
     ],
     "slot": "PG",
-    "injury": "DAY_TO_DAY",
+    "injury": "OUT",
     "team": "MIL",
     "avg": {
      "PTS": 18.0,
@@ -5676,11 +5676,11 @@
      "STL": 1.0,
      "BLK": 3.4285714285714284,
      "3PM": 1.8571428571428572,
-     "FG%": 0.46875,
+     "FG%": 0.46511628,
      "FT%": 0.80821918,
      "TO": 3.142857142857143,
      "FGM": 8.571428571428571,
-     "FGA": 18.285714285714285,
+     "FGA": 18.428571428571427,
      "FTM": 8.428571428571429,
      "FTA": 10.428571428571429,
      "_src": "2027_last_15"
@@ -5708,11 +5708,11 @@
      "STL": 1.303030303030303,
      "BLK": 3.606060606060606,
      "3PM": 2.121212121212121,
-     "FG%": 0.52198582,
+     "FG%": 0.52124646,
      "FT%": 0.79928315,
      "TO": 2.3636363636363638,
      "FGM": 11.151515151515152,
-     "FGA": 21.363636363636363,
+     "FGA": 21.393939393939394,
      "FTM": 6.757575757575758,
      "FTA": 8.454545454545455,
      "GP": 33.0
@@ -6082,8 +6082,8 @@
     "team": "WAS",
     "avg": {
      "PTS": 17.625,
-     "REB": 5.25,
-     "AST": 3.5,
+     "REB": 5.5,
+     "AST": 3.625,
      "STL": 1.0,
      "BLK": 0.5,
      "3PM": 0.625,
@@ -6114,8 +6114,8 @@
     },
     "season": {
      "PTS": 17.225806451612904,
-     "REB": 6.870967741935484,
-     "AST": 3.129032258064516,
+     "REB": 6.935483870967742,
+     "AST": 3.161290322580645,
      "STL": 0.967741935483871,
      "BLK": 0.45161290322580644,
      "3PM": 0.967741935483871,
@@ -8787,19 +8787,19 @@
     "injury": "ACTIVE",
     "team": "SAS",
     "avg": {
-     "PTS": 17.22222222222222,
-     "REB": 4.888888888888889,
+     "PTS": 17.555555555555557,
+     "REB": 5.0,
      "AST": 6.333333333333333,
      "STL": 0.7777777777777778,
      "BLK": 0.2222222222222222,
      "3PM": 1.3333333333333333,
-     "FG%": 0.44444444,
-     "FT%": 0.6969697,
+     "FG%": 0.44852941,
+     "FT%": 0.68571429,
      "TO": 1.7777777777777777,
-     "FGM": 6.666666666666667,
-     "FGA": 15.0,
-     "FTM": 2.5555555555555554,
-     "FTA": 3.6666666666666665,
+     "FGM": 6.777777777777778,
+     "FGA": 15.11111111111111,
+     "FTM": 2.6666666666666665,
+     "FTA": 3.888888888888889,
      "_src": "2027_last_15"
     },
     "proj": {
@@ -8819,19 +8819,19 @@
      "_src": "2027_projected"
     },
     "season": {
-     "PTS": 18.333333333333332,
-     "REB": 4.866666666666666,
+     "PTS": 18.433333333333334,
+     "REB": 4.9,
      "AST": 4.966666666666667,
      "STL": 0.8,
      "BLK": 0.13333333333333333,
      "3PM": 1.1666666666666667,
-     "FG%": 0.50114943,
-     "FT%": 0.80612245,
+     "FG%": 0.50229358,
+     "FT%": 0.8,
      "TO": 1.7,
-     "FGM": 7.266666666666667,
-     "FGA": 14.5,
-     "FTM": 2.6333333333333333,
-     "FTA": 3.2666666666666666,
+     "FGM": 7.3,
+     "FGA": 14.533333333333333,
+     "FTM": 2.6666666666666665,
+     "FTA": 3.3333333333333335,
      "GP": 30.0
     }
    },
@@ -10078,7 +10078,7 @@
      "C"
     ],
     "slot": "C",
-    "injury": "OUT",
+    "injury": "DAY_TO_DAY",
     "team": "LAL",
     "avg": {
      "PTS": 10.142857142857142,
@@ -16156,7 +16156,7 @@
     "SF"
    ],
    "team": "MIA",
-   "injury": "ACTIVE",
+   "injury": "DAY_TO_DAY",
    "pct": null,
    "avg": {
     "PTS": 11.875,
@@ -21884,7 +21884,7 @@
    "pct": null,
    "avg": {
     "PTS": 3.3333333333333335,
-    "REB": 0.8888888888888888,
+    "REB": 1.0,
     "AST": 1.4444444444444444,
     "STL": 0.3333333333333333,
     "BLK": 0.0,
@@ -21901,7 +21901,7 @@
    "proj": {},
    "season": {
     "PTS": 3.411764705882353,
-    "REB": 0.7647058823529411,
+    "REB": 0.8235294117647058,
     "AST": 1.2352941176470589,
     "STL": 0.5882352941176471,
     "BLK": 0.058823529411764705,
@@ -22018,11 +22018,11 @@
     "STL": 1.5,
     "BLK": 0.75,
     "3PM": 1.0,
-    "FG%": 0.42105263,
+    "FG%": 0.38095238,
     "FT%": 0.75,
     "TO": 1.0,
     "FGM": 2.0,
-    "FGA": 4.75,
+    "FGA": 5.25,
     "FTM": 1.5,
     "FTA": 2.0,
     "_src": "2027_last_15"
@@ -22035,11 +22035,11 @@
     "STL": 1.0,
     "BLK": 0.6666666666666666,
     "3PM": 0.6666666666666666,
-    "FG%": 0.42105263,
+    "FG%": 0.38095238,
     "FT%": 0.7,
     "TO": 0.6666666666666666,
     "FGM": 1.3333333333333333,
-    "FGA": 3.1666666666666665,
+    "FGA": 3.5,
     "FTM": 1.1666666666666667,
     "FTA": 1.6666666666666667,
     "GP": 6.0
@@ -22687,6 +22687,13 @@
  "news": [
   {
    "source": "RotoWire",
+   "title": "Walker Kessler: Questionable for Saturday",
+   "link": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
+   "published": "Fri, 01 Jan 2027 3:05:00 PM PST",
+   "summary": "Kessler (illness) is listed as questionable for Saturday's game in Chicago.\n\n        Visit RotoWire.com for more analysis on this update."
+  },
+  {
+   "source": "RotoWire",
    "title": "Zion Williamson: Upgraded to probable for Saturday",
    "link": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
    "published": "Fri, 01 Jan 2027 2:56:00 PM PST",
@@ -22712,125 +22719,6 @@
    "link": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
    "published": "Fri, 01 Jan 2027 2:31:00 PM PST",
    "summary": "Towns totaled 24 points (6-13 FG, 1-2 3Pt, 11-11 FT), 20 rebounds, three assists, two blocks and two steals across 32 minutes during Thursday's 121-102 loss to the Suns.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "RotoWire",
-   "title": "Jalen Brunson: Scores 24 despite shooting struggles",
-   "link": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-   "published": "Fri, 01 Jan 2027 2:28:00 PM PST",
-   "summary": "Brunson finished Thursday's 121-102 loss to the Suns with 24 points (8-23 FG, 1-5 3Pt, 7-9 FT), two rebounds, six assists and one block across 37 minutes.\n\n        Visit RotoWire.com for more analysis on this update."
-  },
-  {
-   "source": "ESPN",
-   "title": "Seven big questions that will shape the NBA season in 2027",
-   "link": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics",
-   "published": "Fri, 1 Jan 2027 08:11:58 EST",
-   "summary": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?"
-  },
-  {
-   "source": "ESPN",
-   "title": "Kram: 7 intriguing storylines I'm monitoring, including Kevin Durant's usage",
-   "link": "https://www.espn.com/nba/story/_/id/50849986/nba-biggest-trends-trade-deadline-new-year",
-   "published": "Fri, 1 Jan 2027 08:11:58 EST",
-   "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race."
-  },
-  {
-   "source": "ESPN",
-   "title": "Wizards coach hasn't spoken with Draymond Green since trade",
-   "link": "https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade",
-   "published": "Fri, 1 Jan 2027 17:25:28 EST",
-   "summary": "Wizards interim coach Adam Caporn said he has not spoken with Draymond Green, whose status remains unclear after he was traded to Washington in"
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
-   "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-   "published": "Fri, 1 Jan 2027 17:25:28 EST",
-   "summary": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability."
-  },
-  {
-   "source": "ESPN",
-   "title": "Dunleavy: Porzingis' no-show was 'low-brow move,' put Warriors in tough spot",
-   "link": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-   "published": "Fri, 1 Jan 2027 17:25:28 EST",
-   "summary": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Kushner, Iger sign Lakers purchase agreement for full $12.5 billion",
-   "link": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
-   "published": "Fri, 1 Jan 2027 17:25:28 EST",
-   "summary": "Businessmen Josh Kushner and Bob Iger signed a definitive purchase agreement for the Lakers with outgoing owner Mark Walter, sources told ESPN."
-  },
-  {
-   "source": "ESPN",
-   "title": "Sixers' Maxey defends response to flagrant foul against teammate",
-   "link": "https://www.espn.com/nba/story/_/id/50931878/sixers-tyrese-maxey-defends-response-devin-booker-foul",
-   "published": "Fri, 1 Jan 2027 17:25:28 EST",
-   "summary": "Sixers guard Tyrese Maxey took to social media to defend himself after receiving criticism for a lack of response to Devin Booker's flagrant foul on VJ Edgecombe."
-  },
-  {
-   "source": "ESPN",
-   "title": "'Disrespected': Knicks coach Brown restrained by team after ejection",
-   "link": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz",
-   "published": "Fri, 1 Jan 2027 17:25:28 EST",
-   "summary": "Knicks coach Mike Brown was ejected with 6:55 left in the third quarter of New York's 115-111 victory over the Jazz on Wednesday night after arguing a non-call."
-  },
-  {
-   "source": "ESPN",
-   "title": "Jaylen Brown rues Sixers' tame response to Booker's hard foul on Edgecombe",
-   "link": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe",
-   "published": "Fri, 1 Jan 2027 17:25:28 EST",
-   "summary": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully."
-  },
-  {
-   "source": "ESPN",
-   "title": "Beasley, awaiting sentencing in sports betting case, sued over unpaid debt",
-   "link": "https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt",
-   "published": "Fri, 1 Jan 2027 17:25:27 EST",
-   "summary": "Former NBA player Malik Beasley, who is awaiting sentencing next year after pleading guilty to wire fraud conspiracy, has been sued by a sports finance company over an unpaid debt."
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udcc8 Power Rankings: Where all 30 teams stand entering 2027",
-   "link": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
-   "published": "Fri, 1 Jan 2027 17:25:28 EST",
-   "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week."
-  },
-  {
-   "source": "ESPN",
-   "title": "Warriors-Wizards trade grades: Why one team gets the edge ... barely",
-   "link": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
-   "published": "Fri, 1 Jan 2027 14:43:44 EST",
-   "summary": "Breaking down the stunning blockbuster that sent Davis to the Warriors for Green, Kristaps Porzingis, Moses Moody and a 2032 first rounder."
-  },
-  {
-   "source": "ESPN",
-   "title": "The Warriors just went all-in for another title: Why they traded for AD",
-   "link": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
-   "published": "Fri, 1 Jan 2027 14:43:44 EST",
-   "summary": "Davis is headed to Golden State and Green is going to Washington. Are the Warriors much improved?"
-  },
-  {
-   "source": "ESPN",
-   "title": "NBA season reset: Everything you've missed, plus awards, lottery and standings",
-   "link": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings",
-   "published": "Fri, 1 Jan 2027 16:37:24 EST",
-   "summary": "Our experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings."
-  },
-  {
-   "source": "ESPN",
-   "title": "Points rankings: Where Anthony Davis lands after the trade",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/49960162/fantasy-basketball-points-league-rankings-2026-27-nba-season",
-   "published": "Wed, 30 Dec 2026 18:34:50 EST",
-   "summary": "Updated fantasy basketball rankings for points leagues following Tuesday's Anthony Davis trade to Golden State."
-  },
-  {
-   "source": "ESPN",
-   "title": "Fantasy basketball Category and Roto rankings: Where Davis, Sarr, Dybantsa land",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season",
-   "published": "Wed, 30 Dec 2026 18:34:50 EST",
-   "summary": "Updated fantasy basketball rankings for H2H category and roto leagues following the latest NBA moves."
   }
  ],
  "games": {
@@ -26954,6 +26842,6 @@
   "picked_total": 6775.0,
   "direct_total": 6775.0,
   "direct_teams": 10,
-  "run_seconds": 4.0
+  "run_seconds": 5.3
  }
 }
